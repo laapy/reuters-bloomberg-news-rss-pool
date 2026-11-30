@@ -1,11 +1,45 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0">
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wire="urn:reuters-bloomberg-rss-pool:v1" version="2.0">
   <channel>
     <title>Bloomberg — diagnostic source feed</title>
     <link>https://feeds.bloomberg.com/businessweek/news.rss</link>
     <description>Diagnostic feed grouped by acquisition connector.</description>
     <language>mul</language>
-    <lastBuildDate>Mon, 30 Nov 2026 02:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:05:51 +0000</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Luxury French Jeweler Boucheron to Bring Back Reflet Watch in US Push</title>
+      <link>https://www.bloomberg.com/news/features/2026-11-30/luxury-french-jeweler-boucheron-to-bring-back-reflet-watch-in-us-push</link>
+      <guid isPermaLink="false">a7d6197fa019e24995b9f246</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:05 +0000</pubDate>
+      <description>Wild designs, creativity and a slightly more accessibly priced collection are all part of the jewelry and watch maker’s next stage of expansion.</description>
+      <dc:creator>Kristen Shirley</dc:creator>
+      <wire:publisher>Bloomberg</wire:publisher>
+      <wire:foundAt>bloomberg_businessweek</wire:foundAt>
+      <wire:platform>Bloomberg</wire:platform>
+      <wire:relation>original</wire:relation>
+      <wire:contentLevel>summary</wire:contentLevel>
+      <wire:confidence>1.0</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:canonicalUrl>https://www.bloomberg.com/news/features/2026-11-30/luxury-french-jeweler-boucheron-to-bring-back-reflet-watch-in-us-push</wire:canonicalUrl>
+      <wire:evidence>publisher-owned endpoint: Bloomberg</wire:evidence>
+    </item>
+    <item>
+      <title>MBA Programs in UK See Fewer Foreign Students Enroll With Anti-Migrant Policies</title>
+      <link>https://www.bloomberg.com/news/articles/2026-11-30/mba-programs-in-uk-see-fewer-foreign-students-enroll-with-anti-migrant-policies</link>
+      <guid isPermaLink="false">d74ec2227da2974b93ee595e</guid>
+      <pubDate>Mon, 30 Nov 2026 05:30:05 +0000</pubDate>
+      <description>International enrollment is plunging after years of tighter immigration rules, squeezing business schools whose tuition revenue helps support universities across the UK.</description>
+      <dc:creator>Robb Mandelbaum</dc:creator>
+      <wire:publisher>Bloomberg</wire:publisher>
+      <wire:foundAt>bloomberg_businessweek</wire:foundAt>
+      <wire:platform>Bloomberg</wire:platform>
+      <wire:relation>original</wire:relation>
+      <wire:contentLevel>summary</wire:contentLevel>
+      <wire:confidence>1.0</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:canonicalUrl>https://www.bloomberg.com/news/articles/2026-11-30/mba-programs-in-uk-see-fewer-foreign-students-enroll-with-anti-migrant-policies</wire:canonicalUrl>
+      <wire:evidence>publisher-owned endpoint: Bloomberg</wire:evidence>
+    </item>
   </channel>
 </rss>

@@ -1,38 +1,11 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wire="urn:reuters-bloomberg-rss-pool:v1" version="2.0">
+<rss version="2.0">
   <channel>
     <title>Yahoo!ニュース日本 — diagnostic source feed</title>
     <link>https://news.yahoo.co.jp/media/bloom_st</link>
     <description>Diagnostic feed grouped by acquisition connector.</description>
     <language>mul</language>
-    <lastBuildDate>Mon, 30 Nov 2026 02:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:05:51 +0000</lastBuildDate>
     <ttl>30</ttl>
-    <item>
-      <title>テンセントがオラクルからAI半導体10万個をリース、70億ドル規模－FT</title>
-      <link>https://news.yahoo.co.jp/articles/dd83972e974da38762b8ca26d5e593c05b6d1e48</link>
-      <guid isPermaLink="false">684d5215fa224c501eb5372d</guid>
-      <pubDate>Thu, 01 Oct 2026 03:38:15 +0000</pubDate>
-      <description>（ブルームバーグ）： 中国のテンセント・ホールディングス（騰訊）は、東南アジアでオラクルから先端のAI半導体を借り受けることで合意した。テンセントにとってAI半導体のリース契約としては過去最大規模となる。英紙フィナンシャル・タイムズ（FT）が事情に詳しい関係者の話として報じた。
-
-報道によると、テンセントは、5年間の契約の一環として10万個の半導体を利用できるようになる。契約額は70億ドル（約1兆1000億円）に上るという。
-
-中国のAI開発企業は米国の輸出規制を回避するため、米エヌビディア製など中国国内では入手できないAIアクセラレーターを海外で借りて利用している。中国のテクノロジー企業は、東南アジアのデータセンターの最大顧客層の一つとなっている。
-
-テンセントとオラクルの担当者は、ブルームバーグ・ニュースのコメント要請に直ちに応じなかった。
-
-原題：Tencent Leases AI Chips From Oracle</description>
-      <dc:creator>Bloomberg</dc:creator>
-      <content:encoded>&lt;p&gt;（ブルームバーグ）： 中国のテンセント・ホールディングス（騰訊）は、東南アジアでオラクルから先端のAI半導体を借り受けることで合意した。テンセントにとってAI半導体のリース契約としては過去最大規模となる。英紙フィナンシャル・タイムズ（FT）が事情に詳しい関係者の話として報じた。&lt;/p&gt;&lt;p&gt;報道によると、テンセントは、5年間の契約の一環として10万個の半導体を利用できるようになる。契約額は70億ドル（約1兆1000億円）に上るという。&lt;/p&gt;&lt;p&gt;中国のAI開発企業は米国の輸出規制を回避するため、米エヌビディア製など中国国内では入手できないAIアクセラレーターを海外で借りて利用している。中国のテクノロジー企業は、東南アジアのデータセンターの最大顧客層の一つとなっている。&lt;/p&gt;&lt;p&gt;テンセントとオラクルの担当者は、ブルームバーグ・ニュースのコメント要請に直ちに応じなかった。&lt;/p&gt;&lt;p&gt;原題：Tencent Leases AI Chips From Oracle in $7 Billion Deal, FT Says（抜粋）&lt;/p&gt;</content:encoded>
-      <wire:publisher>Bloomberg</wire:publisher>
-      <wire:foundAt>yahoo_news_jp_bloomberg</wire:foundAt>
-      <wire:platform>Yahoo!ニュース日本</wire:platform>
-      <wire:relation>repost</wire:relation>
-      <wire:contentLevel>full</wire:contentLevel>
-      <wire:confidence>1.0</wire:confidence>
-      <wire:summarySource>extractive lead</wire:summarySource>
-      <wire:bodySource>article page structured data</wire:bodySource>
-      <wire:canonicalUrl>https://news.yahoo.co.jp/articles/dd83972e974da38762b8ca26d5e593c05b6d1e48</wire:canonicalUrl>
-      <wire:evidence>publisher-specific Yahoo media endpoint: Bloomberg</wire:evidence>
-    </item>
   </channel>
 </rss>
