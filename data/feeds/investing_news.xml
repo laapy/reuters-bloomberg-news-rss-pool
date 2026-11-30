@@ -1,11 +1,96 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0">
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wire="urn:reuters-bloomberg-rss-pool:v1" version="2.0">
   <channel>
     <title>Investing.com — diagnostic source feed</title>
     <link>https://www.investing.com/rss/news.rss</link>
     <description>Diagnostic feed grouped by acquisition connector.</description>
     <language>mul</language>
-    <lastBuildDate>Sun, 29 Nov 2026 20:48:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 02:31:44 +0000</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>BOJ chief signals strong chance of December rate hike</title>
+      <link>https://www.investing.com/news/economy-news/boj-will-make-appropriate-rate-decision-including-at-next-meeting-ueda-says-5054797</link>
+      <guid isPermaLink="false">e305c545d85b09c834edd569</guid>
+      <pubDate>Mon, 30 Nov 2026 02:07:11 +0000</pubDate>
+      <description />
+      <dc:creator>Reuters</dc:creator>
+      <wire:publisher>Reuters</wire:publisher>
+      <wire:foundAt>investing_news</wire:foundAt>
+      <wire:platform>Investing.com</wire:platform>
+      <wire:relation>repost</wire:relation>
+      <wire:contentLevel>link_only</wire:contentLevel>
+      <wire:confidence>0.99</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:canonicalUrl>https://www.investing.com/news/economy-news/boj-will-make-appropriate-rate-decision-including-at-next-meeting-ueda-says-5054797</wire:canonicalUrl>
+      <wire:evidence>structured credit: Reuters</wire:evidence>
+    </item>
+    <item>
+      <title>China’s factory sector stays in reverse, contracts for fourth time in five months</title>
+      <link>https://www.investing.com/news/economy-news/chinas-factory-activity-remains-in-contraction-in-november-5054803</link>
+      <guid isPermaLink="false">3a6301e099170b30e1d45bc0</guid>
+      <pubDate>Mon, 30 Nov 2026 02:06:57 +0000</pubDate>
+      <description />
+      <dc:creator>Reuters</dc:creator>
+      <wire:publisher>Reuters</wire:publisher>
+      <wire:foundAt>investing_news</wire:foundAt>
+      <wire:platform>Investing.com</wire:platform>
+      <wire:relation>repost</wire:relation>
+      <wire:contentLevel>link_only</wire:contentLevel>
+      <wire:confidence>0.99</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:canonicalUrl>https://www.investing.com/news/economy-news/chinas-factory-activity-remains-in-contraction-in-november-5054803</wire:canonicalUrl>
+      <wire:evidence>structured credit: Reuters</wire:evidence>
+    </item>
+    <item>
+      <title>Oil heads for first monthly loss in five on Middle East exports</title>
+      <link>https://www.investing.com/news/commodities-news/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports-5054808</link>
+      <guid isPermaLink="false">ab05cc8c00d9cc0dec1369fd</guid>
+      <pubDate>Mon, 30 Nov 2026 01:49:08 +0000</pubDate>
+      <description />
+      <dc:creator>Reuters</dc:creator>
+      <wire:publisher>Reuters</wire:publisher>
+      <wire:foundAt>investing_news</wire:foundAt>
+      <wire:platform>Investing.com</wire:platform>
+      <wire:relation>repost</wire:relation>
+      <wire:contentLevel>link_only</wire:contentLevel>
+      <wire:confidence>0.99</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:canonicalUrl>https://www.investing.com/news/commodities-news/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports-5054808</wire:canonicalUrl>
+      <wire:evidence>structured credit: Reuters</wire:evidence>
+    </item>
+    <item>
+      <title>Dollar hovers near 20-month high on AI rally, hawkish Fed bets</title>
+      <link>https://www.investing.com/news/economy-news/dollar-hovers-near-20month-high-on-ai-rally-hawkish-fed-bets-5054807</link>
+      <guid isPermaLink="false">1603838fc247503dd737c33f</guid>
+      <pubDate>Mon, 30 Nov 2026 01:48:41 +0000</pubDate>
+      <description />
+      <dc:creator>Reuters</dc:creator>
+      <wire:publisher>Reuters</wire:publisher>
+      <wire:foundAt>investing_news</wire:foundAt>
+      <wire:platform>Investing.com</wire:platform>
+      <wire:relation>repost</wire:relation>
+      <wire:contentLevel>link_only</wire:contentLevel>
+      <wire:confidence>0.99</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:canonicalUrl>https://www.investing.com/news/economy-news/dollar-hovers-near-20month-high-on-ai-rally-hawkish-fed-bets-5054807</wire:canonicalUrl>
+      <wire:evidence>structured credit: Reuters</wire:evidence>
+    </item>
+    <item>
+      <title>SpaceX says report Iran used Starlink to attack US forces is ’patently false’</title>
+      <link>https://www.investing.com/news/stock-market-news/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports-5054432</link>
+      <guid isPermaLink="false">34b4b6f1bea6d10f97262db9</guid>
+      <pubDate>Mon, 30 Nov 2026 01:42:39 +0000</pubDate>
+      <description />
+      <dc:creator>Reuters</dc:creator>
+      <wire:publisher>Reuters</wire:publisher>
+      <wire:foundAt>investing_news</wire:foundAt>
+      <wire:platform>Investing.com</wire:platform>
+      <wire:relation>repost</wire:relation>
+      <wire:contentLevel>link_only</wire:contentLevel>
+      <wire:confidence>0.99</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:canonicalUrl>https://www.investing.com/news/stock-market-news/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports-5054432</wire:canonicalUrl>
+      <wire:evidence>structured credit: Reuters</wire:evidence>
+    </item>
   </channel>
 </rss>
