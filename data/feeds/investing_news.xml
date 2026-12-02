@@ -1,11 +1,62 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0">
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wire="urn:reuters-bloomberg-rss-pool:v1" version="2.0">
   <channel>
     <title>Investing.com — diagnostic source feed</title>
     <link>https://www.investing.com/rss/news.rss</link>
     <description>Diagnostic feed grouped by acquisition connector.</description>
     <language>mul</language>
-    <lastBuildDate>Tue, 01 Dec 2026 23:00:10 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 18:07:41 +0000</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Lutnick to testify before Senate panel on December 17</title>
+      <link>https://www.investing.com/news/stock-market-news/lutnick-to-testify-before-senate-banking-committee-on-december-17-5062128</link>
+      <guid isPermaLink="false">e43d2f9426f0373443eab409</guid>
+      <pubDate>Wed, 02 Dec 2026 17:42:32 +0000</pubDate>
+      <description />
+      <dc:creator>Reuters</dc:creator>
+      <wire:publisher>Reuters</wire:publisher>
+      <wire:foundAt>investing_news</wire:foundAt>
+      <wire:platform>Investing.com</wire:platform>
+      <wire:relation>repost</wire:relation>
+      <wire:contentLevel>link_only</wire:contentLevel>
+      <wire:confidence>0.99</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:canonicalUrl>https://www.investing.com/news/stock-market-news/lutnick-to-testify-before-senate-banking-committee-on-december-17-5062128</wire:canonicalUrl>
+      <wire:evidence>structured credit: Reuters</wire:evidence>
+    </item>
+    <item>
+      <title>Bank buffers still needed even in downturn, ECB VP says</title>
+      <link>https://www.investing.com/news/economy-news/bank-buffers-still-needed-even-in-downturn-ecb-vp-says-5062209</link>
+      <guid isPermaLink="false">bd76ef5b1680ec2083e38476</guid>
+      <pubDate>Wed, 02 Dec 2026 17:36:48 +0000</pubDate>
+      <description />
+      <dc:creator>Reuters</dc:creator>
+      <wire:publisher>Reuters</wire:publisher>
+      <wire:foundAt>investing_news</wire:foundAt>
+      <wire:platform>Investing.com</wire:platform>
+      <wire:relation>repost</wire:relation>
+      <wire:contentLevel>link_only</wire:contentLevel>
+      <wire:confidence>0.99</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:canonicalUrl>https://www.investing.com/news/economy-news/bank-buffers-still-needed-even-in-downturn-ecb-vp-says-5062209</wire:canonicalUrl>
+      <wire:evidence>structured credit: Reuters</wire:evidence>
+    </item>
+    <item>
+      <title>How Ford’s investigation into SUV exhaust defects unfolded</title>
+      <link>https://www.investing.com/news/stock-market-news/how-fords-investigation-into-suv-exhaust-defects-unfolded-5062208</link>
+      <guid isPermaLink="false">3c70fd8e32a1ec6e87b9f252</guid>
+      <pubDate>Wed, 02 Dec 2026 17:36:37 +0000</pubDate>
+      <description />
+      <dc:creator>Reuters</dc:creator>
+      <wire:publisher>Reuters</wire:publisher>
+      <wire:foundAt>investing_news</wire:foundAt>
+      <wire:platform>Investing.com</wire:platform>
+      <wire:relation>repost</wire:relation>
+      <wire:contentLevel>link_only</wire:contentLevel>
+      <wire:confidence>0.99</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:canonicalUrl>https://www.investing.com/news/stock-market-news/how-fords-investigation-into-suv-exhaust-defects-unfolded-5062208</wire:canonicalUrl>
+      <wire:evidence>structured credit: Reuters</wire:evidence>
+    </item>
   </channel>
 </rss>
