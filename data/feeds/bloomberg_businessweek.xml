@@ -1,62 +1,11 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wire="urn:reuters-bloomberg-rss-pool:v1" version="2.0">
+<rss version="2.0">
   <channel>
     <title>Bloomberg — diagnostic source feed</title>
     <link>https://feeds.bloomberg.com/businessweek/news.rss</link>
     <description>Diagnostic feed grouped by acquisition connector.</description>
     <language>mul</language>
-    <lastBuildDate>Sat, 05 Dec 2026 10:31:10 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 19:08:30 +0000</lastBuildDate>
     <ttl>30</ttl>
-    <item>
-      <title>Eisenkot’s Israel Coalition Awaits Rabbis’ Verdict After Shabbat</title>
-      <link>https://www.bloomberg.com/news/newsletters/2026-12-04/eisenkot-s-israel-coalition-awaits-rabbis-verdict-after-shabbat</link>
-      <guid isPermaLink="false">1b26fb3d79e445538be9ab3a</guid>
-      <pubDate>Fri, 04 Dec 2026 18:22:49 +0000</pubDate>
-      <description>The country is on edge as a Sunday deadline approaches.</description>
-      <dc:creator>Dan Williams</dc:creator>
-      <wire:publisher>Bloomberg</wire:publisher>
-      <wire:foundAt>bloomberg_businessweek</wire:foundAt>
-      <wire:platform>Bloomberg</wire:platform>
-      <wire:relation>original</wire:relation>
-      <wire:contentLevel>summary</wire:contentLevel>
-      <wire:confidence>1.0</wire:confidence>
-      <wire:summarySource>RSS description</wire:summarySource>
-      <wire:canonicalUrl>https://www.bloomberg.com/news/newsletters/2026-12-04/eisenkot-s-israel-coalition-awaits-rabbis-verdict-after-shabbat</wire:canonicalUrl>
-      <wire:evidence>publisher-owned endpoint: Bloomberg</wire:evidence>
-    </item>
-    <item>
-      <title>How AI Is Being Used in MBA Classes to Stress-Test Student Ideas</title>
-      <link>https://www.bloomberg.com/news/articles/2026-12-04/how-ai-is-being-used-in-mba-classes-to-stress-test-student-ideas</link>
-      <guid isPermaLink="false">21de4a101814514e368932d4</guid>
-      <pubDate>Fri, 04 Dec 2026 13:00:14 +0000</pubDate>
-      <description>A Columbia Business School professor explains how using ChatGPT to challenge students’ ideas can strengthen critical thinking rather than replace it.</description>
-      <dc:creator>Dan Wang</dc:creator>
-      <wire:publisher>Bloomberg</wire:publisher>
-      <wire:foundAt>bloomberg_businessweek</wire:foundAt>
-      <wire:platform>Bloomberg</wire:platform>
-      <wire:relation>original</wire:relation>
-      <wire:contentLevel>summary</wire:contentLevel>
-      <wire:confidence>1.0</wire:confidence>
-      <wire:summarySource>RSS description</wire:summarySource>
-      <wire:canonicalUrl>https://www.bloomberg.com/news/articles/2026-12-04/how-ai-is-being-used-in-mba-classes-to-stress-test-student-ideas</wire:canonicalUrl>
-      <wire:evidence>publisher-owned endpoint: Bloomberg</wire:evidence>
-    </item>
-    <item>
-      <title>Immigrants Find New Jobs in Tijuana, Mexicali Amid Trump Border Crackdown</title>
-      <link>https://www.bloomberg.com/news/articles/2026-12-04/immigrants-find-new-jobs-in-tijuana-mexicali-amid-trump-border-crackdown</link>
-      <guid isPermaLink="false">db842c23e301a3809a8a43f2</guid>
-      <pubDate>Fri, 04 Dec 2026 11:00:15 +0000</pubDate>
-      <description>Displaced people unable to enter the US amid Trump’s crackdown are finding jobs, community and ample opportunities in northern Mexico.</description>
-      <dc:creator>Michael Scott Moore</dc:creator>
-      <wire:publisher>Bloomberg</wire:publisher>
-      <wire:foundAt>bloomberg_businessweek</wire:foundAt>
-      <wire:platform>Bloomberg</wire:platform>
-      <wire:relation>original</wire:relation>
-      <wire:contentLevel>summary</wire:contentLevel>
-      <wire:confidence>1.0</wire:confidence>
-      <wire:summarySource>RSS description</wire:summarySource>
-      <wire:canonicalUrl>https://www.bloomberg.com/news/articles/2026-12-04/immigrants-find-new-jobs-in-tijuana-mexicali-amid-trump-border-crackdown</wire:canonicalUrl>
-      <wire:evidence>publisher-owned endpoint: Bloomberg</wire:evidence>
-    </item>
   </channel>
 </rss>

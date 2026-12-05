@@ -5,7 +5,7 @@
     <link>https://www.bing.com/news/search?q=site%3Aswissinfo.ch+%28%22Reuters%22+OR+%22Bloomberg%22%29&amp;format=rss&amp;mkt=en-US</link>
     <description>Diagnostic feed grouped by acquisition connector.</description>
     <language>mul</language>
-    <lastBuildDate>Sat, 05 Dec 2026 10:31:10 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 19:08:30 +0000</lastBuildDate>
     <ttl>30</ttl>
     <item>
       <title>Swiss Regulator Finma Is Said to be Investigating Vontobel</title>
@@ -76,23 +76,19 @@
       <wire:evidence>bing discovery query match only</wire:evidence>
     </item>
     <item>
-      <title>Billions in Data Center Deals Grind to Halt After Chip Curbs</title>
-      <link>https://www.swissinfo.ch/eng/billions-in-data-center-deals-grind-to-halt-after-chip-curbs/92440076</link>
-      <guid isPermaLink="false">0fb91982e7148ccf7f695b06</guid>
-      <pubDate>Thu, 26 Nov 2026 01:19:22 +0000</pubDate>
-      <description>Lenders have hit the brakes on billions of dollars in loans tied to Chinese firms ByteDance, Alibaba and Tencent, as new US curbs on chip access threaten to upend Asia’s burgeoning AI debt financing ...</description>
-      <dc:creator>Bloomberg</dc:creator>
-      <content:encoded>&lt;p&gt;Swiss firms set to surpass $200 billion target for pledged US investments&lt;/p&gt;&lt;p&gt;Read more: Swiss firms set to surpass $200 billion target for pledged US investments&lt;/p&gt;</content:encoded>
-      <wire:publisher>Bloomberg</wire:publisher>
+      <title>FIFA Says Hackers Accessed Personal Data in Cyberattack</title>
+      <link>https://www.swissinfo.ch/eng/fifa-says-hackers-accessed-personal-data-in-cyberattack/92443793</link>
+      <guid isPermaLink="false">15ced091832e0d3237d2027f</guid>
+      <pubDate>Thu, 26 Nov 2026 06:42:00 +0000</pubDate>
+      <description>FIFA was targeted by a cyberattack that resulted in hackers accessing “personal and business information,” the football governing body said in a statement on Thursday.</description>
       <wire:foundAt>swissinfo_discovery</wire:foundAt>
       <wire:platform>SWI swissinfo.ch</wire:platform>
-      <wire:relation>repost</wire:relation>
+      <wire:relation>unknown</wire:relation>
       <wire:contentLevel>summary</wire:contentLevel>
-      <wire:confidence>0.99</wire:confidence>
+      <wire:confidence>0.35</wire:confidence>
       <wire:summarySource>RSS description</wire:summarySource>
-      <wire:bodySource>article page structured data</wire:bodySource>
-      <wire:canonicalUrl>https://www.swissinfo.ch/eng/billions-in-data-center-deals-grind-to-halt-after-chip-curbs/92440076</wire:canonicalUrl>
-      <wire:evidence>structured credit: Bloomberg</wire:evidence>
+      <wire:canonicalUrl>https://www.swissinfo.ch/eng/fifa-says-hackers-accessed-personal-data-in-cyberattack/92443793</wire:canonicalUrl>
+      <wire:evidence>bing discovery query match only</wire:evidence>
     </item>
     <item>
       <title>US Targets China, EU With New Tariffs Citing Overcapacity</title>
@@ -112,6 +108,21 @@
       <wire:bodySource>article page structured data</wire:bodySource>
       <wire:canonicalUrl>https://www.swissinfo.ch/eng/us-targets-china%2c-eu-with-new-tariffs-citing-overcapacity/92436379</wire:canonicalUrl>
       <wire:evidence>structured credit: Bloomberg</wire:evidence>
+    </item>
+    <item>
+      <title>Swiss government discusses threat of US tariffs</title>
+      <link>https://www.swissinfo.ch/eng/global-trade/the-threat-of-us-tariffs-was-discussed-in-the-bundesrat/92436423</link>
+      <guid isPermaLink="false">222fa12ccc65c3ef49ff3e73</guid>
+      <pubDate>Wed, 25 Nov 2026 08:33:00 +0000</pubDate>
+      <description>A renewed threat of tariffs from the United States was discussed by the Swiss government at its regular weekly meeting.</description>
+      <wire:foundAt>swissinfo_discovery</wire:foundAt>
+      <wire:platform>SWI swissinfo.ch</wire:platform>
+      <wire:relation>unknown</wire:relation>
+      <wire:contentLevel>summary</wire:contentLevel>
+      <wire:confidence>0.35</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:canonicalUrl>https://www.swissinfo.ch/eng/global-trade/the-threat-of-us-tariffs-was-discussed-in-the-bundesrat/92436423</wire:canonicalUrl>
+      <wire:evidence>bing discovery query match only</wire:evidence>
     </item>
     <item>
       <title>Swiss Government Proposes New Sustainability Law for Companies</title>
@@ -144,6 +155,25 @@
       <wire:evidence>bing discovery query match only</wire:evidence>
     </item>
     <item>
+      <title>Gold Deluge Keeps China’s $1 Trillion Trade Surplus in Check</title>
+      <link>https://www.swissinfo.ch/eng/gold-deluge-keeps-chinas-%241-trillion-trade-surplus-in-check/92421298</link>
+      <guid isPermaLink="false">db81747ecd3fa3bac04ab1b7</guid>
+      <pubDate>Mon, 23 Nov 2026 10:00:20 +0000</pubDate>
+      <description>China’s gold imports surged to a record $209 billion so far this year, in an unprecedented buying spree that followed a promise by top officials to make their country into the world’s marketplace ...</description>
+      <dc:creator>Bloomberg</dc:creator>
+      <content:encoded>&lt;p&gt;Swiss firms set to surpass $200 billion target for pledged US investments&lt;/p&gt;&lt;p&gt;Read more: Swiss firms set to surpass $200 billion target for pledged US investments&lt;/p&gt;</content:encoded>
+      <wire:publisher>Bloomberg</wire:publisher>
+      <wire:foundAt>swissinfo_discovery</wire:foundAt>
+      <wire:platform>SWI swissinfo.ch</wire:platform>
+      <wire:relation>repost</wire:relation>
+      <wire:contentLevel>summary</wire:contentLevel>
+      <wire:confidence>0.99</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:bodySource>article page structured data</wire:bodySource>
+      <wire:canonicalUrl>https://www.swissinfo.ch/eng/gold-deluge-keeps-chinas-%241-trillion-trade-surplus-in-check/92421298</wire:canonicalUrl>
+      <wire:evidence>structured credit: Bloomberg</wire:evidence>
+    </item>
+    <item>
       <title>Partners Group Investors Back €6.6 Billion Evergreen Split</title>
       <link>https://www.swissinfo.ch/eng/partners-group-investors-back-%e2%82%ac6%2e6-billion-evergreen-split/92424424</link>
       <guid isPermaLink="false">e957f261789f6d22b1ab222d</guid>
@@ -159,21 +189,6 @@
       <wire:evidence>bing discovery query match only</wire:evidence>
     </item>
     <item>
-      <title>Gold Deluge Keeps China’s $1 Trillion Trade Surplus in Check</title>
-      <link>https://www.swissinfo.ch/eng/gold-deluge-keeps-chinas-%241-trillion-trade-surplus-in-check/92421298</link>
-      <guid isPermaLink="false">db81747ecd3fa3bac04ab1b7</guid>
-      <pubDate>Mon, 23 Nov 2026 03:00:00 +0000</pubDate>
-      <description>China’s gold imports surged to a record $209 billion so far this year, in an unprecedented buying spree that followed a promise by top officials to make their country into the world’s marketplace ...</description>
-      <wire:foundAt>swissinfo_discovery</wire:foundAt>
-      <wire:platform>SWI swissinfo.ch</wire:platform>
-      <wire:relation>unknown</wire:relation>
-      <wire:contentLevel>summary</wire:contentLevel>
-      <wire:confidence>0.35</wire:confidence>
-      <wire:summarySource>RSS description</wire:summarySource>
-      <wire:canonicalUrl>https://www.swissinfo.ch/eng/gold-deluge-keeps-chinas-%241-trillion-trade-surplus-in-check/92421298</wire:canonicalUrl>
-      <wire:evidence>bing discovery query match only</wire:evidence>
-    </item>
-    <item>
       <title>Clariant and CD&amp;R Are in Talks to Buy Chemicals Firm Ashland</title>
       <link>https://www.swissinfo.ch/eng/clariant-and-cd%26r-are-in-talks-to-buy-chemicals-firm-ashland/92421162</link>
       <guid isPermaLink="false">0c954acd71a9b42677426cc2</guid>
@@ -186,21 +201,6 @@
       <wire:confidence>0.35</wire:confidence>
       <wire:summarySource>RSS description</wire:summarySource>
       <wire:canonicalUrl>https://www.swissinfo.ch/eng/clariant-and-cd%26r-are-in-talks-to-buy-chemicals-firm-ashland/92421162</wire:canonicalUrl>
-      <wire:evidence>bing discovery query match only</wire:evidence>
-    </item>
-    <item>
-      <title>Digital driving licences could become norm in Switzerland</title>
-      <link>https://www.swissinfo.ch/eng/various/digital-driving-licences-must-become-the-norm/91130867</link>
-      <guid isPermaLink="false">4d53721d9dd1be1c118043a5</guid>
-      <pubDate>Fri, 20 Mar 2026 03:28:00 +0000</pubDate>
-      <description>Read more: Swiss national Guénaël Mettraux becomes an ICC judge UNRWA has become a ‘war target’, says agency’s former head Read more: UNRWA has become a ‘war target’, says agency’s former head More ...</description>
-      <wire:foundAt>swissinfo_discovery</wire:foundAt>
-      <wire:platform>SWI swissinfo.ch</wire:platform>
-      <wire:relation>unknown</wire:relation>
-      <wire:contentLevel>summary</wire:contentLevel>
-      <wire:confidence>0.35</wire:confidence>
-      <wire:summarySource>RSS description</wire:summarySource>
-      <wire:canonicalUrl>https://www.swissinfo.ch/eng/various/digital-driving-licences-must-become-the-norm/91130867</wire:canonicalUrl>
       <wire:evidence>bing discovery query match only</wire:evidence>
     </item>
   </channel>
