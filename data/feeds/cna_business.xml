@@ -5,8 +5,140 @@
     <link>https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&amp;category=6936</link>
     <description>Diagnostic feed grouped by acquisition connector.</description>
     <language>mul</language>
-    <lastBuildDate>Fri, 04 Dec 2026 19:21:53 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 01:59:58 +0000</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Google, Mozilla move to ditch widely used cryptographic standard after NSA warning</title>
+      <link>https://www.channelnewsasia.com/business/google-mozilla-move-ditch-widely-used-cryptographic-standard-after-nsa-warning-6606301</link>
+      <guid isPermaLink="false">be2f2021be0d00618a3dd297</guid>
+      <pubDate>Sat, 05 Dec 2026 00:02:11 +0000</pubDate>
+      <description>WASHINGTON, Dec 4 : Web browser makers Google and Mozilla announced on Friday they were in the process of ditching a widely used cryptographic standard following an enigmatic warning from the US National Security Agency that unspecified AI-driven discoveries posed a "significant threat" to encryption. The s</description>
+      <dc:creator>CNA</dc:creator>
+      <content:encoded>&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Business&lt;/p&gt;&lt;p&gt;Google, Mozilla move to ditch widely used cryptographic standard after NSA warning&lt;/p&gt;&lt;p&gt;The US National Security Agency (NSA) logo and binary code are seen in this illustration taken December 3, 2026. REUTERS/Dado Ruvic/Illustration&lt;/p&gt;&lt;p&gt;05 Dec 2026 08:02AM
+(Updated: 05 Dec 2026 08:03AM)&lt;/p&gt;&lt;p&gt;Bookmark&lt;/p&gt;&lt;p&gt;Bookmark&lt;/p&gt;&lt;p&gt;Share&lt;/p&gt;&lt;p&gt;WhatsApp&lt;/p&gt;&lt;p&gt;Telegram&lt;/p&gt;&lt;p&gt;Facebook&lt;/p&gt;&lt;p&gt;Threads&lt;/p&gt;&lt;p&gt;Email&lt;/p&gt;&lt;p&gt;LinkedIn&lt;/p&gt;&lt;p&gt;Set CNA as your preferred source on Google&lt;/p&gt;&lt;p&gt;Add CNA as a trusted source to help Google better understand and surface our content in search results.&lt;/p&gt;&lt;p&gt;Read a summary of this article on FAST.&lt;/p&gt;&lt;p&gt;Get bite-sized news via a new
+cards interface. Give it a try.&lt;/p&gt;&lt;p&gt;Click here to return to FAST
+Tap here to return to FAST&lt;/p&gt;&lt;p&gt;FAST&lt;/p&gt;&lt;p&gt;WASHINGTON, Dec 4 : Web browser makers Google and Mozilla announced on Friday they were in the process of ditching a widely used cryptographic standard following an enigmatic warning from the US National Security Agency that unspecified AI-driven discoveries posed a &amp;quot;significant threat&amp;quot; to encryption. 
+The standard is based on elliptic-curve cryptography, which harnesses the mathematical properties of elliptic curves to protect data from eavesdropping or impersonation. 
+Alphabet -owned Google, which runs the Chrome browser, said in a blog post that after March 15 any users navigating to a site that uses a digital certificate minted with the help of an elliptic curve called P-256 would be presented with a full-page warning.
+Mozilla, the maker of Firefox, said in a post that it too was working to move away from certificates that use P-256, including by replacing browser components that used algorithms derived from the curve, although it provided no time frame for the changes.&lt;/p&gt;&lt;p&gt;CNA Games&lt;/p&gt;&lt;p&gt;Guess Word&lt;/p&gt;&lt;p&gt;Crack the word, one row at a time&lt;/p&gt;&lt;p&gt;Buzzword&lt;/p&gt;&lt;p&gt;Create words using the given letters&lt;/p&gt;&lt;p&gt;Mini Sudoku&lt;/p&gt;&lt;p&gt;Tiny puzzle, mighty brain teaser&lt;/p&gt;&lt;p&gt;Mini Crossword&lt;/p&gt;&lt;p&gt;Small grid, big challenge&lt;/p&gt;&lt;p&gt;Word Search&lt;/p&gt;&lt;p&gt;Spot as many words as you can&lt;/p&gt;&lt;p&gt;Show More&lt;/p&gt;&lt;p&gt;Show Less&lt;/p&gt;&lt;p&gt;Google did not immediately replay to requests for comment. Mozilla said that while it was not providing a cutoff, it was working with certificate authorities to find alternatives to P-256. It said it did not have any inside information on the underlying AI discoveries.
+Experts have looked for clues in the NSA statement, issued on Wednesday, to determine which cryptographic algorithims might be at risk. 
+Several cryptographers, including Alfred Menezes, a professor emeritus at the University of Waterloo, and Filippo Valsorda, the founder of open-source company Geomys, pointed to P-256, which is widely used across the internet even though the NSA dropped it from a list of recommendations in 2015. 
+The NSA as well as OpenAI and Anthropic, the two companies that the Financial Times reported had been behind the discoveries, did not immediately return messages about whether elliptic-curve cryptography in general or P-256 specifically was at risk.
+USED ACROSS THE WEB
+The dual announcements are among the first public moves following the NSA&amp;#x27;s warning, which was quickly echoed by a coalition of AI labs and tech firms, that it was time to hasten the world&amp;#x27;s move to post-quantum encryption – a state-of-the-art form of encryption that is meant to withstand even code-breaking efforts by powerful quantum computers. 
+Google and Mozilla&amp;#x27;s statements underlined how widely older forms of encryption are still used, especially when it comes to the cryptographically signed digital certificates that ensure that internet users are not shunted to a malicious site as they browse the web.
+Of the hundreds of millions of cryptographic certificates issued last month, a little more than half contained a P-256-derived public key, according to Avesta Hojjati, the chief technology officer at cybersecurity firm Netwrix, who cited figures from the online certificate search engine CTLogs.dev. 
+CTLogs.dev tracks more than 60 certificate authorities that use P-256, which Hojjati said magnified the circle of risk.
+&amp;quot;When a certificate authority uses P-256 to sign certificates for its customers, one key can affect millions of sites,&amp;quot; he said.
+Nadim Kobeissi, who runs the applied-cryptography consultancy Symbolic Software, said that the browser makers were moving quickly, but there was still no reason to believe that the web was on the verge of unraveling.
+&amp;quot;None of this indicates that they believe there&amp;#x27;s a practical break of P-256 today,&amp;quot; he said.&lt;/p&gt;&lt;p&gt;Source: Reuters&lt;/p&gt;&lt;p&gt;Newsletter&lt;/p&gt;&lt;p&gt;Week in Review&lt;/p&gt;&lt;p&gt;Subscribe to our Chief Editor’s Week in Review&lt;/p&gt;&lt;p&gt;Our chief editor shares analysis and picks of the week&amp;#x27;s biggest news every Saturday.&lt;/p&gt;&lt;p&gt;Sign up for our newsletters
+Get our pick of top stories and thought-provoking articles in your inbox&lt;/p&gt;&lt;p&gt;Subscribe here&lt;/p&gt;&lt;p&gt;Get the CNA app
+Stay updated with notifications for breaking news and our best stories&lt;/p&gt;&lt;p&gt;Download here&lt;/p&gt;&lt;p&gt;Get WhatsApp alerts&lt;/p&gt;&lt;p&gt;Join our channel for the top reads for the day on your preferred chat app&lt;/p&gt;&lt;p&gt;Join here&lt;/p&gt;&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Also worth reading&lt;/p&gt;&lt;p&gt;Content is loading...&lt;/p&gt;&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Expand to read the full story&lt;/p&gt;&lt;p&gt;Get bite-sized news via a new
+cards interface. Give it a try.&lt;/p&gt;&lt;p&gt;Click here to return to FAST
+Tap here to return to FAST&lt;/p&gt;&lt;p&gt;FAST&lt;/p&gt;</content:encoded>
+      <wire:publisher>Reuters</wire:publisher>
+      <wire:foundAt>cna_business</wire:foundAt>
+      <wire:platform>CNA Business</wire:platform>
+      <wire:relation>repost</wire:relation>
+      <wire:contentLevel>full</wire:contentLevel>
+      <wire:confidence>0.94</wire:confidence>
+      <wire:summarySource>article page metadata</wire:summarySource>
+      <wire:bodySource>article page structured data</wire:bodySource>
+      <wire:canonicalUrl>https://www.channelnewsasia.com/business/google-mozilla-move-ditch-widely-used-cryptographic-standard-after-nsa-warning-6606301</wire:canonicalUrl>
+      <wire:evidence>retained wire byline/source: Source: Reuters</wire:evidence>
+    </item>
+    <item>
+      <title>Trump Media transfers $25 million to cover Blockchain.com margin call, source says</title>
+      <link>https://www.channelnewsasia.com/business/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-6606276</link>
+      <guid isPermaLink="false">baec83fae7ec47a1b7770540</guid>
+      <pubDate>Fri, 04 Dec 2026 23:27:52 +0000</pubDate>
+      <description>Dec 4 : Trump Media &amp; Technology Group, parent company of the Truth Social platform used by US President Donald Trump, received a margin call from its crypto lender Blockchain.com and transferred $25 million to cover it, a person familiar with the matter told Reuters on Friday.Earlier this week, a Blockchain.</description>
+      <dc:creator>CNA</dc:creator>
+      <content:encoded>&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Business&lt;/p&gt;&lt;p&gt;Trump Media transfers $25 million to cover Blockchain.com margin call, source says&lt;/p&gt;&lt;p&gt;A man looks at this phone as a screen displays trading information about shares of Truth Social and Trump Media &amp;amp; Technology Group, outside the Nasdaq Market site in New York City, U.S., March 26, 2024. REUTERS/Brendan McDermid/File Photo&lt;/p&gt;&lt;p&gt;05 Dec 2026 07:27AM
+(Updated: 05 Dec 2026 07:29AM)&lt;/p&gt;&lt;p&gt;Bookmark&lt;/p&gt;&lt;p&gt;Bookmark&lt;/p&gt;&lt;p&gt;Share&lt;/p&gt;&lt;p&gt;WhatsApp&lt;/p&gt;&lt;p&gt;Telegram&lt;/p&gt;&lt;p&gt;Facebook&lt;/p&gt;&lt;p&gt;Threads&lt;/p&gt;&lt;p&gt;Email&lt;/p&gt;&lt;p&gt;LinkedIn&lt;/p&gt;&lt;p&gt;Set CNA as your preferred source on Google&lt;/p&gt;&lt;p&gt;Add CNA as a trusted source to help Google better understand and surface our content in search results.&lt;/p&gt;&lt;p&gt;Read a summary of this article on FAST.&lt;/p&gt;&lt;p&gt;Get bite-sized news via a new
+cards interface. Give it a try.&lt;/p&gt;&lt;p&gt;Click here to return to FAST
+Tap here to return to FAST&lt;/p&gt;&lt;p&gt;FAST&lt;/p&gt;&lt;p&gt;Dec 4 : Trump Media &amp;amp; Technology Group, parent company of the Truth Social platform used by US President Donald Trump, received a margin call from its crypto lender Blockchain.com and transferred $25 million to cover it, a person familiar with the matter told Reuters on Friday.
+Earlier this week, a Blockchain.com affiliate and a subsidiary of cryptocurrency exchange Coinbase collectively lent $450 million to the media company, pledging bitcoin as collateral, according to a filing with the US securities regulator.
+Trump Media stock has lost about 70 per cent of its value so far this year, through Friday&amp;#x27;s close.
+A margin call is a demand by a lender for a borrower to deposit additional funds or assets when the value of the collateral backing a loan falls below a required level.&lt;/p&gt;&lt;p&gt;CNA Games&lt;/p&gt;&lt;p&gt;Guess Word&lt;/p&gt;&lt;p&gt;Crack the word, one row at a time&lt;/p&gt;&lt;p&gt;Buzzword&lt;/p&gt;&lt;p&gt;Create words using the given letters&lt;/p&gt;&lt;p&gt;Mini Sudoku&lt;/p&gt;&lt;p&gt;Tiny puzzle, mighty brain teaser&lt;/p&gt;&lt;p&gt;Mini Crossword&lt;/p&gt;&lt;p&gt;Small grid, big challenge&lt;/p&gt;&lt;p&gt;Word Search&lt;/p&gt;&lt;p&gt;Spot as many words as you can&lt;/p&gt;&lt;p&gt;Show More&lt;/p&gt;&lt;p&gt;Show Less&lt;/p&gt;&lt;p&gt;Bitcoin, the world&amp;#x27;s largest cryptocurrency, was last down 4 per cent, and has lost over 20 per cent month-to-date. The sharp decline in its value could pressure borrowers who have pledged the cryptocurrency as collateral, and this might trigger margin calls. The selloff followed an unusual call by US technology firms for stronger cryptography, which fueled concerns about the security of an industry built on encryption.
+Blockchain.com declined to comment.
+A Coinbase spokesperson said it was one of the largest providers of crypto financing products to institutions, but did not comment on the Trump Media loan.
+&amp;quot;We offer financing on arm&amp;#x27;s-length, commercial terms, and have extended hundreds of loans in the last year,&amp;quot; the spokesperson said. &amp;quot;At the end of the third quarter we had about $2 billion in loans outstanding. As disclosed in our SEC filings, our institutional loans are fully collateralized.”
+Coinbase Lender contributed $250 million, while the remaining $200 million came from Blockchain.com Lender, the Trump Media filing showed.
+The sharp decline in cryptocurrency prices has made bitcoin-backed borrowing more vulnerable to market swings, as falling asset values can leave loans undercollateralized and force borrowers to pledge additional assets to meet lenders&amp;#x27; requirements.
+Late last month, Trump Media had faced the possibility of a nearly $1 billion cash demand from convertible debt holders. On November 30, Trump Media announced it had obtained roughly $450 million in new financing, secured by bitcoin, the net proceeds of which were exclusively used to repurchase the notes.&lt;/p&gt;&lt;p&gt;Source: Reuters&lt;/p&gt;&lt;p&gt;Newsletter&lt;/p&gt;&lt;p&gt;Week in Review&lt;/p&gt;&lt;p&gt;Subscribe to our Chief Editor’s Week in Review&lt;/p&gt;&lt;p&gt;Our chief editor shares analysis and picks of the week&amp;#x27;s biggest news every Saturday.&lt;/p&gt;&lt;p&gt;Sign up for our newsletters
+Get our pick of top stories and thought-provoking articles in your inbox&lt;/p&gt;&lt;p&gt;Subscribe here&lt;/p&gt;&lt;p&gt;Get the CNA app
+Stay updated with notifications for breaking news and our best stories&lt;/p&gt;&lt;p&gt;Download here&lt;/p&gt;&lt;p&gt;Get WhatsApp alerts&lt;/p&gt;&lt;p&gt;Join our channel for the top reads for the day on your preferred chat app&lt;/p&gt;&lt;p&gt;Join here&lt;/p&gt;&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Also worth reading&lt;/p&gt;&lt;p&gt;Content is loading...&lt;/p&gt;&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Expand to read the full story&lt;/p&gt;&lt;p&gt;Get bite-sized news via a new
+cards interface. Give it a try.&lt;/p&gt;&lt;p&gt;Click here to return to FAST
+Tap here to return to FAST&lt;/p&gt;&lt;p&gt;FAST&lt;/p&gt;</content:encoded>
+      <wire:publisher>Reuters</wire:publisher>
+      <wire:foundAt>cna_business</wire:foundAt>
+      <wire:platform>CNA Business</wire:platform>
+      <wire:relation>repost</wire:relation>
+      <wire:contentLevel>full</wire:contentLevel>
+      <wire:confidence>0.94</wire:confidence>
+      <wire:summarySource>article page metadata</wire:summarySource>
+      <wire:bodySource>article page structured data</wire:bodySource>
+      <wire:canonicalUrl>https://www.channelnewsasia.com/business/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-6606276</wire:canonicalUrl>
+      <wire:evidence>retained wire byline/source: Source: Reuters</wire:evidence>
+    </item>
+    <item>
+      <title>Anthropic and OpenAI systems vulnerable to Chinese state hackers, FT reports</title>
+      <link>https://www.channelnewsasia.com/business/anthropic-and-openai-systems-vulnerable-chinese-state-hackers-ft-reports-6605986</link>
+      <guid isPermaLink="false">c3d22e20a630de0f998a63dd</guid>
+      <pubDate>Fri, 04 Dec 2026 20:11:35 +0000</pubDate>
+      <description>Dec 4 : Anthropic and OpenAI's sophisticated AI models remain highly vulnerable to Chinese and other nation-state hackers, the Financial Times reported on Friday, citing security reviews that have identified their potential exposure to catastrophic misuse.The frontier AI labs are currently classified at or ju</description>
+      <dc:creator>CNA</dc:creator>
+      <content:encoded>&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Business&lt;/p&gt;&lt;p&gt;Anthropic and OpenAI systems vulnerable to Chinese state hackers, FT reports&lt;/p&gt;&lt;p&gt;Anthropic and OpenAI logos in this illustration taken June 5, 2026. REUTERS/Dado Ruvic/Illustration&lt;/p&gt;&lt;p&gt;05 Dec 2026 04:11AM
+(Updated: 05 Dec 2026 04:34AM)&lt;/p&gt;&lt;p&gt;Bookmark&lt;/p&gt;&lt;p&gt;Bookmark&lt;/p&gt;&lt;p&gt;Share&lt;/p&gt;&lt;p&gt;WhatsApp&lt;/p&gt;&lt;p&gt;Telegram&lt;/p&gt;&lt;p&gt;Facebook&lt;/p&gt;&lt;p&gt;Threads&lt;/p&gt;&lt;p&gt;Email&lt;/p&gt;&lt;p&gt;LinkedIn&lt;/p&gt;&lt;p&gt;Set CNA as your preferred source on Google&lt;/p&gt;&lt;p&gt;Add CNA as a trusted source to help Google better understand and surface our content in search results.&lt;/p&gt;&lt;p&gt;Read a summary of this article on FAST.&lt;/p&gt;&lt;p&gt;Get bite-sized news via a new
+cards interface. Give it a try.&lt;/p&gt;&lt;p&gt;Click here to return to FAST
+Tap here to return to FAST&lt;/p&gt;&lt;p&gt;FAST&lt;/p&gt;&lt;p&gt;Dec 4 : Anthropic and OpenAI&amp;#x27;s sophisticated AI models remain highly vulnerable to Chinese and other nation-state hackers, the Financial Times reported on Friday, citing security reviews that have identified their potential exposure to catastrophic misuse.
+The frontier AI labs are currently classified at or just below security level 3 out of a maximum of five levels on a widely accepted set of standards authored by the Rand Corporation, the report said, citing two people familiar with the matter.
+Reuters could not independently verify the report. Anthropic and OpenAI did not immediately respond to Reuters&amp;#x27; requests for comment.
+The report comes as leading US companies, including Anthropic and OpenAI, urge for immediate adoption of advanced encryption amid growing concerns over AI models&amp;#x27; ability to solve complex mathematical problems.
+The US National Security Agency said on Wednesday unspecified discoveries by leading AI companies pose a &amp;quot;significant threat&amp;quot; to encryption, but a joint statement it issued with other US officials noted that the risk was not immediate and widespread.
+Anthropic Chief Science Officer Jared Kaplan warned on Friday against allowing AI systems to improve themselves without human oversight, citing uncertainties about the safety of increasingly powerful models. Kaplan also called for independent evaluators to be given access to AI developers&amp;#x27; internal systems to assess their models&amp;#x27; capabilities and safety measures.&lt;/p&gt;&lt;p&gt;Source: Reuters&lt;/p&gt;&lt;p&gt;Newsletter&lt;/p&gt;&lt;p&gt;Week in Review&lt;/p&gt;&lt;p&gt;Subscribe to our Chief Editor’s Week in Review&lt;/p&gt;&lt;p&gt;Our chief editor shares analysis and picks of the week&amp;#x27;s biggest news every Saturday.&lt;/p&gt;&lt;p&gt;Sign up for our newsletters
+Get our pick of top stories and thought-provoking articles in your inbox&lt;/p&gt;&lt;p&gt;Subscribe here&lt;/p&gt;&lt;p&gt;Get the CNA app
+Stay updated with notifications for breaking news and our best stories&lt;/p&gt;&lt;p&gt;Download here&lt;/p&gt;&lt;p&gt;Get WhatsApp alerts&lt;/p&gt;&lt;p&gt;Join our channel for the top reads for the day on your preferred chat app&lt;/p&gt;&lt;p&gt;Join here&lt;/p&gt;&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Also worth reading&lt;/p&gt;&lt;p&gt;Content is loading...&lt;/p&gt;&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Expand to read the full story&lt;/p&gt;&lt;p&gt;Get bite-sized news via a new
+cards interface. Give it a try.&lt;/p&gt;&lt;p&gt;Click here to return to FAST
+Tap here to return to FAST&lt;/p&gt;&lt;p&gt;FAST&lt;/p&gt;</content:encoded>
+      <wire:publisher>Reuters</wire:publisher>
+      <wire:foundAt>cna_business</wire:foundAt>
+      <wire:platform>CNA Business</wire:platform>
+      <wire:relation>repost</wire:relation>
+      <wire:contentLevel>full</wire:contentLevel>
+      <wire:confidence>0.94</wire:confidence>
+      <wire:summarySource>article page metadata</wire:summarySource>
+      <wire:bodySource>article page structured data</wire:bodySource>
+      <wire:canonicalUrl>https://www.channelnewsasia.com/business/anthropic-and-openai-systems-vulnerable-chinese-state-hackers-ft-reports-6605986</wire:canonicalUrl>
+      <wire:evidence>retained wire byline/source: Source: Reuters</wire:evidence>
+    </item>
+    <item>
+      <title>TSMC to invest additional $100 billion in US</title>
+      <link>https://www.channelnewsasia.com/business/tsmc-invest-additional-100-billion-in-us-6605976</link>
+      <guid isPermaLink="false">ec6c0fe19bdeb105b2d36a26</guid>
+      <pubDate>Fri, 04 Dec 2026 20:07:41 +0000</pubDate>
+      <description>Dec 4 : Taiwanese chipmaker TSMC will invest an additional $100 billion in the US, on top of the planned $265 billion announced so far, CEO CC Wei said on Friday during the groundbreaking ceremony for the fifth phase of the company's Phoenix campus.</description>
+      <dc:creator>CNA</dc:creator>
+      <content:encoded>&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Business&lt;/p&gt;&lt;p&gt;TSMC to invest additional $100 billion in US&lt;/p&gt;&lt;p&gt;Taiwanese Semiconductor Manufacturing Company (TSMC), in Phoenix, Arizona, US, December 3, 2026. REUTERS/Rebecca Noble&lt;/p&gt;&lt;p&gt;Taiwanese Semiconductor Manufacturing Company (TSMC) in Phoenix, Arizona, US, December 3, 2026. REUTERS/Rebecca Noble&lt;/p&gt;&lt;p&gt;Taiwanese Semiconductor Manufacturing Company (TSMC) in Phoenix, Arizona, US, December 3, 2026. REUTERS/Rebecca Noble&lt;/p&gt;&lt;p&gt;Taiwanese Semiconductor Manufacturing Company (TSMC) in Phoenix, Arizona, US, December 3, 2026. REUTERS/Rebecca Noble&lt;/p&gt;&lt;p&gt;05 Dec 2026 04:07AM
+(Updated: 05 Dec 2026 04:22AM)&lt;/p&gt;&lt;p&gt;Bookmark&lt;/p&gt;&lt;p&gt;Bookmark&lt;/p&gt;&lt;p&gt;Share&lt;/p&gt;&lt;p&gt;WhatsApp&lt;/p&gt;&lt;p&gt;Telegram&lt;/p&gt;&lt;p&gt;Facebook&lt;/p&gt;&lt;p&gt;Threads&lt;/p&gt;&lt;p&gt;Email&lt;/p&gt;&lt;p&gt;LinkedIn&lt;/p&gt;&lt;p&gt;Set CNA as your preferred source on Google&lt;/p&gt;&lt;p&gt;Add CNA as a trusted source to help Google better understand and surface our content in search results.&lt;/p&gt;&lt;p&gt;Read a summary of this article on FAST.&lt;/p&gt;&lt;p&gt;Get bite-sized news via a new
+cards interface. Give it a try.&lt;/p&gt;&lt;p&gt;Click here to return to FAST
+Tap here to return to FAST&lt;/p&gt;&lt;p&gt;FAST&lt;/p&gt;&lt;p&gt;Dec 4 : Taiwanese chipmaker TSMC will invest an additional $100 billion in the US, on top of the planned $265 billion announced so far, CEO CC Wei said on Friday during the groundbreaking ceremony for the fifth phase of the company&amp;#x27;s Phoenix campus.&lt;/p&gt;&lt;p&gt;Source: Reuters&lt;/p&gt;&lt;p&gt;Newsletter&lt;/p&gt;&lt;p&gt;Week in Review&lt;/p&gt;&lt;p&gt;Subscribe to our Chief Editor’s Week in Review&lt;/p&gt;&lt;p&gt;Our chief editor shares analysis and picks of the week&amp;#x27;s biggest news every Saturday.&lt;/p&gt;&lt;p&gt;Sign up for our newsletters
+Get our pick of top stories and thought-provoking articles in your inbox&lt;/p&gt;&lt;p&gt;Subscribe here&lt;/p&gt;&lt;p&gt;Get the CNA app
+Stay updated with notifications for breaking news and our best stories&lt;/p&gt;&lt;p&gt;Download here&lt;/p&gt;&lt;p&gt;Get WhatsApp alerts&lt;/p&gt;&lt;p&gt;Join our channel for the top reads for the day on your preferred chat app&lt;/p&gt;&lt;p&gt;Join here&lt;/p&gt;&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Also worth reading&lt;/p&gt;&lt;p&gt;Content is loading...&lt;/p&gt;&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Expand to read the full story&lt;/p&gt;&lt;p&gt;Get bite-sized news via a new
+cards interface. Give it a try.&lt;/p&gt;&lt;p&gt;Click here to return to FAST
+Tap here to return to FAST&lt;/p&gt;&lt;p&gt;FAST&lt;/p&gt;</content:encoded>
+      <wire:publisher>Reuters</wire:publisher>
+      <wire:foundAt>cna_business</wire:foundAt>
+      <wire:platform>CNA Business</wire:platform>
+      <wire:relation>repost</wire:relation>
+      <wire:contentLevel>full</wire:contentLevel>
+      <wire:confidence>0.94</wire:confidence>
+      <wire:summarySource>article page metadata</wire:summarySource>
+      <wire:bodySource>article page structured data</wire:bodySource>
+      <wire:canonicalUrl>https://www.channelnewsasia.com/business/tsmc-invest-additional-100-billion-in-us-6605976</wire:canonicalUrl>
+      <wire:evidence>retained wire byline/source: Source: Reuters</wire:evidence>
+    </item>
     <item>
       <title>Honda set to name Mahito Shikama as president, Nikkei reports</title>
       <link>https://www.channelnewsasia.com/business/honda-set-name-mahito-shikama-president-nikkei-reports-6605796</link>
@@ -181,7 +313,8 @@ Tap here to return to FAST&lt;/p&gt;&lt;p&gt;FAST&lt;/p&gt;</content:encoded>
       <pubDate>Fri, 04 Dec 2026 15:49:09 +0000</pubDate>
       <description>Dec 4 : The New York Times said on Friday it was shutting down its application programming interfaces (APIs) to protect its intellectual property from unauthorized use.APIs let developers pull a publisher's content or data directly into their own apps and projects.The company is no longer accepting new</description>
       <dc:creator>CNA</dc:creator>
-      <content:encoded>&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Business&lt;/p&gt;&lt;p&gt;New York Times to shut down APIs to protect content from unauthorized use&lt;/p&gt;&lt;p&gt;People walk by The New York Times building in Manhattan, New York City, U.S., September 16, 2025. REUTERS/Kylie Cooper&lt;/p&gt;&lt;p&gt;04 Dec 2026 11:49PM&lt;/p&gt;&lt;p&gt;Bookmark&lt;/p&gt;&lt;p&gt;Bookmark&lt;/p&gt;&lt;p&gt;Share&lt;/p&gt;&lt;p&gt;WhatsApp&lt;/p&gt;&lt;p&gt;Telegram&lt;/p&gt;&lt;p&gt;Facebook&lt;/p&gt;&lt;p&gt;Threads&lt;/p&gt;&lt;p&gt;Email&lt;/p&gt;&lt;p&gt;LinkedIn&lt;/p&gt;&lt;p&gt;Set CNA as your preferred source on Google&lt;/p&gt;&lt;p&gt;Add CNA as a trusted source to help Google better understand and surface our content in search results.&lt;/p&gt;&lt;p&gt;Read a summary of this article on FAST.&lt;/p&gt;&lt;p&gt;Get bite-sized news via a new
+      <content:encoded>&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Business&lt;/p&gt;&lt;p&gt;New York Times to shut down APIs to protect content from unauthorized use&lt;/p&gt;&lt;p&gt;People walk by The New York Times building in Manhattan, New York City, U.S., September 16, 2025. REUTERS/Kylie Cooper&lt;/p&gt;&lt;p&gt;04 Dec 2026 11:49PM
+(Updated: 05 Dec 2026 06:08AM)&lt;/p&gt;&lt;p&gt;Bookmark&lt;/p&gt;&lt;p&gt;Bookmark&lt;/p&gt;&lt;p&gt;Share&lt;/p&gt;&lt;p&gt;WhatsApp&lt;/p&gt;&lt;p&gt;Telegram&lt;/p&gt;&lt;p&gt;Facebook&lt;/p&gt;&lt;p&gt;Threads&lt;/p&gt;&lt;p&gt;Email&lt;/p&gt;&lt;p&gt;LinkedIn&lt;/p&gt;&lt;p&gt;Set CNA as your preferred source on Google&lt;/p&gt;&lt;p&gt;Add CNA as a trusted source to help Google better understand and surface our content in search results.&lt;/p&gt;&lt;p&gt;Read a summary of this article on FAST.&lt;/p&gt;&lt;p&gt;Get bite-sized news via a new
 cards interface. Give it a try.&lt;/p&gt;&lt;p&gt;Click here to return to FAST
 Tap here to return to FAST&lt;/p&gt;&lt;p&gt;FAST&lt;/p&gt;&lt;p&gt;Dec 4 : The New York Times said on Friday it was shutting down its application programming interfaces (APIs) to protect its intellectual property from unauthorized use.
 APIs let developers pull a publisher&amp;#x27;s content or data directly into their own apps and projects.
@@ -277,7 +410,7 @@ Tap here to return to FAST&lt;/p&gt;&lt;p&gt;FAST&lt;/p&gt;</content:encoded>
       <pubDate>Fri, 04 Dec 2026 14:20:29 +0000</pubDate>
       <description>Dec 4 : Nvidia is expected to delay its quarterly financial report with the US Securities and Exchange Commission, Semafor reporter Rohan Goswami posted on X on Friday, citing sources. Shares were more than 6 per cent lower after the report in premarket trading. The AI chip giant did not immediately respond</description>
       <dc:creator>CNA</dc:creator>
-      <content:encoded>&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Business&lt;/p&gt;&lt;p&gt;Nvidia likely to delay its quarterly financial report, Semafor reports&lt;/p&gt;&lt;p&gt;FILE PHOTO: The NVIDIA logo and a computer motherboard in this illustration, taken on November 17, 2026. REUTERS/Dado Ruvic/Illustration/File Photo&lt;/p&gt;&lt;p&gt;NVIDIA CEO Jensen Huang is sworn in before a Senate Banking Committee hearing amid reports of extramarital affairs including one involving a suspected Chinese spy that raised questions over exports of the company&amp;#x27;s advanced AI chips to China, on Capitol Hill in Washington, DC, US, December 3, 2026. REUTERS/Jonathan Ernst&lt;/p&gt;&lt;p&gt;04 Dec 2026 10:20PM&lt;/p&gt;&lt;p&gt;Bookmark&lt;/p&gt;&lt;p&gt;Bookmark&lt;/p&gt;&lt;p&gt;Share&lt;/p&gt;&lt;p&gt;WhatsApp&lt;/p&gt;&lt;p&gt;Telegram&lt;/p&gt;&lt;p&gt;Facebook&lt;/p&gt;&lt;p&gt;Threads&lt;/p&gt;&lt;p&gt;Email&lt;/p&gt;&lt;p&gt;LinkedIn&lt;/p&gt;&lt;p&gt;Set CNA as your preferred source on Google&lt;/p&gt;&lt;p&gt;Add CNA as a trusted source to help Google better understand and surface our content in search results.&lt;/p&gt;&lt;p&gt;Read a summary of this article on FAST.&lt;/p&gt;&lt;p&gt;Get bite-sized news via a new
+      <content:encoded>&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Business&lt;/p&gt;&lt;p&gt;Nvidia likely to delay its quarterly financial report, Semafor reports&lt;/p&gt;&lt;p&gt;The NVIDIA logo and a computer motherboard can be seen in this illustration, taken on November 17, 2026. REUTERS/Dado Ruvic&lt;/p&gt;&lt;p&gt;NVIDIA CEO Jensen Huang is sworn in before a Senate Banking Committee hearing amid reports of extramarital affairs including one involving a suspected Chinese spy that raised questions over exports of the company&amp;#x27;s advanced AI chips to China, on Capitol Hill in Washington, DC, US, December 3, 2026. REUTERS/Jonathan Ernst/ File Photo&lt;/p&gt;&lt;p&gt;04 Dec 2026 10:20PM&lt;/p&gt;&lt;p&gt;Bookmark&lt;/p&gt;&lt;p&gt;Bookmark&lt;/p&gt;&lt;p&gt;Share&lt;/p&gt;&lt;p&gt;WhatsApp&lt;/p&gt;&lt;p&gt;Telegram&lt;/p&gt;&lt;p&gt;Facebook&lt;/p&gt;&lt;p&gt;Threads&lt;/p&gt;&lt;p&gt;Email&lt;/p&gt;&lt;p&gt;LinkedIn&lt;/p&gt;&lt;p&gt;Set CNA as your preferred source on Google&lt;/p&gt;&lt;p&gt;Add CNA as a trusted source to help Google better understand and surface our content in search results.&lt;/p&gt;&lt;p&gt;Read a summary of this article on FAST.&lt;/p&gt;&lt;p&gt;Get bite-sized news via a new
 cards interface. Give it a try.&lt;/p&gt;&lt;p&gt;Click here to return to FAST
 Tap here to return to FAST&lt;/p&gt;&lt;p&gt;FAST&lt;/p&gt;&lt;p&gt;Dec 4 : Nvidia is expected to delay its quarterly financial report with the US Securities and Exchange Commission, Semafor reporter Rohan Goswami posted on X on Friday, citing sources. 
 Shares were more than 6 per cent lower after the report in premarket trading. The AI chip giant did not immediately respond to a Reuters request for comment.
@@ -459,195 +592,6 @@ Tap here to return to FAST&lt;/p&gt;&lt;p&gt;FAST&lt;/p&gt;</content:encoded>
       <wire:summarySource>article page metadata</wire:summarySource>
       <wire:bodySource>article page structured data</wire:bodySource>
       <wire:canonicalUrl>https://www.channelnewsasia.com/business/europes-timeline-next-generation-encryption-must-be-sped-up-romanian-minister-says-6604791</wire:canonicalUrl>
-      <wire:evidence>retained wire byline/source: Source: Reuters</wire:evidence>
-    </item>
-    <item>
-      <title>AI adoption could boost euro zone productivity sharply, ECB's Vujcic says</title>
-      <link>https://www.channelnewsasia.com/business/ai-adoption-could-boost-euro-zone-productivity-sharply-ecbs-vujcic-says-6604621</link>
-      <guid isPermaLink="false">5b4af82c691b07a85cb614d3</guid>
-      <pubDate>Fri, 04 Dec 2026 08:20:20 +0000</pubDate>
-      <description>FRANKFURT, Dec 4 : Early AI adoption would boost euro zone productivity sharply in the coming years, even if this exposed the bloc to the risk of being cut off from a technology built elsewhere, European Central Bank Vice President Boris Vujcic said on Friday.Productivity growth has been on a declining trend</description>
-      <dc:creator>CNA</dc:creator>
-      <content:encoded>&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Business&lt;/p&gt;&lt;p&gt;AI adoption could boost euro zone productivity sharply, ECB&amp;#x27;s Vujcic says&lt;/p&gt;&lt;p&gt;FILE PHOTO: European Central Bank Vice President Boris Vujcic attends a press conference following the ECB Governing Council meeting at the guest house of the Deutsche Bundesbank in Berlin, Germany, September 10, 2026. REUTERS/Annegret Hilse/File Photo&lt;/p&gt;&lt;p&gt;European Central Bank President Christine Lagarde walks with European Central Bank Vice President Boris Vujcic, President of Deutsche Bundesbank Joachim Nagel and spokesman of European Central Bank President Wolfgang Proissl, on the day of a ECB Governing Council meeting at the guest house of the Deutsche Bundesbank in Berlin, Germany, September 10, 2026. REUTERS/Annegret Hilse REFILE - CORRECTING MONTH FROM AUGUST TO SEPTEMBER.&lt;/p&gt;&lt;p&gt;04 Dec 2026 04:20PM&lt;/p&gt;&lt;p&gt;Bookmark&lt;/p&gt;&lt;p&gt;Bookmark&lt;/p&gt;&lt;p&gt;Share&lt;/p&gt;&lt;p&gt;WhatsApp&lt;/p&gt;&lt;p&gt;Telegram&lt;/p&gt;&lt;p&gt;Facebook&lt;/p&gt;&lt;p&gt;Threads&lt;/p&gt;&lt;p&gt;Email&lt;/p&gt;&lt;p&gt;LinkedIn&lt;/p&gt;&lt;p&gt;Set CNA as your preferred source on Google&lt;/p&gt;&lt;p&gt;Add CNA as a trusted source to help Google better understand and surface our content in search results.&lt;/p&gt;&lt;p&gt;Read a summary of this article on FAST.&lt;/p&gt;&lt;p&gt;Get bite-sized news via a new
-cards interface. Give it a try.&lt;/p&gt;&lt;p&gt;Click here to return to FAST
-Tap here to return to FAST&lt;/p&gt;&lt;p&gt;FAST&lt;/p&gt;&lt;p&gt;FRANKFURT, Dec 4 : Early AI adoption would boost euro zone productivity sharply in the coming years, even if this exposed the bloc to the risk of being cut off from a technology built elsewhere, European Central Bank Vice President Boris Vujcic said on Friday.
-Productivity growth has been on a declining trend for years in Europe, putting downward pressure on potential output and leaving the 21-nation euro area as one of the slowest-growing major economies in the world, trailing the US by a wide margin.
-&amp;quot;ECB staff estimates show that swift and broad adoption could add 0.3 to 0.4 per centage points per year to euro area productivity growth over the next decade,&amp;quot; Vujcic said in a speech in Paris.
-Productivity growth has been around 0.5 per cent to 0.6 per cent a year in the past decade, slowing in the past several years as expensive energy weighs on industry, the working-age population ages and shrinks, and the bloc suffers a growing technological gap with key rivals.&lt;/p&gt;&lt;p&gt;CNA Games&lt;/p&gt;&lt;p&gt;Guess Word&lt;/p&gt;&lt;p&gt;Crack the word, one row at a time&lt;/p&gt;&lt;p&gt;Buzzword&lt;/p&gt;&lt;p&gt;Create words using the given letters&lt;/p&gt;&lt;p&gt;Mini Sudoku&lt;/p&gt;&lt;p&gt;Tiny puzzle, mighty brain teaser&lt;/p&gt;&lt;p&gt;Mini Crossword&lt;/p&gt;&lt;p&gt;Small grid, big challenge&lt;/p&gt;&lt;p&gt;Word Search&lt;/p&gt;&lt;p&gt;Spot as many words as you can&lt;/p&gt;&lt;p&gt;Show More&lt;/p&gt;&lt;p&gt;Show Less&lt;/p&gt;&lt;p&gt;Even if Europe produces just a fraction of the world&amp;#x27;s AI technology, its firms are quickly becoming users, Vujcic said.
-More than half of euro area workers now use AI in their jobs, twice the share recorded in 2024, and digital investment has expanded by 73 per cent in real terms since 2014, from 2.3 per cent of gross domestic product to 3.3 per cent by the first half of 2026, he added.
-Investment and AI use are now so large even in Europe that it is making a tangible impact on economic growth and partially offsets the drag from high oil prices.
-However, this comes with risks, Vujcic said.
-US and Chinese firms make most of the frontier models and host high-performance computing capacity.
-This has more than doubled the euro zone&amp;#x27;s intellectual property cost since the start of the decade, weighing on the current account, and leaves the bloc vulnerable to being cut off from vital technology.
-&amp;quot;So, Europe needs to build the infrastructure necessary to develop, train and deploy AI systems on its own terms,&amp;quot; Vujcic said.
-Still, these risks should not be a reason for Europe to hold back on adopting AI because the technology is transformative.
-&amp;quot;We cannot afford to repeat the experience of the 1990s and 2000s, when Europe was slow to adopt and exploit new digital technologies at scale,&amp;quot; Vujcic added.&lt;/p&gt;&lt;p&gt;Source: Reuters&lt;/p&gt;&lt;p&gt;Newsletter&lt;/p&gt;&lt;p&gt;Week in Review&lt;/p&gt;&lt;p&gt;Subscribe to our Chief Editor’s Week in Review&lt;/p&gt;&lt;p&gt;Our chief editor shares analysis and picks of the week&amp;#x27;s biggest news every Saturday.&lt;/p&gt;&lt;p&gt;Sign up for our newsletters
-Get our pick of top stories and thought-provoking articles in your inbox&lt;/p&gt;&lt;p&gt;Subscribe here&lt;/p&gt;&lt;p&gt;Get the CNA app
-Stay updated with notifications for breaking news and our best stories&lt;/p&gt;&lt;p&gt;Download here&lt;/p&gt;&lt;p&gt;Get WhatsApp alerts&lt;/p&gt;&lt;p&gt;Join our channel for the top reads for the day on your preferred chat app&lt;/p&gt;&lt;p&gt;Join here&lt;/p&gt;&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Also worth reading&lt;/p&gt;&lt;p&gt;Content is loading...&lt;/p&gt;&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Expand to read the full story&lt;/p&gt;&lt;p&gt;Get bite-sized news via a new
-cards interface. Give it a try.&lt;/p&gt;&lt;p&gt;Click here to return to FAST
-Tap here to return to FAST&lt;/p&gt;&lt;p&gt;FAST&lt;/p&gt;</content:encoded>
-      <wire:publisher>Reuters</wire:publisher>
-      <wire:foundAt>cna_business</wire:foundAt>
-      <wire:platform>CNA Business</wire:platform>
-      <wire:relation>repost</wire:relation>
-      <wire:contentLevel>full</wire:contentLevel>
-      <wire:confidence>0.94</wire:confidence>
-      <wire:summarySource>article page metadata</wire:summarySource>
-      <wire:bodySource>article page structured data</wire:bodySource>
-      <wire:canonicalUrl>https://www.channelnewsasia.com/business/ai-adoption-could-boost-euro-zone-productivity-sharply-ecbs-vujcic-says-6604621</wire:canonicalUrl>
-      <wire:evidence>retained wire byline/source: Source: Reuters</wire:evidence>
-    </item>
-    <item>
-      <title>Malaysia's AirAsia to add carbon surcharge on international routes</title>
-      <link>https://www.channelnewsasia.com/business/malaysia-airasia-carbon-surcharge-international-routes-6604421</link>
-      <guid isPermaLink="false">226ad2e8a7e9e553b42078de</guid>
-      <pubDate>Fri, 04 Dec 2026 08:06:00 +0000</pubDate>
-      <description>The carbon surcharge applies to all international flights sold and operated by AirAsia, AirAsia X, Thai AirAsia, Thai AirAsia X and Indonesia AirAsia from Jan 15.</description>
-      <dc:creator>CNA</dc:creator>
-      <content:encoded>&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Business&lt;/p&gt;&lt;p&gt;Malaysia&amp;#x27;s AirAsia to add carbon surcharge on international routes&lt;/p&gt;&lt;p&gt;The carbon surcharge applies to all international flights sold and operated by AirAsia, AirAsia X, Thai AirAsia, Thai AirAsia X and Indonesia AirAsia from Jan 15.&lt;/p&gt;&lt;p&gt;File photo. An AirAsia plane takes off at Kuala Lumpur International Airport Terminal 2 (KLIA2) in Sepang, Malaysia, Sep 18, 2026. (Photo: Reuters/Najjua Zulkefli)&lt;/p&gt;&lt;p&gt;04 Dec 2026 04:06PM&lt;/p&gt;&lt;p&gt;Bookmark&lt;/p&gt;&lt;p&gt;Bookmark&lt;/p&gt;&lt;p&gt;Share&lt;/p&gt;&lt;p&gt;WhatsApp&lt;/p&gt;&lt;p&gt;Telegram&lt;/p&gt;&lt;p&gt;Facebook&lt;/p&gt;&lt;p&gt;Threads&lt;/p&gt;&lt;p&gt;Email&lt;/p&gt;&lt;p&gt;LinkedIn&lt;/p&gt;&lt;p&gt;Set CNA as your preferred source on Google&lt;/p&gt;&lt;p&gt;Add CNA as a trusted source to help Google better understand and surface our content in search results.&lt;/p&gt;&lt;p&gt;Read a summary of this article on FAST.&lt;/p&gt;&lt;p&gt;Get bite-sized news via a new
-cards interface. Give it a try.&lt;/p&gt;&lt;p&gt;Click here to return to FAST
-Tap here to return to FAST&lt;/p&gt;&lt;p&gt;FAST&lt;/p&gt;&lt;p&gt;Malaysian budget airline AirAsia said on Friday (Dec 4) it will introduce a mandatory carbon surcharge per seat on all international flights from mid-January, to comply with a UN-backed scheme on carbon emission norms.
-The carbon surcharge applies to all international flights sold and operated by AirAsia, AirAsia X, Thai AirAsia, Thai AirAsia X and Indonesia AirAsia from Jan 15, the company said.
-Surcharges are tiered according to carbon emissions generated per passenger. 
-On short-haul flights operated by AirAsia, the surcharges range from RM2 (US$0.50) to RM6 per passenger, while on long-haul flights operated by AirAsia X, they range from RM5 to RM15 per passenger.&lt;/p&gt;&lt;p&gt;CNA Games&lt;/p&gt;&lt;p&gt;Guess Word&lt;/p&gt;&lt;p&gt;Crack the word, one row at a time&lt;/p&gt;&lt;p&gt;Buzzword&lt;/p&gt;&lt;p&gt;Create words using the given letters&lt;/p&gt;&lt;p&gt;Mini Sudoku&lt;/p&gt;&lt;p&gt;Tiny puzzle, mighty brain teaser&lt;/p&gt;&lt;p&gt;Mini Crossword&lt;/p&gt;&lt;p&gt;Small grid, big challenge&lt;/p&gt;&lt;p&gt;Word Search&lt;/p&gt;&lt;p&gt;Spot as many words as you can&lt;/p&gt;&lt;p&gt;Show More&lt;/p&gt;&lt;p&gt;Show Less&lt;/p&gt;&lt;p&gt;Rates are doubled for premium flatbed seats, reflecting the larger seat space occupied and the correspondingly higher emissions per passenger.
-The surcharge will be listed as a separate charge during the booking process, so that passengers can view the applicable amount before completing their purchase. In markets where regulators do not permit separate itemisation, the surcharge will be incorporated into the airfare.
-The International Civil Aviation Organization, a UN agency, developed the scheme in which airlines will use the funds collected to purchase carbon credits; AirAsia will additionally use the funds to purchase sustainable aviation fuel.
-According to AirAsia, the surcharges will offset about 30 per cent of per-passenger emissions on average.
-Around 130 countries have signed up for the scheme and airlines under their jurisdiction will have to buy credits by the end of January 2028 or face penalties.&lt;/p&gt;&lt;p&gt;Related:&lt;/p&gt;&lt;p&gt;Air travellers departing Singapore to pay sustainable aviation fuel levy of S$1 to S$41.60 per ticket&lt;/p&gt;&lt;p&gt;Commentary: Why impose a sustainable aviation fuel levy on passengers flying from Singapore?&lt;/p&gt;&lt;p&gt;Source: Reuters/CNA/aj&lt;/p&gt;&lt;p&gt;Newsletter&lt;/p&gt;&lt;p&gt;Week in Review&lt;/p&gt;&lt;p&gt;Subscribe to our Chief Editor’s Week in Review&lt;/p&gt;&lt;p&gt;Our chief editor shares analysis and picks of the week&amp;#x27;s biggest news every Saturday.&lt;/p&gt;&lt;p&gt;Newsletter&lt;/p&gt;&lt;p&gt;Morning Brief&lt;/p&gt;&lt;p&gt;Subscribe to CNA’s Morning Brief&lt;/p&gt;&lt;p&gt;An automated curation of our top stories to start your day.&lt;/p&gt;&lt;p&gt;Sign up for our newsletters
-Get our pick of top stories and thought-provoking articles in your inbox&lt;/p&gt;&lt;p&gt;Subscribe here&lt;/p&gt;&lt;p&gt;Get the CNA app
-Stay updated with notifications for breaking news and our best stories&lt;/p&gt;&lt;p&gt;Download here&lt;/p&gt;&lt;p&gt;Get WhatsApp alerts&lt;/p&gt;&lt;p&gt;Join our channel for the top reads for the day on your preferred chat app&lt;/p&gt;&lt;p&gt;Join here&lt;/p&gt;&lt;p&gt;Related Topics&lt;/p&gt;&lt;p&gt;AirAsia&lt;/p&gt;&lt;p&gt;aviation&lt;/p&gt;&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Also worth reading&lt;/p&gt;&lt;p&gt;Content is loading...&lt;/p&gt;&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Expand to read the full story&lt;/p&gt;&lt;p&gt;Get bite-sized news via a new
-cards interface. Give it a try.&lt;/p&gt;&lt;p&gt;Click here to return to FAST
-Tap here to return to FAST&lt;/p&gt;&lt;p&gt;FAST&lt;/p&gt;</content:encoded>
-      <wire:publisher>Reuters</wire:publisher>
-      <wire:foundAt>cna_business</wire:foundAt>
-      <wire:platform>CNA Business</wire:platform>
-      <wire:relation>repost</wire:relation>
-      <wire:contentLevel>full</wire:contentLevel>
-      <wire:confidence>0.94</wire:confidence>
-      <wire:summarySource>RSS description</wire:summarySource>
-      <wire:bodySource>article page structured data</wire:bodySource>
-      <wire:canonicalUrl>https://www.channelnewsasia.com/business/malaysia-airasia-carbon-surcharge-international-routes-6604421</wire:canonicalUrl>
-      <wire:evidence>retained wire byline/source: Source: Reuters</wire:evidence>
-    </item>
-    <item>
-      <title>Kioxia files draft registration to list shares in US</title>
-      <link>https://www.channelnewsasia.com/business/kioxia-files-draft-registration-list-shares-in-us-6604506</link>
-      <guid isPermaLink="false">5c03040e2ece4b51e29bafcb</guid>
-      <pubDate>Fri, 04 Dec 2026 07:29:03 +0000</pubDate>
-      <description>TOKYO, Dec 4 : Japanese memory chipmaker Kioxia Holdings has filed a draft registration statement to list its shares in the US, a filing showed on Friday. The specific timing of the listing and the size, price and timing of the offering are yet to be determined, the filing said.• Kioxia intends to use the s</description>
-      <dc:creator>CNA</dc:creator>
-      <content:encoded>&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Business&lt;/p&gt;&lt;p&gt;Kioxia files draft registration to list shares in US&lt;/p&gt;&lt;p&gt;A video showing Kioxia&amp;#x27;s SSD series plays during the company&amp;#x27;s technical and product briefing on the release of the next-generation AI infrastructure in Tokyo, Japan, September 3, 2026. REUTERS/Issei Kato&lt;/p&gt;&lt;p&gt;04 Dec 2026 03:29PM
-(Updated: 04 Dec 2026 05:10PM)&lt;/p&gt;&lt;p&gt;Bookmark&lt;/p&gt;&lt;p&gt;Bookmark&lt;/p&gt;&lt;p&gt;Share&lt;/p&gt;&lt;p&gt;WhatsApp&lt;/p&gt;&lt;p&gt;Telegram&lt;/p&gt;&lt;p&gt;Facebook&lt;/p&gt;&lt;p&gt;Threads&lt;/p&gt;&lt;p&gt;Email&lt;/p&gt;&lt;p&gt;LinkedIn&lt;/p&gt;&lt;p&gt;Set CNA as your preferred source on Google&lt;/p&gt;&lt;p&gt;Add CNA as a trusted source to help Google better understand and surface our content in search results.&lt;/p&gt;&lt;p&gt;Read a summary of this article on FAST.&lt;/p&gt;&lt;p&gt;Get bite-sized news via a new
-cards interface. Give it a try.&lt;/p&gt;&lt;p&gt;Click here to return to FAST
-Tap here to return to FAST&lt;/p&gt;&lt;p&gt;FAST&lt;/p&gt;&lt;p&gt;TOKYO, Dec 4 : Japanese memory chipmaker Kioxia Holdings has filed a draft registration statement to list its shares in the US, a filing showed on Friday. The specific timing of the listing and the size, price and timing of the offering are yet to be determined, the filing said.
-• Kioxia intends to use the share offering to broaden its investor base and enhance liquidity in its shares through a US listing, according to the filing
-• Kioxia also announced a share buyback equal to 25 per cent of its outstanding shares on Friday, saying it would use all or part of the proceeds to offset the offering&amp;#x27;s dilutive impact on existing shareholders
-• The buyback will be funded through 2.2 trillion yen ($13.79 billion) in dividends it received from Kioxia Corporation, a consolidated subsidiary, according to a separate filing&lt;/p&gt;&lt;p&gt;CNA Games&lt;/p&gt;&lt;p&gt;Guess Word&lt;/p&gt;&lt;p&gt;Crack the word, one row at a time&lt;/p&gt;&lt;p&gt;Buzzword&lt;/p&gt;&lt;p&gt;Create words using the given letters&lt;/p&gt;&lt;p&gt;Mini Sudoku&lt;/p&gt;&lt;p&gt;Tiny puzzle, mighty brain teaser&lt;/p&gt;&lt;p&gt;Mini Crossword&lt;/p&gt;&lt;p&gt;Small grid, big challenge&lt;/p&gt;&lt;p&gt;Word Search&lt;/p&gt;&lt;p&gt;Spot as many words as you can&lt;/p&gt;&lt;p&gt;Show More&lt;/p&gt;&lt;p&gt;Show Less&lt;/p&gt;&lt;p&gt;• Kioxia first said in May it was preparing to list its shares in the US
-• In September, Bloomberg News reported that Kioxia was considering raising at least $10 billion through a US offering of its shares, citing people familiar with the matter
-($1 = 159.5500 yen)&lt;/p&gt;&lt;p&gt;Source: Reuters&lt;/p&gt;&lt;p&gt;Newsletter&lt;/p&gt;&lt;p&gt;Week in Review&lt;/p&gt;&lt;p&gt;Subscribe to our Chief Editor’s Week in Review&lt;/p&gt;&lt;p&gt;Our chief editor shares analysis and picks of the week&amp;#x27;s biggest news every Saturday.&lt;/p&gt;&lt;p&gt;Sign up for our newsletters
-Get our pick of top stories and thought-provoking articles in your inbox&lt;/p&gt;&lt;p&gt;Subscribe here&lt;/p&gt;&lt;p&gt;Get the CNA app
-Stay updated with notifications for breaking news and our best stories&lt;/p&gt;&lt;p&gt;Download here&lt;/p&gt;&lt;p&gt;Get WhatsApp alerts&lt;/p&gt;&lt;p&gt;Join our channel for the top reads for the day on your preferred chat app&lt;/p&gt;&lt;p&gt;Join here&lt;/p&gt;&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Also worth reading&lt;/p&gt;&lt;p&gt;Content is loading...&lt;/p&gt;&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Expand to read the full story&lt;/p&gt;&lt;p&gt;Get bite-sized news via a new
-cards interface. Give it a try.&lt;/p&gt;&lt;p&gt;Click here to return to FAST
-Tap here to return to FAST&lt;/p&gt;&lt;p&gt;FAST&lt;/p&gt;</content:encoded>
-      <wire:publisher>Reuters</wire:publisher>
-      <wire:foundAt>cna_business</wire:foundAt>
-      <wire:platform>CNA Business</wire:platform>
-      <wire:relation>repost</wire:relation>
-      <wire:contentLevel>full</wire:contentLevel>
-      <wire:confidence>0.94</wire:confidence>
-      <wire:summarySource>article page metadata</wire:summarySource>
-      <wire:bodySource>article page structured data</wire:bodySource>
-      <wire:canonicalUrl>https://www.channelnewsasia.com/business/kioxia-files-draft-registration-list-shares-in-us-6604506</wire:canonicalUrl>
-      <wire:evidence>retained wire byline/source: Source: Reuters</wire:evidence>
-    </item>
-    <item>
-      <title>BOJ sees rising inflation risks, but no wage-price spiral, sources say</title>
-      <link>https://www.channelnewsasia.com/business/boj-sees-rising-inflation-risks-no-wage-price-spiral-sources-say-6604376</link>
-      <guid isPermaLink="false">98802846b9fbeb084749e9ab</guid>
-      <pubDate>Fri, 04 Dec 2026 05:50:15 +0000</pubDate>
-      <description>TOKYO, Dec 4 : The Bank of Japan expects price pressures to intensify next year due to stubbornly high producer costs, renewed food inflation, a weak yen and big government spending, people familiar with its thinking said, risks that may lead to more rate hikes than markets project.Following hawkish signals f</description>
-      <dc:creator>CNA</dc:creator>
-      <content:encoded>&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Business&lt;/p&gt;&lt;p&gt;BOJ sees rising inflation risks, but no wage-price spiral, sources say&lt;/p&gt;&lt;p&gt;FILE PHOTO: A man walks past the headquarters of the Bank of Japan in Tokyo, Japan, October 26, 2026. REUTERS/Kim Kyung-Hoon/File Photo&lt;/p&gt;&lt;p&gt;File Photo: Bank of Japan Governor Kazuo Ueda speaks during a press conference after a BOJ policy meeting in Tokyo, Japan, October 30, 2026. REUTERS/Kim Kyung-Hoon/File Photo&lt;/p&gt;&lt;p&gt;04 Dec 2026 01:50PM
-(Updated: 04 Dec 2026 02:46PM)&lt;/p&gt;&lt;p&gt;Bookmark&lt;/p&gt;&lt;p&gt;Bookmark&lt;/p&gt;&lt;p&gt;Share&lt;/p&gt;&lt;p&gt;WhatsApp&lt;/p&gt;&lt;p&gt;Telegram&lt;/p&gt;&lt;p&gt;Facebook&lt;/p&gt;&lt;p&gt;Threads&lt;/p&gt;&lt;p&gt;Email&lt;/p&gt;&lt;p&gt;LinkedIn&lt;/p&gt;&lt;p&gt;Set CNA as your preferred source on Google&lt;/p&gt;&lt;p&gt;Add CNA as a trusted source to help Google better understand and surface our content in search results.&lt;/p&gt;&lt;p&gt;Read a summary of this article on FAST.&lt;/p&gt;&lt;p&gt;Get bite-sized news via a new
-cards interface. Give it a try.&lt;/p&gt;&lt;p&gt;Click here to return to FAST
-Tap here to return to FAST&lt;/p&gt;&lt;p&gt;FAST&lt;/p&gt;&lt;p&gt;TOKYO, Dec 4 : The Bank of Japan expects price pressures to intensify next year due to stubbornly high producer costs, renewed food inflation, a weak yen and big government spending, people familiar with its thinking said, risks that may lead to more rate hikes than markets project.
-Following hawkish signals from Governor Kazuo Ueda, the BOJ is all but certain to raise its policy rate by 25 basis points to 1.5 per cent at its meeting on December 17 and 18. Many market players then see the rate rising to 1.75 per cent or 2.0 per cent by next June, before the central bank pauses.
-Some within the BOJ are worried about a surge in inflation next year that markets might be underestimating, though the central bank sees little chance of a wage-price spiral that could derail the economy, three people familiar with its thinking said.
-&amp;quot;All in all, the BOJ&amp;#x27;s focus is now squarely towards upside price risks given many factors that work to push up inflation,&amp;quot; one of the people said, a view echoed by two others. The three spoke on condition of anonymity.&lt;/p&gt;&lt;p&gt;CNA Games&lt;/p&gt;&lt;p&gt;Guess Word&lt;/p&gt;&lt;p&gt;Crack the word, one row at a time&lt;/p&gt;&lt;p&gt;Buzzword&lt;/p&gt;&lt;p&gt;Create words using the given letters&lt;/p&gt;&lt;p&gt;Mini Sudoku&lt;/p&gt;&lt;p&gt;Tiny puzzle, mighty brain teaser&lt;/p&gt;&lt;p&gt;Mini Crossword&lt;/p&gt;&lt;p&gt;Small grid, big challenge&lt;/p&gt;&lt;p&gt;Word Search&lt;/p&gt;&lt;p&gt;Spot as many words as you can&lt;/p&gt;&lt;p&gt;Show More&lt;/p&gt;&lt;p&gt;Show Less&lt;/p&gt;&lt;p&gt;WEAK YEN, MORE EXPENSIVE FOOD
-BOJ policymakers have worries about inflation next year beyond rising import costs from a weak yen, the people said, pointing to a private survey that suggests the chance of a re-acceleration of food inflation.
-Food makers surveyed on their price strategy for 2027 said they plan to raise prices for a total of 4,144 items by April, four times the number for all of 2026, according to private think tank Teikoku Databank.
-A recent spike in services producer prices also highlights broadening price pressures from a tight job market and higher fuel costs.
-Ocean freight transportation costs jumped 120 per cent in October from a year earlier, BOJ data showed, a sign the prolonged Middle East conflict is pushing up shipping costs, which could feed through to broader price increases.
-BIG GOVERNMENT SPENDING LOOMS
-A further boost to inflation could come from Prime Minister Sanae Takaichi&amp;#x27;s big spending plans, including the budget for the next fiscal year beginning in April 2027.
-Budget requests for next fiscal year totalled 143 trillion yen ($896 billion), ballooning to near pandemic-era levels. That figure may increase as many requested items do not have specified amounts, including defence spending.
-Takaichi&amp;#x27;s administration has also laid out a growth strategy that involves a 370 trillion yen ($2.3 trillion) investment plan in areas such as semiconductors, AI and economic security by 2040.
-And the inflationary impact of the coming fiscal boost is expected to be larger now that Japan&amp;#x27;s output gap has turned positive, meaning demand is outpacing the economy&amp;#x27;s supply capacity, the people said.
-Analysts have said the combination of government investment and robust corporate capital expenditure plans could intensify supply constraints and inflationary pressures.
-Already, the capital expenditure deflator, which measures how much firms pay for investment goods, rose 5.1 per cent year-on-year in both the second and third quarters of this year, jumping from a 3.8 per cent increase in the first quarter.
-And analysts say that rising demand for construction material and equipment could further accelerate wholesale inflation, which jumped 7.1 per cent in the year to October.
-The government is due to release details of its budget and the growth strategy by year-end. The BOJ will then incorporate them into a quarterly update of growth and inflation forecasts set to be released at its January policy meeting.
-&amp;quot;While household spending may be weak, private investment is showing signs of overheating. Add big public spending on top of that and you&amp;#x27;ll get pretty strong inflationary pressure,&amp;quot; said Nobuyasu Atago, a former BOJ official who is chief economist at Rakuten Securities Economic Research Institute.
-&amp;quot;Inflationary pressure could be bigger than the BOJ projects,&amp;quot; he said. &amp;quot;If so, the BOJ may need to raise rates more than markets now see.&amp;quot;
-($1 = 159.5500 yen)&lt;/p&gt;&lt;p&gt;Source: Reuters&lt;/p&gt;&lt;p&gt;Newsletter&lt;/p&gt;&lt;p&gt;Week in Review&lt;/p&gt;&lt;p&gt;Subscribe to our Chief Editor’s Week in Review&lt;/p&gt;&lt;p&gt;Our chief editor shares analysis and picks of the week&amp;#x27;s biggest news every Saturday.&lt;/p&gt;&lt;p&gt;Sign up for our newsletters
-Get our pick of top stories and thought-provoking articles in your inbox&lt;/p&gt;&lt;p&gt;Subscribe here&lt;/p&gt;&lt;p&gt;Get the CNA app
-Stay updated with notifications for breaking news and our best stories&lt;/p&gt;&lt;p&gt;Download here&lt;/p&gt;&lt;p&gt;Get WhatsApp alerts&lt;/p&gt;&lt;p&gt;Join our channel for the top reads for the day on your preferred chat app&lt;/p&gt;&lt;p&gt;Join here&lt;/p&gt;&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Also worth reading&lt;/p&gt;&lt;p&gt;Content is loading...&lt;/p&gt;&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Expand to read the full story&lt;/p&gt;&lt;p&gt;Get bite-sized news via a new
-cards interface. Give it a try.&lt;/p&gt;&lt;p&gt;Click here to return to FAST
-Tap here to return to FAST&lt;/p&gt;&lt;p&gt;FAST&lt;/p&gt;</content:encoded>
-      <wire:publisher>Reuters</wire:publisher>
-      <wire:foundAt>cna_business</wire:foundAt>
-      <wire:platform>CNA Business</wire:platform>
-      <wire:relation>repost</wire:relation>
-      <wire:contentLevel>full</wire:contentLevel>
-      <wire:confidence>0.94</wire:confidence>
-      <wire:summarySource>article page metadata</wire:summarySource>
-      <wire:bodySource>article page structured data</wire:bodySource>
-      <wire:canonicalUrl>https://www.channelnewsasia.com/business/boj-sees-rising-inflation-risks-no-wage-price-spiral-sources-say-6604376</wire:canonicalUrl>
-      <wire:evidence>retained wire byline/source: Source: Reuters</wire:evidence>
-    </item>
-    <item>
-      <title>Australian cyber breaches mount in 2026</title>
-      <link>https://www.channelnewsasia.com/business/australian-cyber-breaches-mount-in-2026-6603826</link>
-      <guid isPermaLink="false">6e51e63af56feb8324ce421b</guid>
-      <pubDate>Fri, 04 Dec 2026 04:50:31 +0000</pubDate>
-      <description>(Corrects date in the last entry to December 4)Dec 4 : Australia's Woolworths said on Friday that a cyber-security incident exposed a customer database containing 14 million member and customer records, including personal information.The breach is the latest in a series of cyber attacks targeting majo</description>
-      <dc:creator>CNA</dc:creator>
-      <content:encoded>&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Business&lt;/p&gt;&lt;p&gt;Australian cyber breaches mount in 2026&lt;/p&gt;&lt;p&gt;Computer code is displayed on multiple screens in this illustration taken on October 22, 2026. REUTERS/Dado Ruvic/Illustration&lt;/p&gt;&lt;p&gt;04 Dec 2026 12:50PM&lt;/p&gt;&lt;p&gt;Bookmark&lt;/p&gt;&lt;p&gt;Bookmark&lt;/p&gt;&lt;p&gt;Share&lt;/p&gt;&lt;p&gt;WhatsApp&lt;/p&gt;&lt;p&gt;Telegram&lt;/p&gt;&lt;p&gt;Facebook&lt;/p&gt;&lt;p&gt;Threads&lt;/p&gt;&lt;p&gt;Email&lt;/p&gt;&lt;p&gt;LinkedIn&lt;/p&gt;&lt;p&gt;Set CNA as your preferred source on Google&lt;/p&gt;&lt;p&gt;Add CNA as a trusted source to help Google better understand and surface our content in search results.&lt;/p&gt;&lt;p&gt;Read a summary of this article on FAST.&lt;/p&gt;&lt;p&gt;Get bite-sized news via a new
-cards interface. Give it a try.&lt;/p&gt;&lt;p&gt;Click here to return to FAST
-Tap here to return to FAST&lt;/p&gt;&lt;p&gt;FAST&lt;/p&gt;&lt;p&gt;(Corrects date in the last entry to December 4)
-Dec 4 : Australia&amp;#x27;s Woolworths said on Friday that a cyber-security incident exposed a customer database containing 14 million member and customer records, including personal information.
-The breach is the latest in a series of cyber attacks targeting major Australian companies, including power retailer Origin Energy and supermarket rival Coles.
-Here is a list of Australian companies that faced cyber incidents this year:&lt;/p&gt;&lt;p&gt;CNA Games&lt;/p&gt;&lt;p&gt;Guess Word&lt;/p&gt;&lt;p&gt;Crack the word, one row at a time&lt;/p&gt;&lt;p&gt;Buzzword&lt;/p&gt;&lt;p&gt;Create words using the given letters&lt;/p&gt;&lt;p&gt;Mini Sudoku&lt;/p&gt;&lt;p&gt;Tiny puzzle, mighty brain teaser&lt;/p&gt;&lt;p&gt;Mini Crossword&lt;/p&gt;&lt;p&gt;Small grid, big challenge&lt;/p&gt;&lt;p&gt;Word Search&lt;/p&gt;&lt;p&gt;Spot as many words as you can&lt;/p&gt;&lt;p&gt;Show More&lt;/p&gt;&lt;p&gt;Show Less&lt;/p&gt;&lt;p&gt;Date Company Description
-April 27 Generation Development Generation Development said its unit identified a cyber incident involving unauthorised access to a limited part of its network, with no evident impact on the unit&amp;#x27;s core systems or unauthorised transactions.
-May 5 ALS Technical services provider ALS said unauthorized third-party access to parts of its IT systems caused a &amp;#x27;temporary disruption&amp;#x27; to some of its operations.
-April 30/June 18 Australian Clinical Labs Australian Clinical Labs said an external IT provider used by its SunDoctors unit suffered a cyber incident that exposed some data, and it notified about 280,000 people who may be affected because it couldn&amp;#x27;t identify the individuals involved.
-May 26/June 18 BSP Financial BSP Financial identified unauthorised third-party access to its non-production test environment but said there was no evidence that its production systems or customer accounts were touched. It said customer funds were secure, but the third party took a portion of the test environment dataset.
-August 13 Nick Scali Furniture retailer Nick Scali reported a security incident and took certain systems offline, but said it has found no evidence of unauthorised access to its customer data.
-August 21 Origin Energy Origin Energy, the country&amp;#x27;s largest electricity and gas provider, said a late-July data breach exposed credit card and bank account details of around 900,000 current and former customers.
-September 11 NOL8 AI data infrastructure company NOL8 said its subsidiary Mighty Kingdom Games, an independent game developer, is investigating a contained cyber incident limited entirely to a part of the system used in game development.
-October 2/October 15 OFX Group Payments firm OFX Group said a cybersecurity incident gave unauthorised access to some client data, but client accounts and funds were untouched and clients suffered no financial loss from the incident.
-November 16 Coles Australia&amp;#x27;s second-largest supermarket chain Coles said it was investigating a cybersecurity incident but found no evidence that customer, team or supplier data had been compromised.
-November 16 Gratifii Loyalty and rewards technology firm Gratifii said an industry cyber incident affected Gratifii Connect, but no customer or client data was accessed or compromised.
-November 20 Bell Financial Financial services firm Bell Financial said some clients&amp;#x27; data may have been accessed during a cybersecurity incident, but did not specify when it occurred.
-November 25 Peninsula Energy Peninsula Energy said a cyber incident at its 100 per cent-owned Lance Uranium Project in Wyoming appears limited to plant and wellfield operating and control systems, while its corporate and administrative systems in the US and Australia, including payroll and finance, are unaffected.
-November 26 Flight Centre Travel Flight Centre Travel said it was investigating unusual activity in a third-party accommodation booking system that may have exposed a significant number of customer records.
-November 27/December 2 Kinatico Kinatico said it is probing a cyber incident tied to limited external AI agent-driven activity in Cited, one of its legacy solutions, where unauthorised access exposed personal details of 13 individuals, among others.
-December 4 Monash IVF One of Australia&amp;#x27;s largest reproductive healthcare firms, Monash IVF, said a data breach exposed sensitive health and treatment information for some individuals and potentially some individuals&amp;#x27; bank account and other financial details, and may have exposed personal information such as names, contact details, dates of birth, and government identifiers.
-December 4 Woolworths Australia&amp;#x27;s largest supermarket chain said it is investigating a cybersecurity incident which resulted in unauthorised access to a customer database holding about 14 million Australian member and customer records, including personal details such as first name and surname, date of birth, address, email, phone number and Everyday Rewards card number.
-(Compiled by Sneha Kumar, Nichiket Sunil and Keshav Singh Chundawat in Bengaluru; Editing by Rashmi Aich)&lt;/p&gt;&lt;p&gt;Source: Reuters&lt;/p&gt;&lt;p&gt;Newsletter&lt;/p&gt;&lt;p&gt;Week in Review&lt;/p&gt;&lt;p&gt;Subscribe to our Chief Editor’s Week in Review&lt;/p&gt;&lt;p&gt;Our chief editor shares analysis and picks of the week&amp;#x27;s biggest news every Saturday.&lt;/p&gt;&lt;p&gt;Sign up for our newsletters
-Get our pick of top stories and thought-provoking articles in your inbox&lt;/p&gt;&lt;p&gt;Subscribe here&lt;/p&gt;&lt;p&gt;Get the CNA app
-Stay updated with notifications for breaking news and our best stories&lt;/p&gt;&lt;p&gt;Download here&lt;/p&gt;&lt;p&gt;Get WhatsApp alerts&lt;/p&gt;&lt;p&gt;Join our channel for the top reads for the day on your preferred chat app&lt;/p&gt;&lt;p&gt;Join here&lt;/p&gt;&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Also worth reading&lt;/p&gt;&lt;p&gt;Content is loading...&lt;/p&gt;&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Expand to read the full story&lt;/p&gt;&lt;p&gt;Get bite-sized news via a new
-cards interface. Give it a try.&lt;/p&gt;&lt;p&gt;Click here to return to FAST
-Tap here to return to FAST&lt;/p&gt;&lt;p&gt;FAST&lt;/p&gt;</content:encoded>
-      <wire:publisher>Reuters</wire:publisher>
-      <wire:foundAt>cna_business</wire:foundAt>
-      <wire:platform>CNA Business</wire:platform>
-      <wire:relation>repost</wire:relation>
-      <wire:contentLevel>full</wire:contentLevel>
-      <wire:confidence>0.94</wire:confidence>
-      <wire:summarySource>article page metadata</wire:summarySource>
-      <wire:bodySource>article page structured data</wire:bodySource>
-      <wire:canonicalUrl>https://www.channelnewsasia.com/business/australian-cyber-breaches-mount-in-2026-6603826</wire:canonicalUrl>
       <wire:evidence>retained wire byline/source: Source: Reuters</wire:evidence>
     </item>
   </channel>
