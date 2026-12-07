@@ -5,7 +5,7 @@
     <link>https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&amp;category=6936</link>
     <description>Diagnostic feed grouped by acquisition connector.</description>
     <language>mul</language>
-    <lastBuildDate>Sun, 06 Dec 2026 18:06:26 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:31:40 +0000</lastBuildDate>
     <ttl>30</ttl>
     <item>
       <title>Blanche says US is investigating Nvidia 'because of who they are'</title>
@@ -174,139 +174,6 @@ Tap here to return to FAST&lt;/p&gt;&lt;p&gt;FAST&lt;/p&gt;</content:encoded>
       <wire:summarySource>article page metadata</wire:summarySource>
       <wire:bodySource>article page structured data</wire:bodySource>
       <wire:canonicalUrl>https://www.channelnewsasia.com/business/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-6606661</wire:canonicalUrl>
-      <wire:evidence>retained wire byline/source: Source: Reuters</wire:evidence>
-    </item>
-    <item>
-      <title>Google, Mozilla move to ditch widely used cryptographic standard after NSA warning</title>
-      <link>https://www.channelnewsasia.com/business/google-mozilla-move-ditch-widely-used-cryptographic-standard-after-nsa-warning-6606301</link>
-      <guid isPermaLink="false">be2f2021be0d00618a3dd297</guid>
-      <pubDate>Sat, 05 Dec 2026 00:02:11 +0000</pubDate>
-      <description>WASHINGTON, Dec 5 : Web browser makers Google and Mozilla announced on Friday they were in the process of ditching a widely used cryptographic standard following an enigmatic warning from the US National Security Agency that unspecified AI-driven discoveries posed a "significant threat" to encryption. The s</description>
-      <dc:creator>CNA</dc:creator>
-      <content:encoded>&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Business&lt;/p&gt;&lt;p&gt;Google, Mozilla move to ditch widely used cryptographic standard after NSA warning&lt;/p&gt;&lt;p&gt;The US National Security Agency (NSA) logo and binary code are seen in this illustration taken December 3, 2026. REUTERS/Dado Ruvic/Illustration&lt;/p&gt;&lt;p&gt;05 Dec 2026 08:02AM
-(Updated: 05 Dec 2026 10:28PM)&lt;/p&gt;&lt;p&gt;Bookmark&lt;/p&gt;&lt;p&gt;Bookmark&lt;/p&gt;&lt;p&gt;Share&lt;/p&gt;&lt;p&gt;WhatsApp&lt;/p&gt;&lt;p&gt;Telegram&lt;/p&gt;&lt;p&gt;Facebook&lt;/p&gt;&lt;p&gt;Threads&lt;/p&gt;&lt;p&gt;Email&lt;/p&gt;&lt;p&gt;LinkedIn&lt;/p&gt;&lt;p&gt;Set CNA as your preferred source on Google&lt;/p&gt;&lt;p&gt;Add CNA as a trusted source to help Google better understand and surface our content in search results.&lt;/p&gt;&lt;p&gt;Read a summary of this article on FAST.&lt;/p&gt;&lt;p&gt;Get bite-sized news via a new
-cards interface. Give it a try.&lt;/p&gt;&lt;p&gt;Click here to return to FAST
-Tap here to return to FAST&lt;/p&gt;&lt;p&gt;FAST&lt;/p&gt;&lt;p&gt;WASHINGTON, Dec 5 : Web browser makers Google and Mozilla announced on Friday they were in the process of ditching a widely used cryptographic standard following an enigmatic warning from the US National Security Agency that unspecified AI-driven discoveries posed a &amp;quot;significant threat&amp;quot; to encryption. 
-The standard is based on elliptic-curve cryptography, which harnesses the mathematical properties of elliptic curves to protect data from eavesdropping or impersonation. 
-Alphabet -owned Google, which runs the Chrome browser, said in a blog post that after March 15 any users navigating to a site that uses a digital certificate minted with the help of an elliptic curve called P-256 would be presented with a full-page warning.
-Mozilla, the maker of Firefox, said in a post that it too was working to move away from certificates that use P-256, including by replacing browser components that used algorithms derived from the curve, although it provided no time frame for the changes.&lt;/p&gt;&lt;p&gt;CNA Games&lt;/p&gt;&lt;p&gt;Guess Word&lt;/p&gt;&lt;p&gt;Crack the word, one row at a time&lt;/p&gt;&lt;p&gt;Buzzword&lt;/p&gt;&lt;p&gt;Create words using the given letters&lt;/p&gt;&lt;p&gt;Mini Sudoku&lt;/p&gt;&lt;p&gt;Tiny puzzle, mighty brain teaser&lt;/p&gt;&lt;p&gt;Mini Crossword&lt;/p&gt;&lt;p&gt;Small grid, big challenge&lt;/p&gt;&lt;p&gt;Word Search&lt;/p&gt;&lt;p&gt;Spot as many words as you can&lt;/p&gt;&lt;p&gt;Show More&lt;/p&gt;&lt;p&gt;Show Less&lt;/p&gt;&lt;p&gt;Google did not reply to requests for comment. Mozilla said that while it was not providing a cutoff, it was working with certificate authorities to find alternatives to P-256. It said it did not have any inside information on the underlying AI discoveries.
-Experts have looked for clues in the NSA statement, issued on Wednesday, to determine which cryptographic algorithms might be at risk. 
-Several cryptographers, including Alfred Menezes, a professor emeritus at the University of Waterloo, and Filippo Valsorda, the founder of open-source company Geomys, pointed to P-256, which is widely used across the internet even though the NSA dropped it from a list of recommendations in 2015. 
-The NSA did not return messages about whether elliptic-curve cryptography in general or P-256 specifically was at risk. OpenAI, one of the two companies that the Financial Times said was behind the discoveries, did not return a message seeking comment. Anthropic, the other company, declined to comment.
-USED ACROSS THE WEB
-The dual announcements are among the first public moves following the NSA&amp;#x27;s warning, which was quickly echoed by a coalition of AI labs and tech firms, that it was time to hasten the world&amp;#x27;s move to post-quantum encryption – a state-of-the-art form of encryption that is meant to withstand even code-breaking efforts by powerful quantum computers. 
-Google and Mozilla&amp;#x27;s statements underlined how widely older forms of encryption are still used, especially when it comes to the cryptographically signed digital certificates that ensure that internet users are not shunted to a malicious site as they browse the web.
-Of the hundreds of millions of cryptographic certificates issued last month, a little more than half contained a P-256-derived public key, according to Avesta Hojjati, the chief technology officer at cybersecurity firm Netwrix, who cited figures from the online certificate search engine CTLogs.dev. 
-CTLogs.dev tracks more than 60 certificate authorities that use P-256, which Hojjati said magnified the circle of risk.
-&amp;quot;When a certificate authority uses P-256 to sign certificates for its customers, one key can affect millions of sites,&amp;quot; he said.
-Nadim Kobeissi, who runs the applied-cryptography consultancy Symbolic Software, said that P-256 was likely part of a bigger family of elliptic curves that had been &amp;quot;partially weakened&amp;quot; by the recent discoveries.
-He said browser makers were moving quickly, but there was still no reason to believe that the web was on the verge of unraveling.
-&amp;quot;None of this indicates that they believe there&amp;#x27;s a practical break of P-256 today,&amp;quot; he said.&lt;/p&gt;&lt;p&gt;Source: Reuters&lt;/p&gt;&lt;p&gt;Newsletter&lt;/p&gt;&lt;p&gt;Week in Review&lt;/p&gt;&lt;p&gt;Subscribe to our Chief Editor’s Week in Review&lt;/p&gt;&lt;p&gt;Our chief editor shares analysis and picks of the week&amp;#x27;s biggest news every Saturday.&lt;/p&gt;&lt;p&gt;Sign up for our newsletters
-Get our pick of top stories and thought-provoking articles in your inbox&lt;/p&gt;&lt;p&gt;Subscribe here&lt;/p&gt;&lt;p&gt;Get the CNA app
-Stay updated with notifications for breaking news and our best stories&lt;/p&gt;&lt;p&gt;Download here&lt;/p&gt;&lt;p&gt;Get WhatsApp alerts&lt;/p&gt;&lt;p&gt;Join our channel for the top reads for the day on your preferred chat app&lt;/p&gt;&lt;p&gt;Join here&lt;/p&gt;&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Also worth reading&lt;/p&gt;&lt;p&gt;Content is loading...&lt;/p&gt;&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Expand to read the full story&lt;/p&gt;&lt;p&gt;Get bite-sized news via a new
-cards interface. Give it a try.&lt;/p&gt;&lt;p&gt;Click here to return to FAST
-Tap here to return to FAST&lt;/p&gt;&lt;p&gt;FAST&lt;/p&gt;</content:encoded>
-      <wire:publisher>Reuters</wire:publisher>
-      <wire:foundAt>cna_business</wire:foundAt>
-      <wire:platform>CNA Business</wire:platform>
-      <wire:relation>repost</wire:relation>
-      <wire:contentLevel>full</wire:contentLevel>
-      <wire:confidence>0.94</wire:confidence>
-      <wire:summarySource>article page metadata</wire:summarySource>
-      <wire:bodySource>article page structured data</wire:bodySource>
-      <wire:canonicalUrl>https://www.channelnewsasia.com/business/google-mozilla-move-ditch-widely-used-cryptographic-standard-after-nsa-warning-6606301</wire:canonicalUrl>
-      <wire:evidence>retained wire byline/source: Source: Reuters</wire:evidence>
-    </item>
-    <item>
-      <title>Trump Media transfers $25 million to cover Blockchain.com margin call, source says</title>
-      <link>https://www.channelnewsasia.com/business/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-6606276</link>
-      <guid isPermaLink="false">baec83fae7ec47a1b7770540</guid>
-      <pubDate>Fri, 04 Dec 2026 23:27:52 +0000</pubDate>
-      <description>Dec 4 : Trump Media &amp; Technology Group, parent company of the Truth Social platform used by US President Donald Trump, received a margin call from its crypto lender Blockchain.com and transferred $25 million to cover it, a person familiar with the matter told Reuters on Friday.Earlier this week, a Blockchain.</description>
-      <dc:creator>CNA</dc:creator>
-      <content:encoded>&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Business&lt;/p&gt;&lt;p&gt;Trump Media transfers $25 million to cover Blockchain.com margin call, source says&lt;/p&gt;&lt;p&gt;A man looks at this phone as a screen displays trading information about shares of Truth Social and Trump Media &amp;amp; Technology Group, outside the Nasdaq Market site in New York City, U.S., March 26, 2024. REUTERS/Brendan McDermid/File Photo&lt;/p&gt;&lt;p&gt;05 Dec 2026 07:27AM
-(Updated: 05 Dec 2026 07:29AM)&lt;/p&gt;&lt;p&gt;Bookmark&lt;/p&gt;&lt;p&gt;Bookmark&lt;/p&gt;&lt;p&gt;Share&lt;/p&gt;&lt;p&gt;WhatsApp&lt;/p&gt;&lt;p&gt;Telegram&lt;/p&gt;&lt;p&gt;Facebook&lt;/p&gt;&lt;p&gt;Threads&lt;/p&gt;&lt;p&gt;Email&lt;/p&gt;&lt;p&gt;LinkedIn&lt;/p&gt;&lt;p&gt;Set CNA as your preferred source on Google&lt;/p&gt;&lt;p&gt;Add CNA as a trusted source to help Google better understand and surface our content in search results.&lt;/p&gt;&lt;p&gt;Read a summary of this article on FAST.&lt;/p&gt;&lt;p&gt;Get bite-sized news via a new
-cards interface. Give it a try.&lt;/p&gt;&lt;p&gt;Click here to return to FAST
-Tap here to return to FAST&lt;/p&gt;&lt;p&gt;FAST&lt;/p&gt;&lt;p&gt;Dec 4 : Trump Media &amp;amp; Technology Group, parent company of the Truth Social platform used by US President Donald Trump, received a margin call from its crypto lender Blockchain.com and transferred $25 million to cover it, a person familiar with the matter told Reuters on Friday.
-Earlier this week, a Blockchain.com affiliate and a subsidiary of cryptocurrency exchange Coinbase collectively lent $450 million to the media company, pledging bitcoin as collateral, according to a filing with the US securities regulator.
-Trump Media stock has lost about 70 per cent of its value so far this year, through Friday&amp;#x27;s close.
-A margin call is a demand by a lender for a borrower to deposit additional funds or assets when the value of the collateral backing a loan falls below a required level.&lt;/p&gt;&lt;p&gt;CNA Games&lt;/p&gt;&lt;p&gt;Guess Word&lt;/p&gt;&lt;p&gt;Crack the word, one row at a time&lt;/p&gt;&lt;p&gt;Buzzword&lt;/p&gt;&lt;p&gt;Create words using the given letters&lt;/p&gt;&lt;p&gt;Mini Sudoku&lt;/p&gt;&lt;p&gt;Tiny puzzle, mighty brain teaser&lt;/p&gt;&lt;p&gt;Mini Crossword&lt;/p&gt;&lt;p&gt;Small grid, big challenge&lt;/p&gt;&lt;p&gt;Word Search&lt;/p&gt;&lt;p&gt;Spot as many words as you can&lt;/p&gt;&lt;p&gt;Show More&lt;/p&gt;&lt;p&gt;Show Less&lt;/p&gt;&lt;p&gt;Bitcoin, the world&amp;#x27;s largest cryptocurrency, was last down 4 per cent, and has lost over 20 per cent month-to-date. The sharp decline in its value could pressure borrowers who have pledged the cryptocurrency as collateral, and this might trigger margin calls. The selloff followed an unusual call by US technology firms for stronger cryptography, which fueled concerns about the security of an industry built on encryption.
-Blockchain.com declined to comment.
-A Coinbase spokesperson said it was one of the largest providers of crypto financing products to institutions, but did not comment on the Trump Media loan.
-&amp;quot;We offer financing on arm&amp;#x27;s-length, commercial terms, and have extended hundreds of loans in the last year,&amp;quot; the spokesperson said. &amp;quot;At the end of the third quarter we had about $2 billion in loans outstanding. As disclosed in our SEC filings, our institutional loans are fully collateralized.”
-Coinbase Lender contributed $250 million, while the remaining $200 million came from Blockchain.com Lender, the Trump Media filing showed.
-The sharp decline in cryptocurrency prices has made bitcoin-backed borrowing more vulnerable to market swings, as falling asset values can leave loans undercollateralized and force borrowers to pledge additional assets to meet lenders&amp;#x27; requirements.
-Late last month, Trump Media had faced the possibility of a nearly $1 billion cash demand from convertible debt holders. On November 30, Trump Media announced it had obtained roughly $450 million in new financing, secured by bitcoin, the net proceeds of which were exclusively used to repurchase the notes.&lt;/p&gt;&lt;p&gt;Source: Reuters&lt;/p&gt;&lt;p&gt;Newsletter&lt;/p&gt;&lt;p&gt;Week in Review&lt;/p&gt;&lt;p&gt;Subscribe to our Chief Editor’s Week in Review&lt;/p&gt;&lt;p&gt;Our chief editor shares analysis and picks of the week&amp;#x27;s biggest news every Saturday.&lt;/p&gt;&lt;p&gt;Sign up for our newsletters
-Get our pick of top stories and thought-provoking articles in your inbox&lt;/p&gt;&lt;p&gt;Subscribe here&lt;/p&gt;&lt;p&gt;Get the CNA app
-Stay updated with notifications for breaking news and our best stories&lt;/p&gt;&lt;p&gt;Download here&lt;/p&gt;&lt;p&gt;Get WhatsApp alerts&lt;/p&gt;&lt;p&gt;Join our channel for the top reads for the day on your preferred chat app&lt;/p&gt;&lt;p&gt;Join here&lt;/p&gt;&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Also worth reading&lt;/p&gt;&lt;p&gt;Content is loading...&lt;/p&gt;&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Expand to read the full story&lt;/p&gt;&lt;p&gt;Get bite-sized news via a new
-cards interface. Give it a try.&lt;/p&gt;&lt;p&gt;Click here to return to FAST
-Tap here to return to FAST&lt;/p&gt;&lt;p&gt;FAST&lt;/p&gt;</content:encoded>
-      <wire:publisher>Reuters</wire:publisher>
-      <wire:foundAt>cna_business</wire:foundAt>
-      <wire:platform>CNA Business</wire:platform>
-      <wire:relation>repost</wire:relation>
-      <wire:contentLevel>full</wire:contentLevel>
-      <wire:confidence>0.94</wire:confidence>
-      <wire:summarySource>article page metadata</wire:summarySource>
-      <wire:bodySource>article page structured data</wire:bodySource>
-      <wire:canonicalUrl>https://www.channelnewsasia.com/business/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-6606276</wire:canonicalUrl>
-      <wire:evidence>retained wire byline/source: Source: Reuters</wire:evidence>
-    </item>
-    <item>
-      <title>Anthropic and OpenAI systems vulnerable to Chinese state hackers, FT reports</title>
-      <link>https://www.channelnewsasia.com/business/anthropic-and-openai-systems-vulnerable-chinese-state-hackers-ft-reports-6605986</link>
-      <guid isPermaLink="false">c3d22e20a630de0f998a63dd</guid>
-      <pubDate>Fri, 04 Dec 2026 20:11:35 +0000</pubDate>
-      <description>Dec 4 : Anthropic and OpenAI's sophisticated AI models remain highly vulnerable to Chinese and other nation-state hackers, the Financial Times reported on Friday, citing security reviews that have identified their potential exposure to catastrophic misuse.The frontier AI labs are currently classified at or ju</description>
-      <dc:creator>CNA</dc:creator>
-      <content:encoded>&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Business&lt;/p&gt;&lt;p&gt;Anthropic and OpenAI systems vulnerable to Chinese state hackers, FT reports&lt;/p&gt;&lt;p&gt;Anthropic and OpenAI logos in this illustration taken June 5, 2026. REUTERS/Dado Ruvic/Illustration&lt;/p&gt;&lt;p&gt;05 Dec 2026 04:11AM
-(Updated: 05 Dec 2026 04:34AM)&lt;/p&gt;&lt;p&gt;Bookmark&lt;/p&gt;&lt;p&gt;Bookmark&lt;/p&gt;&lt;p&gt;Share&lt;/p&gt;&lt;p&gt;WhatsApp&lt;/p&gt;&lt;p&gt;Telegram&lt;/p&gt;&lt;p&gt;Facebook&lt;/p&gt;&lt;p&gt;Threads&lt;/p&gt;&lt;p&gt;Email&lt;/p&gt;&lt;p&gt;LinkedIn&lt;/p&gt;&lt;p&gt;Set CNA as your preferred source on Google&lt;/p&gt;&lt;p&gt;Add CNA as a trusted source to help Google better understand and surface our content in search results.&lt;/p&gt;&lt;p&gt;Read a summary of this article on FAST.&lt;/p&gt;&lt;p&gt;Get bite-sized news via a new
-cards interface. Give it a try.&lt;/p&gt;&lt;p&gt;Click here to return to FAST
-Tap here to return to FAST&lt;/p&gt;&lt;p&gt;FAST&lt;/p&gt;&lt;p&gt;Dec 4 : Anthropic and OpenAI&amp;#x27;s sophisticated AI models remain highly vulnerable to Chinese and other nation-state hackers, the Financial Times reported on Friday, citing security reviews that have identified their potential exposure to catastrophic misuse.
-The frontier AI labs are currently classified at or just below security level 3 out of a maximum of five levels on a widely accepted set of standards authored by the Rand Corporation, the report said, citing two people familiar with the matter.
-Reuters could not independently verify the report. Anthropic and OpenAI did not immediately respond to Reuters&amp;#x27; requests for comment.
-The report comes as leading US companies, including Anthropic and OpenAI, urge for immediate adoption of advanced encryption amid growing concerns over AI models&amp;#x27; ability to solve complex mathematical problems.
-The US National Security Agency said on Wednesday unspecified discoveries by leading AI companies pose a &amp;quot;significant threat&amp;quot; to encryption, but a joint statement it issued with other US officials noted that the risk was not immediate and widespread.
-Anthropic Chief Science Officer Jared Kaplan warned on Friday against allowing AI systems to improve themselves without human oversight, citing uncertainties about the safety of increasingly powerful models. Kaplan also called for independent evaluators to be given access to AI developers&amp;#x27; internal systems to assess their models&amp;#x27; capabilities and safety measures.&lt;/p&gt;&lt;p&gt;Source: Reuters&lt;/p&gt;&lt;p&gt;Newsletter&lt;/p&gt;&lt;p&gt;Week in Review&lt;/p&gt;&lt;p&gt;Subscribe to our Chief Editor’s Week in Review&lt;/p&gt;&lt;p&gt;Our chief editor shares analysis and picks of the week&amp;#x27;s biggest news every Saturday.&lt;/p&gt;&lt;p&gt;Sign up for our newsletters
-Get our pick of top stories and thought-provoking articles in your inbox&lt;/p&gt;&lt;p&gt;Subscribe here&lt;/p&gt;&lt;p&gt;Get the CNA app
-Stay updated with notifications for breaking news and our best stories&lt;/p&gt;&lt;p&gt;Download here&lt;/p&gt;&lt;p&gt;Get WhatsApp alerts&lt;/p&gt;&lt;p&gt;Join our channel for the top reads for the day on your preferred chat app&lt;/p&gt;&lt;p&gt;Join here&lt;/p&gt;&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Also worth reading&lt;/p&gt;&lt;p&gt;Content is loading...&lt;/p&gt;&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Expand to read the full story&lt;/p&gt;&lt;p&gt;Get bite-sized news via a new
-cards interface. Give it a try.&lt;/p&gt;&lt;p&gt;Click here to return to FAST
-Tap here to return to FAST&lt;/p&gt;&lt;p&gt;FAST&lt;/p&gt;</content:encoded>
-      <wire:publisher>Reuters</wire:publisher>
-      <wire:foundAt>cna_business</wire:foundAt>
-      <wire:platform>CNA Business</wire:platform>
-      <wire:relation>repost</wire:relation>
-      <wire:contentLevel>full</wire:contentLevel>
-      <wire:confidence>0.94</wire:confidence>
-      <wire:summarySource>article page metadata</wire:summarySource>
-      <wire:bodySource>article page structured data</wire:bodySource>
-      <wire:canonicalUrl>https://www.channelnewsasia.com/business/anthropic-and-openai-systems-vulnerable-chinese-state-hackers-ft-reports-6605986</wire:canonicalUrl>
-      <wire:evidence>retained wire byline/source: Source: Reuters</wire:evidence>
-    </item>
-    <item>
-      <title>TSMC to invest additional $100 billion in US</title>
-      <link>https://www.channelnewsasia.com/business/tsmc-invest-additional-100-billion-in-us-6605976</link>
-      <guid isPermaLink="false">ec6c0fe19bdeb105b2d36a26</guid>
-      <pubDate>Fri, 04 Dec 2026 20:07:41 +0000</pubDate>
-      <description>Dec 4 : Taiwanese chipmaker TSMC will invest an additional $100 billion in the US, on top of the planned $265 billion announced so far, CEO CC Wei said on Friday during the groundbreaking ceremony for the fifth phase of the company's Phoenix campus.</description>
-      <dc:creator>CNA</dc:creator>
-      <content:encoded>&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Business&lt;/p&gt;&lt;p&gt;TSMC to invest additional $100 billion in US&lt;/p&gt;&lt;p&gt;Taiwanese Semiconductor Manufacturing Company (TSMC), in Phoenix, Arizona, US, December 3, 2026. REUTERS/Rebecca Noble&lt;/p&gt;&lt;p&gt;Taiwanese Semiconductor Manufacturing Company (TSMC) in Phoenix, Arizona, US, December 3, 2026. REUTERS/Rebecca Noble&lt;/p&gt;&lt;p&gt;Taiwanese Semiconductor Manufacturing Company (TSMC) in Phoenix, Arizona, US, December 3, 2026. REUTERS/Rebecca Noble&lt;/p&gt;&lt;p&gt;Taiwanese Semiconductor Manufacturing Company (TSMC) in Phoenix, Arizona, US, December 3, 2026. REUTERS/Rebecca Noble&lt;/p&gt;&lt;p&gt;05 Dec 2026 04:07AM
-(Updated: 05 Dec 2026 04:22AM)&lt;/p&gt;&lt;p&gt;Bookmark&lt;/p&gt;&lt;p&gt;Bookmark&lt;/p&gt;&lt;p&gt;Share&lt;/p&gt;&lt;p&gt;WhatsApp&lt;/p&gt;&lt;p&gt;Telegram&lt;/p&gt;&lt;p&gt;Facebook&lt;/p&gt;&lt;p&gt;Threads&lt;/p&gt;&lt;p&gt;Email&lt;/p&gt;&lt;p&gt;LinkedIn&lt;/p&gt;&lt;p&gt;Set CNA as your preferred source on Google&lt;/p&gt;&lt;p&gt;Add CNA as a trusted source to help Google better understand and surface our content in search results.&lt;/p&gt;&lt;p&gt;Read a summary of this article on FAST.&lt;/p&gt;&lt;p&gt;Get bite-sized news via a new
-cards interface. Give it a try.&lt;/p&gt;&lt;p&gt;Click here to return to FAST
-Tap here to return to FAST&lt;/p&gt;&lt;p&gt;FAST&lt;/p&gt;&lt;p&gt;Dec 4 : Taiwanese chipmaker TSMC will invest an additional $100 billion in the US, on top of the planned $265 billion announced so far, CEO CC Wei said on Friday during the groundbreaking ceremony for the fifth phase of the company&amp;#x27;s Phoenix campus.&lt;/p&gt;&lt;p&gt;Source: Reuters&lt;/p&gt;&lt;p&gt;Newsletter&lt;/p&gt;&lt;p&gt;Week in Review&lt;/p&gt;&lt;p&gt;Subscribe to our Chief Editor’s Week in Review&lt;/p&gt;&lt;p&gt;Our chief editor shares analysis and picks of the week&amp;#x27;s biggest news every Saturday.&lt;/p&gt;&lt;p&gt;Sign up for our newsletters
-Get our pick of top stories and thought-provoking articles in your inbox&lt;/p&gt;&lt;p&gt;Subscribe here&lt;/p&gt;&lt;p&gt;Get the CNA app
-Stay updated with notifications for breaking news and our best stories&lt;/p&gt;&lt;p&gt;Download here&lt;/p&gt;&lt;p&gt;Get WhatsApp alerts&lt;/p&gt;&lt;p&gt;Join our channel for the top reads for the day on your preferred chat app&lt;/p&gt;&lt;p&gt;Join here&lt;/p&gt;&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Also worth reading&lt;/p&gt;&lt;p&gt;Content is loading...&lt;/p&gt;&lt;p&gt;Advertisement&lt;/p&gt;&lt;p&gt;Expand to read the full story&lt;/p&gt;&lt;p&gt;Get bite-sized news via a new
-cards interface. Give it a try.&lt;/p&gt;&lt;p&gt;Click here to return to FAST
-Tap here to return to FAST&lt;/p&gt;&lt;p&gt;FAST&lt;/p&gt;</content:encoded>
-      <wire:publisher>Reuters</wire:publisher>
-      <wire:foundAt>cna_business</wire:foundAt>
-      <wire:platform>CNA Business</wire:platform>
-      <wire:relation>repost</wire:relation>
-      <wire:contentLevel>full</wire:contentLevel>
-      <wire:confidence>0.94</wire:confidence>
-      <wire:summarySource>article page metadata</wire:summarySource>
-      <wire:bodySource>article page structured data</wire:bodySource>
-      <wire:canonicalUrl>https://www.channelnewsasia.com/business/tsmc-invest-additional-100-billion-in-us-6605976</wire:canonicalUrl>
       <wire:evidence>retained wire byline/source: Source: Reuters</wire:evidence>
     </item>
   </channel>
