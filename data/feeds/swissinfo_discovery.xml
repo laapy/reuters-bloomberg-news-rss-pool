@@ -5,7 +5,7 @@
     <link>https://www.bing.com/news/search?q=site%3Aswissinfo.ch+%28%22Reuters%22+OR+%22Bloomberg%22%29&amp;format=rss&amp;mkt=en-US</link>
     <description>Diagnostic feed grouped by acquisition connector.</description>
     <language>mul</language>
-    <lastBuildDate>Tue, 08 Dec 2026 22:01:45 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:59:25 +0000</lastBuildDate>
     <ttl>30</ttl>
     <item>
       <title>UBS Explores Actions to Adapt to Expected Swiss Capital Rule</title>
@@ -14,7 +14,7 @@
       <pubDate>Tue, 08 Dec 2026 13:25:26 +0000</pubDate>
       <description>UBS Group AG is exploring ways to adapt to tougher capital rules as its effort to stop the Swiss measures appears headed for defeat.</description>
       <dc:creator>Bloomberg</dc:creator>
-      <content:encoded>&lt;p&gt;Inside Geneva: Gaza refugees’ stories of loss&lt;/p&gt;&lt;p&gt;Read more: Inside Geneva: Gaza refugees’ stories of loss&lt;/p&gt;</content:encoded>
+      <content:encoded>&lt;p&gt;Swiss Oscar-submitted film spotlights refugees from Gaza&lt;/p&gt;&lt;p&gt;Read more: Swiss Oscar-submitted film spotlights refugees from Gaza&lt;/p&gt;</content:encoded>
       <wire:publisher>Bloomberg</wire:publisher>
       <wire:foundAt>swissinfo_discovery</wire:foundAt>
       <wire:platform>SWI swissinfo.ch</wire:platform>
@@ -49,16 +49,20 @@
       <title>Swiss Regulator Finma Is Said to be Investigating Vontobel</title>
       <link>https://www.swissinfo.ch/eng/swiss-regulator-finma-is-said-to-be-investigating-vontobel/92489403</link>
       <guid isPermaLink="false">a70589b920dbcaafa0e08a84</guid>
-      <pubDate>Fri, 04 Dec 2026 10:59:00 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 17:58:24 +0000</pubDate>
       <description>Swiss regulator Finma has opened a probe into Vontobel Holding AG, according to people with knowledge of the matter.</description>
+      <dc:creator>Bloomberg</dc:creator>
+      <content:encoded>&lt;p&gt;Swiss Oscar-submitted film spotlights refugees from Gaza&lt;/p&gt;&lt;p&gt;Read more: Swiss Oscar-submitted film spotlights refugees from Gaza&lt;/p&gt;</content:encoded>
+      <wire:publisher>Bloomberg</wire:publisher>
       <wire:foundAt>swissinfo_discovery</wire:foundAt>
       <wire:platform>SWI swissinfo.ch</wire:platform>
-      <wire:relation>unknown</wire:relation>
+      <wire:relation>repost</wire:relation>
       <wire:contentLevel>summary</wire:contentLevel>
-      <wire:confidence>0.35</wire:confidence>
+      <wire:confidence>0.99</wire:confidence>
       <wire:summarySource>RSS description</wire:summarySource>
+      <wire:bodySource>article page structured data</wire:bodySource>
       <wire:canonicalUrl>https://www.swissinfo.ch/eng/swiss-regulator-finma-is-said-to-be-investigating-vontobel/92489403</wire:canonicalUrl>
-      <wire:evidence>bing discovery query match only</wire:evidence>
+      <wire:evidence>structured credit: Bloomberg</wire:evidence>
     </item>
     <item>
       <title>Steady US Job Growth Set to Keep the Fed’s Focus on Inflation</title>
@@ -170,20 +174,32 @@
       <wire:evidence>bing discovery query match only</wire:evidence>
     </item>
     <item>
-      <title>Skier killed, two injured, in Swiss avalanche</title>
-      <link>https://www.swissinfo.ch/eng/various/avalanche-accident-in-valais-leaves-one-dead-and-two-injured/90788110</link>
-      <guid isPermaLink="false">2f599de6ab1ddcbed409b190</guid>
-      <pubDate>Fri, 16 Jan 2026 12:03:54 +0000</pubDate>
-      <description>Read more: Swiss aid for children collides with blockades, violence in West Bank Swiss firms set to surpass $200 billion target for pledged US investments Read more: Swiss firms set to surpass $200 ...</description>
-      <dc:creator>swissinfo.ch</dc:creator>
-      <content:encoded>&lt;p&gt;Swiss Oscar-submitted film spotlights refugees from Gaza&lt;/p&gt;&lt;p&gt;Read more: Swiss Oscar-submitted film spotlights refugees from Gaza&lt;/p&gt;</content:encoded>
+      <title>Digital driving licences could become norm in Switzerland</title>
+      <link>https://www.swissinfo.ch/eng/various/digital-driving-licences-must-become-the-norm/91130867</link>
+      <guid isPermaLink="false">4d53721d9dd1be1c118043a5</guid>
+      <pubDate>Fri, 20 Mar 2026 03:28:00 +0000</pubDate>
+      <description>Read more: Swiss Oscar-submitted film spotlights refugees from Gaza Inside Geneva: Gaza refugees’ stories of loss Read more: Inside Geneva: Gaza refugees’ stories of loss Ex-ambassador accuses ...</description>
       <wire:foundAt>swissinfo_discovery</wire:foundAt>
       <wire:platform>SWI swissinfo.ch</wire:platform>
       <wire:relation>unknown</wire:relation>
       <wire:contentLevel>summary</wire:contentLevel>
       <wire:confidence>0.35</wire:confidence>
       <wire:summarySource>RSS description</wire:summarySource>
-      <wire:bodySource>article page structured data</wire:bodySource>
+      <wire:canonicalUrl>https://www.swissinfo.ch/eng/various/digital-driving-licences-must-become-the-norm/91130867</wire:canonicalUrl>
+      <wire:evidence>bing discovery query match only</wire:evidence>
+    </item>
+    <item>
+      <title>Skier killed, two injured, in Swiss avalanche</title>
+      <link>https://www.swissinfo.ch/eng/various/avalanche-accident-in-valais-leaves-one-dead-and-two-injured/90788110</link>
+      <guid isPermaLink="false">2f599de6ab1ddcbed409b190</guid>
+      <pubDate>Fri, 16 Jan 2026 05:03:00 +0000</pubDate>
+      <description>Read more: Swiss aid for children collides with blockades, violence in West Bank Swiss firms set to surpass $200 billion target for pledged US investments Read more: Swiss firms set to surpass $200 ...</description>
+      <wire:foundAt>swissinfo_discovery</wire:foundAt>
+      <wire:platform>SWI swissinfo.ch</wire:platform>
+      <wire:relation>unknown</wire:relation>
+      <wire:contentLevel>summary</wire:contentLevel>
+      <wire:confidence>0.35</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
       <wire:canonicalUrl>https://www.swissinfo.ch/eng/various/avalanche-accident-in-valais-leaves-one-dead-and-two-injured/90788110</wire:canonicalUrl>
       <wire:evidence>bing discovery query match only</wire:evidence>
     </item>
