@@ -5,7 +5,7 @@
     <link>https://www.bing.com/news/search?q=site%3Aswissinfo.ch+%28%22Reuters%22+OR+%22Bloomberg%22%29&amp;format=rss&amp;mkt=en-US</link>
     <description>Diagnostic feed grouped by acquisition connector.</description>
     <language>mul</language>
-    <lastBuildDate>Sat, 12 Dec 2026 11:21:46 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 03:10:09 +0000</lastBuildDate>
     <ttl>30</ttl>
     <item>
       <title>UBS Capital Vote in Swiss Parliament Gets Postponed to March</title>
@@ -30,20 +30,16 @@
       <title>New Swiss Minister Marco Chiesa Will Lead Economy Department</title>
       <link>https://www.swissinfo.ch/eng/new-swiss-minister-marco-chiesa-will-lead-economy-department/92524026</link>
       <guid isPermaLink="false">b8a43148e6903c3908639bd5</guid>
-      <pubDate>Thu, 10 Dec 2026 19:53:42 +0000</pubDate>
+      <pubDate>Thu, 10 Dec 2026 12:53:00 +0000</pubDate>
       <description>Switzerland’s newly elected minister Marco Chiesa will take over the economy ministry, keeping the department in conservative hands.</description>
-      <dc:creator>Bloomberg</dc:creator>
-      <content:encoded>&lt;p&gt;Swiss foreign aid feels financial and political pressure&lt;/p&gt;&lt;p&gt;Read more: Swiss foreign aid feels financial and political pressure&lt;/p&gt;</content:encoded>
-      <wire:publisher>Bloomberg</wire:publisher>
       <wire:foundAt>swissinfo_discovery</wire:foundAt>
       <wire:platform>SWI swissinfo.ch</wire:platform>
-      <wire:relation>repost</wire:relation>
+      <wire:relation>unknown</wire:relation>
       <wire:contentLevel>summary</wire:contentLevel>
-      <wire:confidence>0.99</wire:confidence>
+      <wire:confidence>0.35</wire:confidence>
       <wire:summarySource>RSS description</wire:summarySource>
-      <wire:bodySource>article page structured data</wire:bodySource>
       <wire:canonicalUrl>https://www.swissinfo.ch/eng/new-swiss-minister-marco-chiesa-will-lead-economy-department/92524026</wire:canonicalUrl>
-      <wire:evidence>structured credit: Bloomberg</wire:evidence>
+      <wire:evidence>bing discovery query match only</wire:evidence>
     </item>
     <item>
       <title>UBS’s $5 Trillion Wealth Arm Sees Europe Stocks Rallying in 2027</title>
@@ -62,6 +58,25 @@
       <wire:summarySource>RSS description</wire:summarySource>
       <wire:bodySource>article page structured data</wire:bodySource>
       <wire:canonicalUrl>https://www.swissinfo.ch/eng/ubss-%245-trillion-wealth-arm-sees-europe-stocks-rallying-in-2027/92517559</wire:canonicalUrl>
+      <wire:evidence>structured credit: Bloomberg</wire:evidence>
+    </item>
+    <item>
+      <title>Roche Buys US Biotech Progentos for as Much as $1.45 Billion</title>
+      <link>https://www.swissinfo.ch/eng/roche-buys-us-biotech-progentos-for-as-much-as-%241%2e45-billion/92513315</link>
+      <guid isPermaLink="false">b71506c0f31e3282c2b6f4ad</guid>
+      <pubDate>Wed, 09 Dec 2026 12:36:55 +0000</pubDate>
+      <description>Roche Holding AG bought Progentos Therapeutics, a US biotech developing regenerative medicines for conditions like multiple sclerosis, in a deal worth up to $1.45 billion.</description>
+      <dc:creator>Bloomberg</dc:creator>
+      <content:encoded>&lt;p&gt;Swiss foreign aid feels financial and political pressure&lt;/p&gt;&lt;p&gt;Read more: Swiss foreign aid feels financial and political pressure&lt;/p&gt;</content:encoded>
+      <wire:publisher>Bloomberg</wire:publisher>
+      <wire:foundAt>swissinfo_discovery</wire:foundAt>
+      <wire:platform>SWI swissinfo.ch</wire:platform>
+      <wire:relation>repost</wire:relation>
+      <wire:contentLevel>summary</wire:contentLevel>
+      <wire:confidence>0.99</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:bodySource>article page structured data</wire:bodySource>
+      <wire:canonicalUrl>https://www.swissinfo.ch/eng/roche-buys-us-biotech-progentos-for-as-much-as-%241%2e45-billion/92513315</wire:canonicalUrl>
       <wire:evidence>structured credit: Bloomberg</wire:evidence>
     </item>
     <item>
@@ -98,21 +113,6 @@
       <wire:evidence>bing discovery query match only</wire:evidence>
     </item>
     <item>
-      <title>Roche Buys US Biotech Progentos for as Much as $1.45 Billion</title>
-      <link>https://www.swissinfo.ch/eng/roche-buys-us-biotech-progentos-for-as-much-as-%241%2e45-billion/92513315</link>
-      <guid isPermaLink="false">b71506c0f31e3282c2b6f4ad</guid>
-      <pubDate>Wed, 09 Dec 2026 05:36:00 +0000</pubDate>
-      <description>Roche Holding AG bought Progentos Therapeutics, a US biotech developing regenerative medicines for conditions like multiple sclerosis, in a deal worth up to $1.45 billion.</description>
-      <wire:foundAt>swissinfo_discovery</wire:foundAt>
-      <wire:platform>SWI swissinfo.ch</wire:platform>
-      <wire:relation>unknown</wire:relation>
-      <wire:contentLevel>summary</wire:contentLevel>
-      <wire:confidence>0.35</wire:confidence>
-      <wire:summarySource>RSS description</wire:summarySource>
-      <wire:canonicalUrl>https://www.swissinfo.ch/eng/roche-buys-us-biotech-progentos-for-as-much-as-%241%2e45-billion/92513315</wire:canonicalUrl>
-      <wire:evidence>bing discovery query match only</wire:evidence>
-    </item>
-    <item>
       <title>Swiss National Bank Is Set to End 2026 on More Hawkish Footing</title>
       <link>https://www.swissinfo.ch/eng/swiss-national-bank-is-set-to-end-2026-on-more-hawkish-footing/92512652</link>
       <guid isPermaLink="false">352fc52205e14b6b8e961d8c</guid>
@@ -132,7 +132,7 @@
       <link>https://www.swissinfo.ch/eng/ubs-explores-actions-to-adapt-to-expected-swiss-capital-rule/92506454</link>
       <guid isPermaLink="false">d8161a237de5c2c89a660474</guid>
       <pubDate>Tue, 08 Dec 2026 06:24:00 +0000</pubDate>
-      <description>UBS Group AG is exploring ways to adapt to tougher capital rules as its effort to stop the Swiss measures appears headed for defeat.</description>
+      <description>Read more: Swiss foreign aid feels financial and political pressure How Switzerland has dealt with decades of US pressure Read more: How Switzerland has dealt with decades of US pressure ...</description>
       <wire:foundAt>swissinfo_discovery</wire:foundAt>
       <wire:platform>SWI swissinfo.ch</wire:platform>
       <wire:relation>unknown</wire:relation>
@@ -162,7 +162,7 @@
       <link>https://www.swissinfo.ch/eng/swiss-regulator-finma-is-said-to-be-investigating-vontobel/92489403</link>
       <guid isPermaLink="false">a70589b920dbcaafa0e08a84</guid>
       <pubDate>Fri, 04 Dec 2026 10:59:00 +0000</pubDate>
-      <description>Swiss regulator Finma has opened a probe into Vontobel Holding AG, according to people with knowledge of the matter.</description>
+      <description>Read more: Swiss foreign aid feels financial and political pressure How Switzerland has dealt with decades of US pressure Read more: How Switzerland has dealt with decades of US pressure ...</description>
       <wire:foundAt>swissinfo_discovery</wire:foundAt>
       <wire:platform>SWI swissinfo.ch</wire:platform>
       <wire:relation>unknown</wire:relation>
@@ -170,21 +170,6 @@
       <wire:confidence>0.35</wire:confidence>
       <wire:summarySource>RSS description</wire:summarySource>
       <wire:canonicalUrl>https://www.swissinfo.ch/eng/swiss-regulator-finma-is-said-to-be-investigating-vontobel/92489403</wire:canonicalUrl>
-      <wire:evidence>bing discovery query match only</wire:evidence>
-    </item>
-    <item>
-      <title>Steady US Job Growth Set to Keep the Fed’s Focus on Inflation</title>
-      <link>https://www.swissinfo.ch/eng/steady-us-job-growth-set-to-keep-the-feds-focus-on-inflation/92454106</link>
-      <guid isPermaLink="false">c338da8b92f14dce1088635b</guid>
-      <pubDate>Sun, 29 Nov 2026 09:54:00 +0000</pubDate>
-      <description>The US job market in November likely extended a stretch of solid hiring in the wake of robust economic activity, allowing the Federal Reserve to focus squarely on efforts aimed at squeezing inflation.</description>
-      <wire:foundAt>swissinfo_discovery</wire:foundAt>
-      <wire:platform>SWI swissinfo.ch</wire:platform>
-      <wire:relation>unknown</wire:relation>
-      <wire:contentLevel>summary</wire:contentLevel>
-      <wire:confidence>0.35</wire:confidence>
-      <wire:summarySource>RSS description</wire:summarySource>
-      <wire:canonicalUrl>https://www.swissinfo.ch/eng/steady-us-job-growth-set-to-keep-the-feds-focus-on-inflation/92454106</wire:canonicalUrl>
       <wire:evidence>bing discovery query match only</wire:evidence>
     </item>
     <item>
