@@ -5,7 +5,7 @@
     <link>https://feeds.bloomberg.com/crypto/news.rss</link>
     <description>Diagnostic feed grouped by acquisition connector.</description>
     <language>mul</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:24:42 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 21:53:00 +0000</lastBuildDate>
     <ttl>30</ttl>
     <item>
       <title>Bitcoin’s 50% Rout Stands Out Even in a Year of Global Turmoil</title>
@@ -42,11 +42,11 @@
       <wire:evidence>publisher-owned endpoint: Bloomberg</wire:evidence>
     </item>
     <item>
-      <title>Bitcoin Holders Move Tokens to Lower Quantum-Attack Exposure</title>
+      <title>Bitcoin’s Exposure to Quantum Attacks Eases as Downturn Endures</title>
       <link>https://www.bloomberg.com/news/articles/2026-12-15/bitcoin-holders-move-tokens-to-reduce-exposure-to-quantum-attack</link>
-      <guid isPermaLink="false">d281d1e7d519a1d09c861262</guid>
+      <guid isPermaLink="false">63f37e4f9a59feea7dbc46fb</guid>
       <pubDate>Tue, 15 Dec 2026 21:50:43 +0000</pubDate>
-      <description>One measure of Bitcoin’s exposure to a potential quantum-computing attack is easing as some holders move their coins to addresses that reveal less cryptographic information.</description>
+      <description>Large holders of Bitcoin have moved hundreds of thousands of coins out of addresses that could be among the first targets of a quantum-computing attack.</description>
       <dc:creator>Olga Kharif</dc:creator>
       <wire:publisher>Bloomberg</wire:publisher>
       <wire:foundAt>bloomberg_crypto</wire:foundAt>
@@ -56,23 +56,6 @@
       <wire:confidence>1.0</wire:confidence>
       <wire:summarySource>RSS description</wire:summarySource>
       <wire:canonicalUrl>https://www.bloomberg.com/news/articles/2026-12-15/bitcoin-holders-move-tokens-to-reduce-exposure-to-quantum-attack</wire:canonicalUrl>
-      <wire:evidence>publisher-owned endpoint: Bloomberg</wire:evidence>
-    </item>
-    <item>
-      <title>Bitcoin Falls Back Below $45,000 as Risk Appetite Falters</title>
-      <link>https://www.bloomberg.com/news/articles/2026-12-15/bitcoin-weakens-as-macro-headwinds-compound-security-concerns</link>
-      <guid isPermaLink="false">261f1b355e77670bd85158b8</guid>
-      <pubDate>Tue, 15 Dec 2026 01:04:49 +0000</pubDate>
-      <description>Bitcoin fell back below $45,000 on Tuesday as fragile risk appetite compounded lingering concerns over the security of digital assets.</description>
-      <dc:creator>Matthew Brockett</dc:creator>
-      <wire:publisher>Bloomberg</wire:publisher>
-      <wire:foundAt>bloomberg_crypto</wire:foundAt>
-      <wire:platform>Bloomberg</wire:platform>
-      <wire:relation>original</wire:relation>
-      <wire:contentLevel>summary</wire:contentLevel>
-      <wire:confidence>1.0</wire:confidence>
-      <wire:summarySource>RSS description</wire:summarySource>
-      <wire:canonicalUrl>https://www.bloomberg.com/news/articles/2026-12-15/bitcoin-weakens-as-macro-headwinds-compound-security-concerns</wire:canonicalUrl>
       <wire:evidence>publisher-owned endpoint: Bloomberg</wire:evidence>
     </item>
   </channel>
