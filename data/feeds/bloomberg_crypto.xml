@@ -5,8 +5,25 @@
     <link>https://feeds.bloomberg.com/crypto/news.rss</link>
     <description>Diagnostic feed grouped by acquisition connector.</description>
     <language>mul</language>
-    <lastBuildDate>Thu, 17 Dec 2026 15:42:49 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 20:22:29 +0000</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Tether’s $526 Million Case Exposes Battle Over Crypto Freezes</title>
+      <link>https://www.bloomberg.com/news/articles/2026-12-17/tether-s-526-million-case-exposes-battle-over-crypto-freezes</link>
+      <guid isPermaLink="false">0e541a19985ee2dd6311210b</guid>
+      <pubDate>Thu, 17 Dec 2026 17:53:52 +0000</pubDate>
+      <description>On Oct. 29, the same day Tether rushed to the aid of crypto exchange Binance Holdings Ltd. after a giant hack, a federal US court ordered the stablecoin issuer to freeze wallets that plaintiffs in a human trafficking lawsuit had linked to scam operations in Southeast Asia. The blockchain addresses were estimated to hold $526 million.</description>
+      <dc:creator>Ben Weiss</dc:creator>
+      <wire:publisher>Bloomberg</wire:publisher>
+      <wire:foundAt>bloomberg_crypto</wire:foundAt>
+      <wire:platform>Bloomberg</wire:platform>
+      <wire:relation>original</wire:relation>
+      <wire:contentLevel>summary</wire:contentLevel>
+      <wire:confidence>1.0</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:canonicalUrl>https://www.bloomberg.com/news/articles/2026-12-17/tether-s-526-million-case-exposes-battle-over-crypto-freezes</wire:canonicalUrl>
+      <wire:evidence>publisher-owned endpoint: Bloomberg</wire:evidence>
+    </item>
     <item>
       <title>Bitcoin’s World of Peril Deepens as Safe Bonds Offer Nearly 5%</title>
       <link>https://www.bloomberg.com/news/articles/2026-12-17/bitcoin-faces-a-familiar-foe-as-playing-it-safe-pays-nearly-5</link>
@@ -56,23 +73,6 @@
       <wire:confidence>1.0</wire:confidence>
       <wire:summarySource>RSS description</wire:summarySource>
       <wire:canonicalUrl>https://www.bloomberg.com/news/articles/2026-12-16/bitcoin-s-50-rout-in-2026-deals-blow-to-its-hedging-credentials</wire:canonicalUrl>
-      <wire:evidence>publisher-owned endpoint: Bloomberg</wire:evidence>
-    </item>
-    <item>
-      <title>Bitcoin’s Exposure to Quantum Attacks Eases as Downturn Endures</title>
-      <link>https://www.bloomberg.com/news/articles/2026-12-15/bitcoin-holders-move-tokens-to-reduce-exposure-to-quantum-attack</link>
-      <guid isPermaLink="false">63f37e4f9a59feea7dbc46fb</guid>
-      <pubDate>Tue, 15 Dec 2026 21:50:43 +0000</pubDate>
-      <description>Large holders of Bitcoin have moved hundreds of thousands of coins out of addresses that could be among the first targets of a quantum-computing attack.</description>
-      <dc:creator>Olga Kharif</dc:creator>
-      <wire:publisher>Bloomberg</wire:publisher>
-      <wire:foundAt>bloomberg_crypto</wire:foundAt>
-      <wire:platform>Bloomberg</wire:platform>
-      <wire:relation>original</wire:relation>
-      <wire:contentLevel>summary</wire:contentLevel>
-      <wire:confidence>1.0</wire:confidence>
-      <wire:summarySource>RSS description</wire:summarySource>
-      <wire:canonicalUrl>https://www.bloomberg.com/news/articles/2026-12-15/bitcoin-holders-move-tokens-to-reduce-exposure-to-quantum-attack</wire:canonicalUrl>
       <wire:evidence>publisher-owned endpoint: Bloomberg</wire:evidence>
     </item>
   </channel>
