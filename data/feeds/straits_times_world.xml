@@ -1,46 +1,11 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wire="urn:reuters-bloomberg-rss-pool:v1" version="2.0">
+<rss version="2.0">
   <channel>
     <title>The Straits Times — diagnostic source feed</title>
     <link>https://www.straitstimes.com/news/world/rss.xml</link>
     <description>Diagnostic feed grouped by acquisition connector.</description>
     <language>mul</language>
-    <lastBuildDate>Thu, 17 Dec 2026 23:47:01 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 04:27:57 +0000</lastBuildDate>
     <ttl>30</ttl>
-    <item>
-      <title>US State Department takes some systems offline following ‘potential security incident’, internal memo shows</title>
-      <link>https://www.straitstimes.com/world/united-states/us-state-department-takes-some-systems-offline-following-potential-security-incident-internal-memo</link>
-      <guid isPermaLink="false">98205178d6c4f2ad954e5d2a</guid>
-      <pubDate>Thu, 17 Dec 2026 22:49:00 +0000</pubDate>
-      <description>A spokesman said the department was “constantly adapting to new threats”.</description>
-      <dc:creator>The Straits Times</dc:creator>
-      <content:encoded>&lt;p&gt;US State Department takes some systems offline following ‘potential security incident’, internal memo shows
-Sign up now: Get ST&amp;#x27;s newsletters delivered to your inbox&lt;/p&gt;&lt;p&gt;The State Department’s spokesman said the department was “constantly adapting to new threats”.
-PHOTO: REUTERS&lt;/p&gt;&lt;p&gt;Published   Dec 18, 2026, 06:49 AM&lt;/p&gt;&lt;p&gt;Updated   Dec 18, 2026, 06:49 AM&lt;/p&gt;&lt;p&gt;Set as preferred source&lt;/p&gt;&lt;p&gt;Summarise&lt;/p&gt;&lt;p&gt;The US State Department took some systems offline after a “potential security incident”, while its Cyber Incident Response Team investigated and the department patched systems quickly.
-Officials did not confirm a hack, but said they were acting after a Microsoft IIS vulnerability and were “extremely aggressive” in adding security measures to protect information.
-The case is part of wider attacks on governments and firms, with Reuters saying many breaches are linked to the widely used IIS software and to a growing wave of AI-driven hacks.&lt;/p&gt;&lt;p&gt;AI generated&lt;/p&gt;&lt;p&gt;WASHINGTON – The US State Department has taken some of its systems offline following a “potential security incident”, according to an internal memo seen by Reuters on Dec 17.
-The State Department’s Cyber Incident Response Team was investigating, the memo said, adding that the affected systems would remain deactivated “while investigation and remediation activities are underway”.
-The State Department did not directly address questions about a hack but said that, as a result of last week’s disclosure of a vulnerability in Microsoft’s widely used Internet Information Services software, “the Department of State was extremely aggressive in patching and implementing additional security measures which protected Department information”.&lt;/p&gt;&lt;p&gt;State Department spokesman Tommy Pigott did not confirm the incident in an interview on Fox News’ America Reports but said the department was taking steps to protect its cyber systems.
-Pigott said actors around the world were trying to breach government and business systems, and that the department was “constantly adapting to new threats”.
-“In instances where we identify someone trying to access material they shouldn’t have, we respond quickly, aggressively to patch those systems, secure those systems, and make sure that our security is as secure as it can possibly be,” Pigott said.&lt;/p&gt;&lt;p&gt;Reuters could not establish the severity, impact or cause of the potential intrusion.
-The incident comes as organisations across the world grapple with breaches linked to the Microsoft software vulnerability, which was disclosed on Dec 9 but which many victims have not fixed in time.
-Slew of hacks If confirmed to be a hack, it would be the second report of a breach at the State Department in as many weeks and would be among the latest of many such break-ins that have hit government agencies, businesses and other organisations.&lt;/p&gt;&lt;p&gt;Earlier in December, NBC News reported that a State Department payment tool used by US embassies had been breached.
-Scores of other US federal, state and local government agencies have also been hacked – including the space agency NASA, the Energy Department and the US Patent and Trademark Office, Reuters reported on Dec 14. On Dec 16, officials at the Justice Department confirmed that they too had been hit.
-Cybersecurity experts say the breaches have been widespread in part because the Internet Information Services software, or IIS, is widely used to host websites and digital services.
-In a blog post published Dec 15, the Alphabet-owned cybersecurity company Wiz said that the IIS vulnerability “was one of the most widely exploited in recent memory”.
-But they also come amid a wider spate of artificial intelligence-driven hacks that have left responders scrambling for capacity and prompted some of them to turn away prospective clients. REUTERS&lt;/p&gt;&lt;p&gt;More on this topic&lt;/p&gt;&lt;p&gt;US space, energy and patent agencies hit by new AI hacking wave, data shows&lt;/p&gt;&lt;p&gt;Maryland becomes first US state to declare emergency over cyberattacks targeting government agencies&lt;/p&gt;&lt;p&gt;See more on&lt;/p&gt;&lt;p&gt;United States
-Cybersecurity
-Microsoft&lt;/p&gt;</content:encoded>
-      <wire:publisher>Reuters</wire:publisher>
-      <wire:foundAt>straits_times_world</wire:foundAt>
-      <wire:platform>The Straits Times</wire:platform>
-      <wire:relation>mention</wire:relation>
-      <wire:contentLevel>full</wire:contentLevel>
-      <wire:confidence>0.86</wire:confidence>
-      <wire:summarySource>RSS description</wire:summarySource>
-      <wire:bodySource>article page structured data</wire:bodySource>
-      <wire:canonicalUrl>https://www.straitstimes.com/world/united-states/us-state-department-takes-some-systems-offline-following-potential-security-incident-internal-memo</wire:canonicalUrl>
-      <wire:evidence>reporting reference, not an exact wire credit: Reuters reported</wire:evidence>
-    </item>
   </channel>
 </rss>
