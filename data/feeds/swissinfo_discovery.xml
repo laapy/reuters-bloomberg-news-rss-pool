@@ -5,7 +5,7 @@
     <link>https://www.bing.com/news/search?q=site%3Aswissinfo.ch+%28%22Reuters%22+OR+%22Bloomberg%22%29&amp;format=rss&amp;mkt=en-US</link>
     <description>Diagnostic feed grouped by acquisition connector.</description>
     <language>mul</language>
-    <lastBuildDate>Sat, 19 Dec 2026 11:38:46 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 16:40:57 +0000</lastBuildDate>
     <ttl>30</ttl>
     <item>
       <title>Julius Baer CEO Plans to Drop Bank, Insurance Clients</title>
@@ -43,6 +43,25 @@
       <wire:summarySource>RSS description</wire:summarySource>
       <wire:bodySource>article page structured data</wire:bodySource>
       <wire:canonicalUrl>https://www.swissinfo.ch/eng/central-banks-end-2026-treading-carefully-as-2027-risks-stack-up/92567836</wire:canonicalUrl>
+      <wire:evidence>structured credit: Bloomberg</wire:evidence>
+    </item>
+    <item>
+      <title>Swiss Lawmakers Reject VAT Tax Increase to Boost Army Spend</title>
+      <link>https://www.swissinfo.ch/eng/swiss-lawmakers-reject-vat-tax-increase-to-boost-army-spend/92572212</link>
+      <guid isPermaLink="false">8b731fe5245964d94998f5ed</guid>
+      <pubDate>Fri, 18 Dec 2026 10:56:16 +0000</pubDate>
+      <description>Swiss lawmakers rejected a temporary increase in the country’s value-added tax rate, creating uncertainty over how the government will finance higher defense spending.</description>
+      <dc:creator>Bloomberg</dc:creator>
+      <content:encoded>&lt;p&gt;Why Swiss peace talks between Azerbaijan and Armenians never took place&lt;/p&gt;&lt;p&gt;Read more: Why Swiss peace talks between Azerbaijan and Armenians never took place&lt;/p&gt;</content:encoded>
+      <wire:publisher>Bloomberg</wire:publisher>
+      <wire:foundAt>swissinfo_discovery</wire:foundAt>
+      <wire:platform>SWI swissinfo.ch</wire:platform>
+      <wire:relation>repost</wire:relation>
+      <wire:contentLevel>summary</wire:contentLevel>
+      <wire:confidence>0.99</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:bodySource>article page structured data</wire:bodySource>
+      <wire:canonicalUrl>https://www.swissinfo.ch/eng/swiss-lawmakers-reject-vat-tax-increase-to-boost-army-spend/92572212</wire:canonicalUrl>
       <wire:evidence>structured credit: Bloomberg</wire:evidence>
     </item>
     <item>
@@ -155,35 +174,17 @@
       <wire:evidence>bing discovery query match only</wire:evidence>
     </item>
     <item>
-      <title>Roche Buys US Biotech Progentos for as Much as $1.45 Billion</title>
-      <link>https://www.swissinfo.ch/eng/roche-buys-us-biotech-progentos-for-as-much-as-%241%2e45-billion/92513315</link>
-      <guid isPermaLink="false">b71506c0f31e3282c2b6f4ad</guid>
-      <pubDate>Wed, 09 Dec 2026 05:36:00 +0000</pubDate>
-      <description>Roche Holding AG bought Progentos Therapeutics, a US biotech developing regenerative medicines for conditions like multiple sclerosis, in a deal worth up to $1.45 billion.</description>
-      <wire:foundAt>swissinfo_discovery</wire:foundAt>
-      <wire:platform>SWI swissinfo.ch</wire:platform>
-      <wire:relation>unknown</wire:relation>
-      <wire:contentLevel>summary</wire:contentLevel>
-      <wire:confidence>0.35</wire:confidence>
-      <wire:summarySource>RSS description</wire:summarySource>
-      <wire:canonicalUrl>https://www.swissinfo.ch/eng/roche-buys-us-biotech-progentos-for-as-much-as-%241%2e45-billion/92513315</wire:canonicalUrl>
-      <wire:evidence>bing discovery query match only</wire:evidence>
-    </item>
-    <item>
       <title>Swiss swimming pool told it can ban non-residents</title>
       <link>https://www.swissinfo.ch/eng/various/pruntrut-can-restrict-access-to-its-swimming-pool/91130864</link>
       <guid isPermaLink="false">07876b872c3eccfebb817335</guid>
-      <pubDate>Fri, 20 Mar 2026 11:31:00 +0000</pubDate>
+      <pubDate>Fri, 20 Mar 2026 05:31:00 +0000</pubDate>
       <description>Read more: Swiss reckoning over genocide in Rwanda leaves questions unanswered The risks of Switzerland’s growing use of ‘social scoring’ Read more: The risks of Switzerland’s growing use of ‘social ...</description>
-      <dc:creator>swissinfo.ch</dc:creator>
-      <content:encoded>&lt;p&gt;Swiss reckoning over genocide in Rwanda leaves questions unanswered&lt;/p&gt;&lt;p&gt;Read more: Swiss reckoning over genocide in Rwanda leaves questions unanswered&lt;/p&gt;</content:encoded>
       <wire:foundAt>swissinfo_discovery</wire:foundAt>
       <wire:platform>SWI swissinfo.ch</wire:platform>
       <wire:relation>unknown</wire:relation>
       <wire:contentLevel>summary</wire:contentLevel>
       <wire:confidence>0.35</wire:confidence>
       <wire:summarySource>RSS description</wire:summarySource>
-      <wire:bodySource>article page structured data</wire:bodySource>
       <wire:canonicalUrl>https://www.swissinfo.ch/eng/various/pruntrut-can-restrict-access-to-its-swimming-pool/91130864</wire:canonicalUrl>
       <wire:evidence>bing discovery query match only</wire:evidence>
     </item>

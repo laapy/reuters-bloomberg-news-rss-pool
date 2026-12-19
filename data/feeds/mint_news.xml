@@ -1,11 +1,65 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0">
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wire="urn:reuters-bloomberg-rss-pool:v1" version="2.0">
   <channel>
     <title>Mint — diagnostic source feed</title>
     <link>https://www.livemint.com/rss/news</link>
     <description>Diagnostic feed grouped by acquisition connector.</description>
     <language>mul</language>
-    <lastBuildDate>Sat, 19 Dec 2026 11:38:46 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 16:40:57 +0000</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Bitcoin loses half its value in 2026: $400 billion in paper losses; what's driving the selloff?</title>
+      <link>https://www.livemint.com/news/bitcoin-loses-half-its-value-in-2026-400-billion-in-paper-losses-whats-driving-the-selloff-11797687177995.html</link>
+      <guid isPermaLink="false">9f182656c1366fc178410442</guid>
+      <pubDate>Sat, 19 Dec 2026 14:22:33 +0000</pubDate>
+      <description>Bitcoin's immediate outlook remains uncertain as investors assess the potential impact of quantum computing, the scale of unrealised losses and the possibility of further selling.</description>
+      <dc:creator>Ravi Hari</dc:creator>
+      <content:encoded>&lt;p&gt;Bitcoin has lost nearly half its value in 2026, wiping out trillions of dollars from the cryptocurrency market and leaving investors sitting on more than $400 billion in unrealised losses. Growing concerns over artificial intelligence (AI), quantum computing threats to digital security, persistent fund outflows and year-end selling have added to the pressure on the world&amp;#x27;s largest cryptocurrency.
+According to Bloomberg, the scale of Bitcoin investors&amp;#x27; paper losses is roughly double the peak recorded during the previous crypto bear market in 2022. Long-term holders account for most of these unrealised losses, blockchain analytics firm Glassnode said in a report.
+The selloff has also taken a heavy toll on the broader cryptocurrency market, which has shed a record $2.6 trillion in value since its October 2025 peak. Bitcoin&amp;#x27;s aggregate market value alone has declined by around $1.6 trillion from its record high in October 2025.
+Bitcoin was trading around $45,600-$45,800 on Friday after briefly falling as much as 4.6% to $43,800. The cryptocurrency has struggled to regain the $50,000 mark, with investors remaining cautious about the possibility of further declines.
+Here are five key factors driving Bitcoin&amp;#x27;s selloff in 2026.
+1. AI and quantum computing fears raise security concerns
+One of the biggest triggers for the recent selloff has been growing concerns about the long-term security of cryptocurrencies amid advances in artificial intelligence and quantum computing.
+Earlier this month, US intelligence officials and some of the world&amp;#x27;s largest technology companies called for a faster transition to encryption systems capable of withstanding potential attacks from quantum computers.
+The developments rattled the cryptocurrency industry, whose security relies heavily on cryptographic safeguards. The possibility that future quantum computers could compromise existing encryption systems has raised questions about the safety of digital assets.
+According to Bloomberg, Bitcoin held in addresses with visible public keys — potentially more vulnerable to future quantum attacks — has declined by around 930,000 Bitcoin since the end of November. This suggests that some holders are moving their assets to safeguard them against potential security threats.
+While the quantum computing threat is not necessarily an immediate danger, uncertainty surrounding the pace of technological advances and the industry&amp;#x27;s ability to upgrade its security infrastructure has weighed on investor sentiment.
+2. More than $400 billion in unrealised losses raise capitulation fears
+Bitcoin&amp;#x27;s steep decline has left investors facing more than $400 billion in paper losses, according to Glassnode lead analyst Frederik Theissen, as cited by Bloomberg.
+The figure is approximately twice the peak unrealised losses recorded during the 2022 crypto bear market.
+Long-term Bitcoin holders are carrying most of these losses, increasing concerns that some investors could eventually give up their positions and sell their holdings at lower prices.
+However, the comparison with 2022 requires some context. Bitcoin&amp;#x27;s market capitalisation has expanded considerably since the previous downturn. Consequently, the dollar value of unrealised losses does not necessarily indicate a proportionate increase in investor distress.
+Shiliang Tang, managing partner at Monarq Asset Management, expects Bitcoin to remain volatile and trade unevenly for an extended period rather than stage a quick recovery.
+Market participants are also watching whether mounting losses could trigger a fresh wave of capitulation, adding to the cryptocurrency&amp;#x27;s selling pressure.
+3. Strategy&amp;#x27;s $26 billion paper loss adds to market anxiety
+Another closely watched development is the financial position of Strategy Inc., the digital-asset treasury company led by co-founder and executive chairman Michael Saylor.
+Strategy pioneered the corporate strategy of accumulating Bitcoin as a treasury asset and an inflation hedge. However, the cryptocurrency&amp;#x27;s steep decline has left the company sitting on approximately $26 billion in unrealised losses, according to Bloomberg.
+Speculation about Strategy moving Bitcoin between digital wallets on Wednesday fuelled concerns that the company could be preparing to sell some of its holdings.
+Such a move would be significant for market sentiment, given Saylor&amp;#x27;s longstanding bullish stance on Bitcoin and Strategy&amp;#x27;s role as one of the cryptocurrency&amp;#x27;s most prominent institutional holders.
+The company did not respond to Bloomberg&amp;#x27;s request for comment on the speculation.
+Although wallet transfers do not necessarily indicate an intention to sell, uncertainty surrounding the actions of large institutional holders has added another layer of concern to an already fragile market.
+4. Bitcoin ETF outflows and year-end selling weigh on prices
+Institutional demand, particularly through US-listed spot Bitcoin exchange-traded funds (ETFs), has been an important source of support for the cryptocurrency.
+However, that support has weakened considerably in 2026.
+According to Bloomberg, US-listed spot Bitcoin ETFs have recorded approximately $7.5 billion in net outflows this year, indicating that investors have been withdrawing money rather than increasing their exposure to the cryptocurrency.
+After recording three consecutive days of net inflows early last week, the funds returned to net outflows, with withdrawals continuing this week.
+The selling pressure has coincided with year-end portfolio adjustments, adding to the challenges facing Bitcoin.
+The outflows are particularly significant because spot Bitcoin ETFs have helped bring institutional and conventional investors into the cryptocurrency market. Sustained withdrawals could limit an important source of buying demand at a time when prices are already under pressure.
+Can Bitcoin recover from the 2026 selloff?
+Ryan Watkins, co-founder of Syncracy Capital, told Bloomberg that large unrealised losses tend to spike near the bottom of Bitcoin market cycles. He expects some investors to undertake tax-loss harvesting before the year ends.
+This could add to near-term selling pressure, although the impact will depend on how investors adjust their portfolios.
+For now, Bitcoin&amp;#x27;s struggle to move above $50,000, continued ETF outflows and elevated demand for options-based downside protection suggest that investor confidence remains fragile.&lt;/p&gt;</content:encoded>
+      <wire:publisher>Bloomberg</wire:publisher>
+      <wire:foundAt>mint_news</wire:foundAt>
+      <wire:platform>Mint</wire:platform>
+      <wire:relation>mention</wire:relation>
+      <wire:contentLevel>full</wire:contentLevel>
+      <wire:confidence>0.86</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:bodySource>article page structured data</wire:bodySource>
+      <wire:canonicalUrl>https://www.livemint.com/news/bitcoin-loses-half-its-value-in-2026-400-billion-in-paper-losses-whats-driving-the-selloff-11797687177995.html</wire:canonicalUrl>
+      <wire:evidence>reporting reference, not an exact wire credit: According to Bloomberg</wire:evidence>
+    </item>
   </channel>
 </rss>
