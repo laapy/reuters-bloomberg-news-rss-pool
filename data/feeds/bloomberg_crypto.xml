@@ -1,45 +1,11 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wire="urn:reuters-bloomberg-rss-pool:v1" version="2.0">
+<rss version="2.0">
   <channel>
     <title>Bloomberg — diagnostic source feed</title>
     <link>https://feeds.bloomberg.com/crypto/news.rss</link>
     <description>Diagnostic feed grouped by acquisition connector.</description>
     <language>mul</language>
-    <lastBuildDate>Sat, 19 Dec 2026 16:40:57 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:04:42 +0000</lastBuildDate>
     <ttl>30</ttl>
-    <item>
-      <title>Bitcoin Paper Losses Top $400 Billion After Painful Rout</title>
-      <link>https://www.bloomberg.com/news/articles/2026-12-18/bitcoin-paper-losses-top-400-billion-after-painful-rout</link>
-      <guid isPermaLink="false">ca8de025002d5e7a061d4f4e</guid>
-      <pubDate>Fri, 18 Dec 2026 12:50:07 +0000</pubDate>
-      <description>Bitcoin investors are sitting on more than $400 billion in paper losses after AI security concerns and fresh industry woes pushed the cryptocurrency to a nearly three-year low earlier this month.</description>
-      <dc:creator>Muyao Shen</dc:creator>
-      <wire:publisher>Bloomberg</wire:publisher>
-      <wire:foundAt>bloomberg_crypto</wire:foundAt>
-      <wire:platform>Bloomberg</wire:platform>
-      <wire:relation>original</wire:relation>
-      <wire:contentLevel>summary</wire:contentLevel>
-      <wire:confidence>1.0</wire:confidence>
-      <wire:summarySource>RSS description</wire:summarySource>
-      <wire:canonicalUrl>https://www.bloomberg.com/news/articles/2026-12-18/bitcoin-paper-losses-top-400-billion-after-painful-rout</wire:canonicalUrl>
-      <wire:evidence>publisher-owned endpoint: Bloomberg</wire:evidence>
-    </item>
-    <item>
-      <title>Bitcoin Struggles Near $45,000 as Traders Brace for Another Drop</title>
-      <link>https://www.bloomberg.com/news/articles/2026-12-18/bitcoin-struggles-near-45-000-as-traders-brace-for-another-drop</link>
-      <guid isPermaLink="false">81f25fc5356dad3c9c37ed68</guid>
-      <pubDate>Fri, 18 Dec 2026 05:55:16 +0000</pubDate>
-      <description>Two weeks after fears about artificial intelligence and quantum computing rocked the cryptocurrency market, Bitcoin remains stuck around $45,000 and investors are paying a near-record premium for downside protection.</description>
-      <dc:creator>Matt Haldane and Sidhartha Shukla</dc:creator>
-      <wire:publisher>Bloomberg</wire:publisher>
-      <wire:foundAt>bloomberg_crypto</wire:foundAt>
-      <wire:platform>Bloomberg</wire:platform>
-      <wire:relation>original</wire:relation>
-      <wire:contentLevel>summary</wire:contentLevel>
-      <wire:confidence>1.0</wire:confidence>
-      <wire:summarySource>RSS description</wire:summarySource>
-      <wire:canonicalUrl>https://www.bloomberg.com/news/articles/2026-12-18/bitcoin-struggles-near-45-000-as-traders-brace-for-another-drop</wire:canonicalUrl>
-      <wire:evidence>publisher-owned endpoint: Bloomberg</wire:evidence>
-    </item>
   </channel>
 </rss>

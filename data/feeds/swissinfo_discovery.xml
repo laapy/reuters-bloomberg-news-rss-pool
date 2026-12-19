@@ -5,7 +5,7 @@
     <link>https://www.bing.com/news/search?q=site%3Aswissinfo.ch+%28%22Reuters%22+OR+%22Bloomberg%22%29&amp;format=rss&amp;mkt=en-US</link>
     <description>Diagnostic feed grouped by acquisition connector.</description>
     <language>mul</language>
-    <lastBuildDate>Sat, 19 Dec 2026 16:40:57 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:04:42 +0000</lastBuildDate>
     <ttl>30</ttl>
     <item>
       <title>Julius Baer CEO Plans to Drop Bank, Insurance Clients</title>
@@ -14,7 +14,7 @@
       <pubDate>Fri, 18 Dec 2026 13:00:02 +0000</pubDate>
       <description>Julius Baer Group Ltd. intends to end business with financial institutions clients such as banks and insurers at its private banking arm as Chief Executive Officer Stefan Bollinger focuses on the ...</description>
       <dc:creator>Bloomberg</dc:creator>
-      <content:encoded>&lt;p&gt;Swiss reckoning over genocide in Rwanda leaves questions unanswered&lt;/p&gt;&lt;p&gt;Read more: Swiss reckoning over genocide in Rwanda leaves questions unanswered&lt;/p&gt;</content:encoded>
+      <content:encoded>&lt;p&gt;Why Swiss peace talks between Azerbaijan and Armenians never took place&lt;/p&gt;&lt;p&gt;Read more: Why Swiss peace talks between Azerbaijan and Armenians never took place&lt;/p&gt;</content:encoded>
       <wire:publisher>Bloomberg</wire:publisher>
       <wire:foundAt>swissinfo_discovery</wire:foundAt>
       <wire:platform>SWI swissinfo.ch</wire:platform>
@@ -24,25 +24,6 @@
       <wire:summarySource>RSS description</wire:summarySource>
       <wire:bodySource>article page structured data</wire:bodySource>
       <wire:canonicalUrl>https://www.swissinfo.ch/eng/julius-baer-ceo-plans-to-drop-bank%2c-insurance-clients/92566515</wire:canonicalUrl>
-      <wire:evidence>structured credit: Bloomberg</wire:evidence>
-    </item>
-    <item>
-      <title>Central Banks End 2026 Treading Carefully as 2027 Risks Stack Up</title>
-      <link>https://www.swissinfo.ch/eng/central-banks-end-2026-treading-carefully-as-2027-risks-stack-up/92567836</link>
-      <guid isPermaLink="false">9d89548f7bec139a4870a404</guid>
-      <pubDate>Fri, 18 Dec 2026 12:43:13 +0000</pubDate>
-      <description>Central banks around the world are heading into 2027 with a more difficult balancing act — how to contain stubborn inflation without inflicting unnecessary damage on their economies.</description>
-      <dc:creator>Bloomberg</dc:creator>
-      <content:encoded>&lt;p&gt;Swiss reckoning over genocide in Rwanda leaves questions unanswered&lt;/p&gt;&lt;p&gt;Read more: Swiss reckoning over genocide in Rwanda leaves questions unanswered&lt;/p&gt;</content:encoded>
-      <wire:publisher>Bloomberg</wire:publisher>
-      <wire:foundAt>swissinfo_discovery</wire:foundAt>
-      <wire:platform>SWI swissinfo.ch</wire:platform>
-      <wire:relation>repost</wire:relation>
-      <wire:contentLevel>summary</wire:contentLevel>
-      <wire:confidence>0.99</wire:confidence>
-      <wire:summarySource>RSS description</wire:summarySource>
-      <wire:bodySource>article page structured data</wire:bodySource>
-      <wire:canonicalUrl>https://www.swissinfo.ch/eng/central-banks-end-2026-treading-carefully-as-2027-risks-stack-up/92567836</wire:canonicalUrl>
       <wire:evidence>structured credit: Bloomberg</wire:evidence>
     </item>
     <item>
@@ -71,7 +52,7 @@
       <pubDate>Fri, 18 Dec 2026 10:00:00 +0000</pubDate>
       <description>A $270 billion maturity wall and rising borrowing costs are set to pile more pressure on software firms already struggling with the existential threat of AI, risking the return of the SaaSpocalypse ...</description>
       <dc:creator>Bloomberg</dc:creator>
-      <content:encoded>&lt;p&gt;Swiss reckoning over genocide in Rwanda leaves questions unanswered&lt;/p&gt;&lt;p&gt;Read more: Swiss reckoning over genocide in Rwanda leaves questions unanswered&lt;/p&gt;</content:encoded>
+      <content:encoded>&lt;p&gt;Why Swiss peace talks between Azerbaijan and Armenians never took place&lt;/p&gt;&lt;p&gt;Read more: Why Swiss peace talks between Azerbaijan and Armenians never took place&lt;/p&gt;</content:encoded>
       <wire:publisher>Bloomberg</wire:publisher>
       <wire:foundAt>swissinfo_discovery</wire:foundAt>
       <wire:platform>SWI swissinfo.ch</wire:platform>
@@ -87,16 +68,20 @@
       <title>Swiss Government Lifts Inflation Forecast After SNB Warning</title>
       <link>https://www.swissinfo.ch/eng/swiss-government-lifts-inflation-forecast-after-snb-warning/92557852</link>
       <guid isPermaLink="false">c4995206ff2f85166278cc5f</guid>
-      <pubDate>Thu, 17 Dec 2026 03:22:00 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 10:22:23 +0000</pubDate>
       <description>Switzerland’s government raised its inflation forecast for this year and next after the central bank warned of “initial signs of broader inflation dynamics.” ...</description>
+      <dc:creator>Bloomberg</dc:creator>
+      <content:encoded>&lt;p&gt;Why Swiss peace talks between Azerbaijan and Armenians never took place&lt;/p&gt;&lt;p&gt;Read more: Why Swiss peace talks between Azerbaijan and Armenians never took place&lt;/p&gt;</content:encoded>
+      <wire:publisher>Bloomberg</wire:publisher>
       <wire:foundAt>swissinfo_discovery</wire:foundAt>
       <wire:platform>SWI swissinfo.ch</wire:platform>
-      <wire:relation>unknown</wire:relation>
+      <wire:relation>repost</wire:relation>
       <wire:contentLevel>summary</wire:contentLevel>
-      <wire:confidence>0.35</wire:confidence>
+      <wire:confidence>0.99</wire:confidence>
       <wire:summarySource>RSS description</wire:summarySource>
+      <wire:bodySource>article page structured data</wire:bodySource>
       <wire:canonicalUrl>https://www.swissinfo.ch/eng/swiss-government-lifts-inflation-forecast-after-snb-warning/92557852</wire:canonicalUrl>
-      <wire:evidence>bing discovery query match only</wire:evidence>
+      <wire:evidence>structured credit: Bloomberg</wire:evidence>
     </item>
     <item>
       <title>Zelenskyy Backs Truce Extension, Putin Talks on Neutral Turf</title>
@@ -129,21 +114,6 @@
       <wire:evidence>bing discovery query match only</wire:evidence>
     </item>
     <item>
-      <title>Norway’s Inflation Worry Is Set to Keep Rates on Hold</title>
-      <link>https://www.swissinfo.ch/eng/norways-inflation-worry-is-set-to-keep-rates-on-hold/92551992</link>
-      <guid isPermaLink="false">a966095dd9769ca51233b7a0</guid>
-      <pubDate>Wed, 16 Dec 2026 04:03:00 +0000</pubDate>
-      <description>Read more: Swiss reckoning over genocide in Rwanda leaves questions unanswered The risks of Switzerland’s growing use of ‘social scoring’ Read more: The risks of Switzerland’s growing use of ‘social ...</description>
-      <wire:foundAt>swissinfo_discovery</wire:foundAt>
-      <wire:platform>SWI swissinfo.ch</wire:platform>
-      <wire:relation>unknown</wire:relation>
-      <wire:contentLevel>summary</wire:contentLevel>
-      <wire:confidence>0.35</wire:confidence>
-      <wire:summarySource>RSS description</wire:summarySource>
-      <wire:canonicalUrl>https://www.swissinfo.ch/eng/norways-inflation-worry-is-set-to-keep-rates-on-hold/92551992</wire:canonicalUrl>
-      <wire:evidence>bing discovery query match only</wire:evidence>
-    </item>
-    <item>
       <title>State Street Explores Joint Ventures With UBS, Report Says</title>
       <link>https://www.swissinfo.ch/eng/state-street-explores-joint-ventures-with-ubs%2c-report-says/92542464</link>
       <guid isPermaLink="false">8af9a3330004779731e5324a</guid>
@@ -156,6 +126,21 @@
       <wire:confidence>0.35</wire:confidence>
       <wire:summarySource>RSS description</wire:summarySource>
       <wire:canonicalUrl>https://www.swissinfo.ch/eng/state-street-explores-joint-ventures-with-ubs%2c-report-says/92542464</wire:canonicalUrl>
+      <wire:evidence>bing discovery query match only</wire:evidence>
+    </item>
+    <item>
+      <title>UBS Capital Vote in Swiss Parliament Gets Postponed to March</title>
+      <link>https://www.swissinfo.ch/eng/ubs-capital-vote-in-swiss-parliament-gets-postponed-to-march/92528154</link>
+      <guid isPermaLink="false">58410984f83e9a4b34835dbd</guid>
+      <pubDate>Fri, 11 Dec 2026 06:15:00 +0000</pubDate>
+      <description>The Swiss parliament’s lower house pushed a planned decision on new capital requirements for UBS Group AG to March, extending the uncertainty for the country’s largest bank by at least three months.</description>
+      <wire:foundAt>swissinfo_discovery</wire:foundAt>
+      <wire:platform>SWI swissinfo.ch</wire:platform>
+      <wire:relation>unknown</wire:relation>
+      <wire:contentLevel>summary</wire:contentLevel>
+      <wire:confidence>0.35</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:canonicalUrl>https://www.swissinfo.ch/eng/ubs-capital-vote-in-swiss-parliament-gets-postponed-to-march/92528154</wire:canonicalUrl>
       <wire:evidence>bing discovery query match only</wire:evidence>
     </item>
     <item>
@@ -174,18 +159,18 @@
       <wire:evidence>bing discovery query match only</wire:evidence>
     </item>
     <item>
-      <title>Swiss swimming pool told it can ban non-residents</title>
-      <link>https://www.swissinfo.ch/eng/various/pruntrut-can-restrict-access-to-its-swimming-pool/91130864</link>
-      <guid isPermaLink="false">07876b872c3eccfebb817335</guid>
-      <pubDate>Fri, 20 Mar 2026 05:31:00 +0000</pubDate>
-      <description>Read more: Swiss reckoning over genocide in Rwanda leaves questions unanswered The risks of Switzerland’s growing use of ‘social scoring’ Read more: The risks of Switzerland’s growing use of ‘social ...</description>
+      <title>Roche Buys US Biotech Progentos for as Much as $1.45 Billion</title>
+      <link>https://www.swissinfo.ch/eng/roche-buys-us-biotech-progentos-for-as-much-as-%241%2e45-billion/92513315</link>
+      <guid isPermaLink="false">b71506c0f31e3282c2b6f4ad</guid>
+      <pubDate>Wed, 09 Dec 2026 05:36:00 +0000</pubDate>
+      <description>Roche Holding AG bought Progentos Therapeutics, a US biotech developing regenerative medicines for conditions like multiple sclerosis, in a deal worth up to $1.45 billion.</description>
       <wire:foundAt>swissinfo_discovery</wire:foundAt>
       <wire:platform>SWI swissinfo.ch</wire:platform>
       <wire:relation>unknown</wire:relation>
       <wire:contentLevel>summary</wire:contentLevel>
       <wire:confidence>0.35</wire:confidence>
       <wire:summarySource>RSS description</wire:summarySource>
-      <wire:canonicalUrl>https://www.swissinfo.ch/eng/various/pruntrut-can-restrict-access-to-its-swimming-pool/91130864</wire:canonicalUrl>
+      <wire:canonicalUrl>https://www.swissinfo.ch/eng/roche-buys-us-biotech-progentos-for-as-much-as-%241%2e45-billion/92513315</wire:canonicalUrl>
       <wire:evidence>bing discovery query match only</wire:evidence>
     </item>
   </channel>
