@@ -5,7 +5,7 @@
     <link>https://www.bing.com/news/search?q=site%3Amarketscreener.com+%28%22Reuters%22+OR+%22Bloomberg%22%29&amp;format=rss&amp;mkt=en-US</link>
     <description>Diagnostic feed grouped by acquisition connector.</description>
     <language>mul</language>
-    <lastBuildDate>Sat, 19 Dec 2026 05:37:31 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:38:46 +0000</lastBuildDate>
     <ttl>30</ttl>
     <item>
       <title>FAA imposes ground stop at Los Angeles airport over radar outage</title>
@@ -65,6 +65,21 @@
       <wire:confidence>0.35</wire:confidence>
       <wire:summarySource>RSS description</wire:summarySource>
       <wire:canonicalUrl>https://www.marketscreener.com/news/openai-says-its-researchers-often-can-t-tell-what-their-ai-tools-decided-even-on-key-choices-ce7850d2da81f220</wire:canonicalUrl>
+      <wire:evidence>bing discovery query match only</wire:evidence>
+    </item>
+    <item>
+      <title>Dollar hovers around one-year high ahead of central bank meetings</title>
+      <link>https://www.marketscreener.com/news/dollar-hovers-around-one-year-high-ahead-of-central-bank-meetings-ce7850dfda8ef226</link>
+      <guid isPermaLink="false">1c7123bc95bfac5ef9010746</guid>
+      <pubDate>Tue, 15 Dec 2026 00:59:00 +0000</pubDate>
+      <description>01:44am Gold prices climb with US inflation data in focus RE 10:31pm Gold drifts higher, US inflation data on radar RE 09:02pm Gold steadies after nearly 2% drop as investors await US inflation data ...</description>
+      <wire:foundAt>marketscreener_discovery</wire:foundAt>
+      <wire:platform>MarketScreener</wire:platform>
+      <wire:relation>unknown</wire:relation>
+      <wire:contentLevel>summary</wire:contentLevel>
+      <wire:confidence>0.35</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:canonicalUrl>https://www.marketscreener.com/news/dollar-hovers-around-one-year-high-ahead-of-central-bank-meetings-ce7850dfda8ef226</wire:canonicalUrl>
       <wire:evidence>bing discovery query match only</wire:evidence>
     </item>
     <item>
@@ -143,18 +158,18 @@
       <wire:evidence>bing discovery query match only</wire:evidence>
     </item>
     <item>
-      <title>Walgreens-owner Sycamore nears $9 billion sale of Boots, WSJ reports</title>
-      <link>https://www.marketscreener.com/news/walgreens-owner-sycamore-nears-9-billion-sale-of-boots-wsj-reports-ce785ad3d88df125</link>
-      <guid isPermaLink="false">8e74f5f83dfffef5be4ec309</guid>
-      <pubDate>Wed, 30 Sep 2026 11:47:00 +0000</pubDate>
-      <description>Sept 30 - Walgreens-owner Sycamore Partners is close to a deal to sell British pharmacy chain Boots to the Weston family for about $9 billion, the Wall Street Journal reported on Wednesday, citing... ...</description>
+      <title>Aramco can make 12 million bpd available within days, CEO says</title>
+      <link>https://www.marketscreener.com/news/aramco-can-make-12-million-bpd-available-within-days-ceo-says-ce785ddbd18afe27</link>
+      <guid isPermaLink="false">dec0e74df97c7b236267ec87</guid>
+      <pubDate>Mon, 05 Oct 2026 01:55:00 +0000</pubDate>
+      <description>Oct 5 - Saudi Aramco can make its maximum sustainable production capacity of 12 million barrels per day available within days, chief executive Amin Nasser told the Energy Intelligence conference in ...</description>
       <wire:foundAt>marketscreener_discovery</wire:foundAt>
       <wire:platform>MarketScreener</wire:platform>
       <wire:relation>unknown</wire:relation>
       <wire:contentLevel>summary</wire:contentLevel>
       <wire:confidence>0.35</wire:confidence>
       <wire:summarySource>RSS description</wire:summarySource>
-      <wire:canonicalUrl>https://www.marketscreener.com/news/walgreens-owner-sycamore-nears-9-billion-sale-of-boots-wsj-reports-ce785ad3d88df125</wire:canonicalUrl>
+      <wire:canonicalUrl>https://www.marketscreener.com/news/aramco-can-make-12-million-bpd-available-within-days-ceo-says-ce785ddbd18afe27</wire:canonicalUrl>
       <wire:evidence>bing discovery query match only</wire:evidence>
     </item>
     <item>
@@ -162,7 +177,7 @@
       <link>https://www.marketscreener.com/quote/stock/META-PLATFORMS-INC-10547141/</link>
       <guid isPermaLink="false">9eba84d544da5b1519aec942</guid>
       <pubDate>Mon, 02 Feb 2004 16:00:00 +0000</pubDate>
-      <description>01:17am EU Slaps TikTok With 1.91 Billion Euro Fine Over Addictive Platform Design MT ...</description>
+      <description>Dec. 18 US Equity Indexes Rise This Week as Santa Rally in Big Tech Defies Higher Treasury Yields, Dollar's 21-Month High MT ...</description>
       <wire:foundAt>marketscreener_discovery</wire:foundAt>
       <wire:platform>MarketScreener</wire:platform>
       <wire:relation>unknown</wire:relation>
@@ -170,21 +185,6 @@
       <wire:confidence>0.35</wire:confidence>
       <wire:summarySource>RSS description</wire:summarySource>
       <wire:canonicalUrl>https://www.marketscreener.com/quote/stock/META-PLATFORMS-INC-10547141/</wire:canonicalUrl>
-      <wire:evidence>bing discovery query match only</wire:evidence>
-    </item>
-    <item>
-      <title>SpaceX (Space Exploration Technologies) Stock</title>
-      <link>https://www.marketscreener.com/quote/stock/SPACEX-SPACE-EXPLORATION--209670354/</link>
-      <guid isPermaLink="false">9a53e7a2234fc2ee2d0d6a0c</guid>
-      <pubDate>Sun, 30 Dec 2001 16:00:00 +0000</pubDate>
-      <description>03:58am SpaceX to Donate Shares to Trump Accounts Incrementally MT ...</description>
-      <wire:foundAt>marketscreener_discovery</wire:foundAt>
-      <wire:platform>MarketScreener</wire:platform>
-      <wire:relation>unknown</wire:relation>
-      <wire:contentLevel>summary</wire:contentLevel>
-      <wire:confidence>0.35</wire:confidence>
-      <wire:summarySource>RSS description</wire:summarySource>
-      <wire:canonicalUrl>https://www.marketscreener.com/quote/stock/SPACEX-SPACE-EXPLORATION--209670354/</wire:canonicalUrl>
       <wire:evidence>bing discovery query match only</wire:evidence>
     </item>
   </channel>
