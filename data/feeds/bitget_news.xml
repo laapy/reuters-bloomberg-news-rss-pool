@@ -1,11 +1,30 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0">
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wire="urn:reuters-bloomberg-rss-pool:v1" version="2.0">
   <channel>
     <title>Bitget News — diagnostic source feed</title>
     <link>https://www.bitget.com/stp-news-en-sitemap.xml</link>
     <description>Diagnostic feed grouped by acquisition connector.</description>
     <language>mul</language>
-    <lastBuildDate>Sun, 20 Dec 2026 19:29:02 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 22:43:50 +0000</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Bloomberg: Bitcoin investors' unrealized losses exceed 400 billions USD, with long-term holders bearing the main losses</title>
+      <link>https://www.bitget.com/news/detail/12560606261938</link>
+      <guid isPermaLink="false">2a241cc1d2166006fa144f4c</guid>
+      <pubDate>Sun, 20 Dec 2026 09:27:14 +0000</pubDate>
+      <description>DeepFlow TechFlow News, on December 20, according to Bloomberg, due to concerns about quantum computing security and negative factors in the crypto industry</description>
+      <dc:creator>TechFlow深潮</dc:creator>
+      <content:encoded>&lt;p&gt;DeepFlow TechFlow News, on December 20, according to Bloomberg, due to concerns about quantum computing security and negative factors in the crypto industry, Bitcoin dropped earlier this month to its lowest point in nearly three years, with investors&amp;#x27; unrealized losses exceeding $400 billion. According to Frederik Theissen, Chief Analyst at blockchain data company Glassnode, this scale is about twice the peak of the last crypto bear market in 2022, with long-term holders bearing most of the unrealized losses. Glassnode data shows that since the end of November, Bitcoin addresses with publicly visible keys—which may be more vulnerable to future quantum computing attacks—have reduced their holdings by approximately 930,000 coins. In addition, since 2026, US-listed Bitcoin spot ETF net outflows have exceeded $7 billion, and Strategy currently also faces about $26 billion in unrealized losses. Analysts warn that investors might conduct tax loss harvesting before the end of the year, and if some holders choose to stop-loss and exit, it could place further downward pressure on Bitcoin.&lt;/p&gt;</content:encoded>
+      <wire:publisher>Bloomberg</wire:publisher>
+      <wire:foundAt>bitget_news</wire:foundAt>
+      <wire:platform>Bitget News</wire:platform>
+      <wire:relation>repost</wire:relation>
+      <wire:contentLevel>full</wire:contentLevel>
+      <wire:confidence>0.94</wire:confidence>
+      <wire:summarySource>Bitget News source metadata</wire:summarySource>
+      <wire:bodySource>Bitget News public article data</wire:bodySource>
+      <wire:canonicalUrl>https://www.bitget.com/news/detail/12560606261938</wire:canonicalUrl>
+      <wire:evidence>retained wire byline/source: Bloomberg:</wire:evidence>
+    </item>
   </channel>
 </rss>
