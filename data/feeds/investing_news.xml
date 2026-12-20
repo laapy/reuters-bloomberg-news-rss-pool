@@ -1,11 +1,45 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0">
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wire="urn:reuters-bloomberg-rss-pool:v1" version="2.0">
   <channel>
     <title>Investing.com — diagnostic source feed</title>
     <link>https://www.investing.com/rss/news.rss</link>
     <description>Diagnostic feed grouped by acquisition connector.</description>
     <language>mul</language>
-    <lastBuildDate>Sun, 20 Dec 2026 02:10:42 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 08:37:56 +0000</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Senate confirms Trump’s CFPB choice Johnson and other nominees</title>
+      <link>https://www.investing.com/news/stock-market-news/senate-confirms-trumps-cfpb-choice-johnson-and-other-nominees-5096873</link>
+      <guid isPermaLink="false">9a41522e853c529a64a83406</guid>
+      <pubDate>Sun, 20 Dec 2026 08:06:16 +0000</pubDate>
+      <description />
+      <dc:creator>Reuters</dc:creator>
+      <wire:publisher>Reuters</wire:publisher>
+      <wire:foundAt>investing_news</wire:foundAt>
+      <wire:platform>Investing.com</wire:platform>
+      <wire:relation>repost</wire:relation>
+      <wire:contentLevel>link_only</wire:contentLevel>
+      <wire:confidence>0.99</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:canonicalUrl>https://www.investing.com/news/stock-market-news/senate-confirms-trumps-cfpb-choice-johnson-and-other-nominees-5096873</wire:canonicalUrl>
+      <wire:evidence>structured credit: Reuters</wire:evidence>
+    </item>
+    <item>
+      <title>US Senate defeats Mufarrige to serve on Federal Trade Commission</title>
+      <link>https://www.investing.com/news/stock-market-news/us-senate-defeats-mufarrige-to-serve-on-federal-trade-commission-5096893</link>
+      <guid isPermaLink="false">300662f780947473c5c23b23</guid>
+      <pubDate>Sun, 20 Dec 2026 07:24:23 +0000</pubDate>
+      <description />
+      <dc:creator>Reuters</dc:creator>
+      <wire:publisher>Reuters</wire:publisher>
+      <wire:foundAt>investing_news</wire:foundAt>
+      <wire:platform>Investing.com</wire:platform>
+      <wire:relation>repost</wire:relation>
+      <wire:contentLevel>link_only</wire:contentLevel>
+      <wire:confidence>0.99</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:canonicalUrl>https://www.investing.com/news/stock-market-news/us-senate-defeats-mufarrige-to-serve-on-federal-trade-commission-5096893</wire:canonicalUrl>
+      <wire:evidence>structured credit: Reuters</wire:evidence>
+    </item>
   </channel>
 </rss>
