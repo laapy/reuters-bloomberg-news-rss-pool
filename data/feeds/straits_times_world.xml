@@ -1,40 +1,11 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wire="urn:reuters-bloomberg-rss-pool:v1" version="2.0">
+<rss version="2.0">
   <channel>
     <title>The Straits Times — diagnostic source feed</title>
     <link>https://www.straitstimes.com/news/world/rss.xml</link>
     <description>Diagnostic feed grouped by acquisition connector.</description>
     <language>mul</language>
-    <lastBuildDate>Tue, 22 Dec 2026 01:13:18 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:49:34 +0000</lastBuildDate>
     <ttl>30</ttl>
-    <item>
-      <title>US Postal Service tackles cyberincident in wake of hacking group claims</title>
-      <link>https://www.straitstimes.com/world/united-states/us-postal-service-tackles-cyberincident-in-wake-of-hacking-group-claims</link>
-      <guid isPermaLink="false">35458466d5d84e61660453ad</guid>
-      <pubDate>Tue, 22 Dec 2026 00:15:00 +0000</pubDate>
-      <description>A USPS spokesperson did not answer questions about whether data was stolen.</description>
-      <dc:creator>The Straits Times</dc:creator>
-      <content:encoded>&lt;p&gt;US Postal Service tackles cyberincident in wake of hacking group claims
-Your 2026 recap is here: Explore ST Rewind now&lt;/p&gt;&lt;p&gt;A group going by the name of ‘The Cabal’ said in a post on its website on Dec 19 that it had stolen a series of USPS databases from the mail provider.
-PHOTO: REUTERS&lt;/p&gt;&lt;p&gt;Published   Dec 22, 2026, 08:15 AM&lt;/p&gt;&lt;p&gt;Updated   Dec 22, 2026, 08:15 AM&lt;/p&gt;&lt;p&gt;Set as preferred source&lt;/p&gt;&lt;p&gt;WASHINGTON – The US Postal Service said it has taken steps to counter a cybersecurity incident, the latest in a wave of hacks into government agencies , following claims from a cyber extortion group that multiple USPS databases had been stolen.
-A group going by the name of “The Cabal” said in a post on its website on Dec 19 that it had stolen a series of USPS databases from the mail provider.
-“The US Postal Service is aware of this incident,” a USPS spokesperson said in an e-mail, adding that the postal service had immediately moved to “investigate, contain, and remediate the activity”.&lt;/p&gt;&lt;p&gt;“Based on our investigation to date, we have no indication of a widespread attack against the Postal Service enterprise. The Postal Service systems remain available and operational and ready to serve the American public throughout the holiday season,” the spokesperson said.
-The USPS spokesperson did not answer questions about whether data was stolen.
-The incident comes amid the agency’s busy holiday season and a series of breaches into federal, state and local government agencies following the disclosure of a weakness in Microsoft software.&lt;/p&gt;&lt;p&gt;At least 80 government agencies were impacted, Reuters reported on Dec 14. It is not clear whether that vulnerability is related to the USPS incident.
-The Cabal claimed to have stolen data related to the agency’s PostalOne business services programme, customer business location ID numbers, an employee directory, corporate locations, postage transactions, check payments, and user credentials with at least 5,700 plaintext passwords.
-The group did not post samples of the data and Reuters has not independently verified the claims.&lt;/p&gt;&lt;p&gt;The USPS spokesperson did not respond to questions about when the agency learnt of the incident or whether it was related to the recent Microsoft software vulnerability. REUTERS&lt;/p&gt;&lt;p&gt;More on this topic&lt;/p&gt;&lt;p&gt;Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyberdefence&lt;/p&gt;&lt;p&gt;US State Department takes some systems offline following ‘potential security incident’, internal memo shows&lt;/p&gt;&lt;p&gt;See more on&lt;/p&gt;&lt;p&gt;United States
-Cybersecurity
-Hacking&lt;/p&gt;</content:encoded>
-      <wire:publisher>Reuters</wire:publisher>
-      <wire:foundAt>straits_times_world</wire:foundAt>
-      <wire:platform>The Straits Times</wire:platform>
-      <wire:relation>mention</wire:relation>
-      <wire:contentLevel>full</wire:contentLevel>
-      <wire:confidence>0.86</wire:confidence>
-      <wire:summarySource>RSS description</wire:summarySource>
-      <wire:bodySource>article page structured data</wire:bodySource>
-      <wire:canonicalUrl>https://www.straitstimes.com/world/united-states/us-postal-service-tackles-cyberincident-in-wake-of-hacking-group-claims</wire:canonicalUrl>
-      <wire:evidence>reporting reference, not an exact wire credit: Reuters reported</wire:evidence>
-    </item>
   </channel>
 </rss>
