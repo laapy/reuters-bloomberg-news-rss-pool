@@ -5,7 +5,7 @@
     <link>https://www.bing.com/news/search?q=site%3Abusiness-standard.com+%28%22Reuters%22+OR+%22Bloomberg%22%29&amp;format=rss&amp;mkt=en-US</link>
     <description>Diagnostic feed grouped by acquisition connector.</description>
     <language>mul</language>
-    <lastBuildDate>Tue, 22 Dec 2026 21:16:36 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 01:35:53 +0000</lastBuildDate>
     <ttl>30</ttl>
     <item>
       <title>Trump AI task force says it already has tools to protect Americans</title>
@@ -42,51 +42,6 @@
       <wire:summarySource>RSS description</wire:summarySource>
       <wire:bodySource>article page structured data</wire:bodySource>
       <wire:canonicalUrl>https://www.business-standard.com/world-news/us-house-passes-bill-to-restrict-china-s-access-to-advanced-ai-chips-126122201377_1.html</wire:canonicalUrl>
-      <wire:evidence>bing discovery query match only</wire:evidence>
-    </item>
-    <item>
-      <title>Banking system liquidity deficit at 16-year high on tax outflows</title>
-      <link>https://www.business-standard.com/economy/news/banking-system-liquidity-deficit-hits-over-16-year-high-amid-tax-outflows-126122201146_1.html</link>
-      <guid isPermaLink="false">329276c95037900347943e9e</guid>
-      <pubDate>Tue, 22 Dec 2026 10:22:00 +0000</pubDate>
-      <description>The liquidity shortfall has widened to ₹3.76 trillion amid tax outflows and slower government spending, with economists calling for OMOs and dollar-rupee buy-sell swaps.</description>
-      <wire:foundAt>business_standard_discovery</wire:foundAt>
-      <wire:platform>Business Standard</wire:platform>
-      <wire:relation>unknown</wire:relation>
-      <wire:contentLevel>summary</wire:contentLevel>
-      <wire:confidence>0.35</wire:confidence>
-      <wire:summarySource>RSS description</wire:summarySource>
-      <wire:canonicalUrl>https://www.business-standard.com/economy/news/banking-system-liquidity-deficit-hits-over-16-year-high-amid-tax-outflows-126122201146_1.html</wire:canonicalUrl>
-      <wire:evidence>bing discovery query match only</wire:evidence>
-    </item>
-    <item>
-      <title>Govt summons Meta executives over post takedowns on Instagram, Facebook</title>
-      <link>https://www.business-standard.com/technology/tech-news/govt-summons-meta-executives-over-blocking-of-posts-on-instagram-facebook-126122201132_1.html</link>
-      <guid isPermaLink="false">13afa8907c02dffa92129c97</guid>
-      <pubDate>Tue, 22 Dec 2026 10:10:00 +0000</pubDate>
-      <description>The IT ministry has sought an explanation from Meta over the blocking and removal of posts on Instagram and Facebook, marking the third such notice to the company this year.</description>
-      <wire:foundAt>business_standard_discovery</wire:foundAt>
-      <wire:platform>Business Standard</wire:platform>
-      <wire:relation>unknown</wire:relation>
-      <wire:contentLevel>summary</wire:contentLevel>
-      <wire:confidence>0.35</wire:confidence>
-      <wire:summarySource>RSS description</wire:summarySource>
-      <wire:canonicalUrl>https://www.business-standard.com/technology/tech-news/govt-summons-meta-executives-over-blocking-of-posts-on-instagram-facebook-126122201132_1.html</wire:canonicalUrl>
-      <wire:evidence>bing discovery query match only</wire:evidence>
-    </item>
-    <item>
-      <title>Weak traffic, fuel likely to weigh on near-term outlook for IndiGo</title>
-      <link>https://www.business-standard.com/markets/news/weak-traffic-high-fuel-costs-may-weigh-on-near-term-outlook-for-indigo-126122201340_1.html</link>
-      <guid isPermaLink="false">612db6d3ba3b5e35052ec631</guid>
-      <pubDate>Tue, 22 Dec 2026 09:42:00 +0000</pubDate>
-      <description>Lower fuel prices, a stronger rupee and market share gains could help IndiGo recover margins despite weak air traffic demand ...</description>
-      <wire:foundAt>business_standard_discovery</wire:foundAt>
-      <wire:platform>Business Standard</wire:platform>
-      <wire:relation>unknown</wire:relation>
-      <wire:contentLevel>summary</wire:contentLevel>
-      <wire:confidence>0.35</wire:confidence>
-      <wire:summarySource>RSS description</wire:summarySource>
-      <wire:canonicalUrl>https://www.business-standard.com/markets/news/weak-traffic-high-fuel-costs-may-weigh-on-near-term-outlook-for-indigo-126122201340_1.html</wire:canonicalUrl>
       <wire:evidence>bing discovery query match only</wire:evidence>
     </item>
     <item>
@@ -139,6 +94,21 @@
       <wire:evidence>structured credit: Bloomberg</wire:evidence>
     </item>
     <item>
+      <title>AI companies are limiting model access: Is frontier AI becoming exclusive?</title>
+      <link>https://www.business-standard.com/technology/tech-news/ai-frontier-model-access-openai-voyager-anthropic-gatekeeping-126122200845_1.html</link>
+      <guid isPermaLink="false">ac09804db6b4fbe4df9ab0c4</guid>
+      <pubDate>Tue, 22 Dec 2026 03:27:00 +0000</pubDate>
+      <description>OpenAI and Anthropic are offering select organisations early access to unreleased AI models through private deals, raising concerns over competition and commercial gatekeeping ...</description>
+      <wire:foundAt>business_standard_discovery</wire:foundAt>
+      <wire:platform>Business Standard</wire:platform>
+      <wire:relation>unknown</wire:relation>
+      <wire:contentLevel>summary</wire:contentLevel>
+      <wire:confidence>0.35</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:canonicalUrl>https://www.business-standard.com/technology/tech-news/ai-frontier-model-access-openai-voyager-anthropic-gatekeeping-126122200845_1.html</wire:canonicalUrl>
+      <wire:evidence>bing discovery query match only</wire:evidence>
+    </item>
+    <item>
       <title>Intel secures major AI chip commitments in China as Nvidia falters</title>
       <link>https://www.business-standard.com/world-news/intel-secures-major-ai-chip-commitments-in-china-as-nvidia-falters-126122200619_1.html</link>
       <guid isPermaLink="false">da0cb745a11305a417c49f25</guid>
@@ -151,6 +121,21 @@
       <wire:confidence>0.35</wire:confidence>
       <wire:summarySource>RSS description</wire:summarySource>
       <wire:canonicalUrl>https://www.business-standard.com/world-news/intel-secures-major-ai-chip-commitments-in-china-as-nvidia-falters-126122200619_1.html</wire:canonicalUrl>
+      <wire:evidence>bing discovery query match only</wire:evidence>
+    </item>
+    <item>
+      <title>LPG tanker with 5 Indian seafarers hit by projectile in Strait of Hormuz</title>
+      <link>https://www.business-standard.com/world-news/lpg-tanker-with-5-indian-seafarers-hit-by-projectile-in-strait-of-hormuz-126122200507_1.html</link>
+      <guid isPermaLink="false">de4b2616883800ddc42119d1</guid>
+      <pubDate>Tue, 22 Dec 2026 00:47:00 +0000</pubDate>
+      <description>A Marshall Islands-flagged LPG tanker, carrying 5 Indian seafarers, was struck by a projectile while transiting the Strait of Hormuz, Shipping Minister Sarbananda Sonowal said on Tuesday. The ...</description>
+      <wire:foundAt>business_standard_discovery</wire:foundAt>
+      <wire:platform>Business Standard</wire:platform>
+      <wire:relation>unknown</wire:relation>
+      <wire:contentLevel>summary</wire:contentLevel>
+      <wire:confidence>0.35</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:canonicalUrl>https://www.business-standard.com/world-news/lpg-tanker-with-5-indian-seafarers-hit-by-projectile-in-strait-of-hormuz-126122200507_1.html</wire:canonicalUrl>
       <wire:evidence>bing discovery query match only</wire:evidence>
     </item>
     <item>
@@ -181,6 +166,21 @@
       <wire:confidence>0.35</wire:confidence>
       <wire:summarySource>RSS description</wire:summarySource>
       <wire:canonicalUrl>https://www.business-standard.com/world-news/us-congress-passes-bill-to-tighten-chip-exports-in-wake-of-nvidia-scandal-126122200199_1.html</wire:canonicalUrl>
+      <wire:evidence>bing discovery query match only</wire:evidence>
+    </item>
+    <item>
+      <title>SpaceX lands Starship booster during test flight, aims for 1st double catch</title>
+      <link>https://www.business-standard.com/world-news/spacex-lands-starship-booster-during-test-flight-aims-for-1st-double-catch-126122200201_1.html</link>
+      <guid isPermaLink="false">25c476b98aec28f47fba838d</guid>
+      <pubDate>Mon, 21 Dec 2026 20:36:00 +0000</pubDate>
+      <description>SpaceX successfully landed its Starship booster during a test flight that aims to recover both parts of the rocket in the same mission for the first time. The flight is a critical step toward Elon ...</description>
+      <wire:foundAt>business_standard_discovery</wire:foundAt>
+      <wire:platform>Business Standard</wire:platform>
+      <wire:relation>unknown</wire:relation>
+      <wire:contentLevel>summary</wire:contentLevel>
+      <wire:confidence>0.35</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:canonicalUrl>https://www.business-standard.com/world-news/spacex-lands-starship-booster-during-test-flight-aims-for-1st-double-catch-126122200201_1.html</wire:canonicalUrl>
       <wire:evidence>bing discovery query match only</wire:evidence>
     </item>
     <item>
