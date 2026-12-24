@@ -1,11 +1,50 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0">
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wire="urn:reuters-bloomberg-rss-pool:v1" version="2.0">
   <channel>
     <title>The Straits Times — diagnostic source feed</title>
     <link>https://www.straitstimes.com/news/world/rss.xml</link>
     <description>Diagnostic feed grouped by acquisition connector.</description>
     <language>mul</language>
-    <lastBuildDate>Thu, 24 Dec 2026 15:52:05 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:06:43 +0000</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures</title>
+      <link>https://www.straitstimes.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures</link>
+      <guid isPermaLink="false">ff896f7fb8ddea4cc9ab2d78</guid>
+      <pubDate>Thu, 24 Dec 2026 20:31:16 +0000</pubDate>
+      <description>Dec 24 - US President Donald Trump said on Thursday he would sign legislation tightening restrictions on China's access to advanced American AI chips, drawing a warning of countermeasures from Beijing and raising the prospect of renewed trade tensions between the world's two biggest economies.</description>
+      <dc:creator>The Straits Times</dc:creator>
+      <content:encoded>&lt;p&gt;Trump to sign bill restricting China&amp;#x27;s access to AI chips; Beijing warns of countermeasures
+Your 2026 recap is here: Explore ST Rewind now&lt;/p&gt;&lt;p&gt;Published   Dec 25, 2026, 04:31 AM&lt;/p&gt;&lt;p&gt;Updated   Dec 25, 2026, 04:47 AM&lt;/p&gt;&lt;p&gt;Set as preferred source&lt;/p&gt;&lt;p&gt;Listen&lt;/p&gt;&lt;p&gt;Dec 24 - US President Donald Trump said on Thursday he would sign legislation tightening restrictions on China&amp;#x27;s access to advanced American AI chips, drawing a warning of countermeasures from Beijing and raising the prospect of renewed trade tensions between the world&amp;#x27;s two biggest economies.
+&amp;quot;I think it’s a bill that can cause lots of problems, but I’m going to sign it,” Trump told NBC News by phone.
+The legislation strengthens US export controls on advanced chips and chipmaking equipment following a scandal involving AI chip leader Nvidia and its dealings with China.&lt;/p&gt;&lt;p&gt;China reacted sharply to Trump&amp;#x27;s decision.
+&amp;quot;China once again calls on the US to stop politicizing and weaponizing trade and tech issues and halt the legislation process,&amp;quot; the Chinese embassy in Washington said in a statement. &amp;quot;Otherwise, China will respond with resolute countermeasures.&amp;quot;
+The bill could also strain ties with US allies Japan and the Netherlands, home to major chipmaking equipment suppliers, and hurt sales at companies including Advanced Micro Devices, Broadcom and ASML. In recent months, as the chip restrictions bill and its elements gathered support in Washington, shares of top chip equipment makers have fallen.&lt;/p&gt;&lt;p&gt;The bill passed unanimously in both chambers of Congress after lawmakers from both parties criticized the Trump administration&amp;#x27;s handling of Nvidia chip sales to China, reflecting broad bipartisan support for restricting Beijing&amp;#x27;s access to advanced US technology to preserve America&amp;#x27;s lead in AI.
+The bill gives Congress more power over advanced chip exports, requires companies to track their chips to prevent smuggling and mandates tighter restrictions on exports of chipmaking equipment to China by US allies.
+On Wednesday, Reuters reported the Chinese government was considering broad new restrictions on exports of rare earths, including a possible outright ban, if the legislation became law. Products across the US economy depend on rare earths and the magnets made from them.&lt;/p&gt;&lt;p&gt;The White House did not immediately respond to a request for comment on when Trump would sign the bill.
+Trump had previously appeared hesitant to approve the legislation. The Wall Street Journal reported that Trump criticized the bill in an interview on Tuesday, saying signing it into law would harm the US chips industry and would damage US relations with China.
+The Japanese and Dutch embassies in Washington also did not immediately respond to Reuters requests for comment on Trump&amp;#x27;s plan to sign the legislation.
+&amp;quot;It will definitely impede sales abroad especially, and will make domestic data center growth more important,&amp;quot; said Anshel Sag, principal analyst at Moor Insights and Strategy, referring to US exports of AI chips.
+TRADE TRUCE EXTENDED
+Trump&amp;#x27;s comments to NBC News came after the US said it had agreed to extend a trade truce with China by six months.
+A senior Trump administration official said the chip legislation was not a factor in the extension, adding that the agreement is narrowly focused and does not cover export controls.
+China confirmed the extension on Thursday and said both sides will announce their own implementation in due course, according to a statement from the commerce ministry.
+Congressional support for the legislation grew after reports emerged that Nvidia CEO Jensen Huang had an affair with Alice Huang, whom some US officials have accused of having ties to Chinese intelligence, an allegation China denies. Reuters has been unable to reach her for comment.
+Disclosure of the affair coincided with new reports that Chinese companies had obtained access to Nvidia&amp;#x27;s AI chips despite US export restrictions, intensifying scrutiny of the company&amp;#x27;s dealings with China.
+The Commerce Department, which oversees US export controls, will be responsible for putting the new restrictions into effect.
+&amp;quot;US chip companies have become very adept at negotiating loopholes in these laws and lobbying the government to dilute them,&amp;quot; said Seaport Research Partners analyst Jay Goldberg. &amp;quot;This goes beyond Nvidia, all of them are likely to seek ways to adhere to the law while also limiting their scope.&amp;quot; REUTERS&lt;/p&gt;&lt;p&gt;See more on&lt;/p&gt;&lt;p&gt;Artificial Intelligence
+Trade
+China&lt;/p&gt;</content:encoded>
+      <wire:publisher>Reuters</wire:publisher>
+      <wire:foundAt>straits_times_world</wire:foundAt>
+      <wire:platform>The Straits Times</wire:platform>
+      <wire:relation>mention</wire:relation>
+      <wire:contentLevel>full</wire:contentLevel>
+      <wire:confidence>0.86</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:bodySource>article page structured data</wire:bodySource>
+      <wire:canonicalUrl>https://www.straitstimes.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures</wire:canonicalUrl>
+      <wire:evidence>reporting reference, not an exact wire credit: Reuters reported</wire:evidence>
+    </item>
   </channel>
 </rss>
