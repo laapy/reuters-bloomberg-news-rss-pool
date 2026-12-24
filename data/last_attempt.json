@@ -1,34 +1,34 @@
 {
   "status": "published",
-  "attempted_at": "2026-12-23T21:11:00Z",
+  "attempted_at": "2026-12-24T01:43:47Z",
   "summary": {
-    "generated_at": "2026-12-23T21:11:00Z",
+    "generated_at": "2026-12-24T01:43:47Z",
     "sources_total": 41,
     "sources_ok": 38,
     "sources_error": 3,
-    "items_total": 715,
-    "items_deduplicated": 698,
+    "items_total": 702,
+    "items_deduplicated": 690,
     "publishers": {
-      "Reuters": 239,
-      "Bloomberg": 260
+      "Reuters": 227,
+      "Bloomberg": 261
     },
     "relations": {
-      "original": 139,
-      "repost": 153,
-      "mention": 8,
-      "unknown": 415
+      "original": 138,
+      "repost": 144,
+      "mention": 7,
+      "unknown": 413
     },
     "content_levels": {
-      "full": 125,
-      "summary": 587,
-      "link_only": 3
+      "full": 114,
+      "summary": 586,
+      "link_only": 2
     },
     "primary_feeds": {
-      "deduplicated.xml": 698,
-      "reuters.xml": 121,
-      "bloomberg.xml": 158,
-      "fulltext.xml": 94
+      "deduplicated.xml": 690,
+      "reuters.xml": 114,
+      "bloomberg.xml": 161,
+      "fulltext.xml": 90
     },
-    "elapsed_seconds": 22.844
+    "elapsed_seconds": 51.686
   }
 }

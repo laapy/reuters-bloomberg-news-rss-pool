@@ -1,11 +1,30 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0">
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wire="urn:reuters-bloomberg-rss-pool:v1" version="2.0">
   <channel>
     <title>The Economic Times — diagnostic source feed</title>
     <link>https://economictimes.indiatimes.com/rssfeedsdefault.cms</link>
     <description>Diagnostic feed grouped by acquisition connector.</description>
     <language>mul</language>
-    <lastBuildDate>Wed, 23 Dec 2026 21:11:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 01:43:47 +0000</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Global Market Today: Asian stocks gain on tech rebound, trade truce</title>
+      <link>https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-gain-on-tech-rebound-trade-truce/articleshow/137000012.cms</link>
+      <guid isPermaLink="false">1f79470e2d490d9263f1c442</guid>
+      <pubDate>Thu, 24 Dec 2026 00:49:50 +0000</pubDate>
+      <description>Asian markets advanced Thursday after Wall Street gains and a six-month truce between Washington and Beijing. The MSCI Asia Pacific Index climbed, with Japan, South Korea and Australia opening higher. Firm US growth and easing inflation supported sentiment, though traders still expected Federal Reserve rate hikes. Chip stocks rebounded, but export curbs and Chinese rare-earth controls unsettled investors. Oil hovered near $81; Nissan rose on renewed Honda merger reports.</description>
+      <dc:creator>Bloomberg</dc:creator>
+      <content:encoded>&lt;p&gt;Asian stocks opened higher as a rally in US tech shares and a six-month extension of the US-China trade truce outweighed concerns over tighter chip export curbs. The MSCI Asia Pacific Index gained 0.5% with benchmark indexes rising in Japan, South Korea and Australia. US equity futures also edged higher after the S&amp;amp;P 500 Index climbed 0.8% and the Nasdaq 100 advanced 1.2% on Wednesday. A gauge of US chipmakers jumped 1.8%, with shares of Nvidia Corp. gaining 4.4% and Anthropic PBC surging almost 11%, wiping out their losses in the first two sessions of the week. South Korea’s SK Hynix Inc. said it will commit 13.4 trillion won ($10 billion) to an AI and semiconductor investment fund to participate in the industry’s long-term growth.Read more: Stocks in news: TCS, Eicher Motors, TVS Motor, BEL and Chalet HotelsThe rebound in US stocks followed data showing that economic growth remained resilient and underlying inflation eased. The trade truce with China was announced by Treasury Secretary Scott Bessent just before the close of cash trading. Gains in Asian equities Thursday may help investors end the holiday-shortened week on a positive note after markets were whipsawed by concerns over the durability of the AI trade and the threat of further monetary tightening. “The stock market has struggled the past few months — to a large extent because of doubts about the persistence of the AI boom, but also because the Federal Reserve is now a headwind,” said Chris Zaccarelli, chief investment officer at Northlight Asset Management. “The stock market will follow earnings higher, so this pullback will likely prove to be a buying opportunity — but only if the Fed doesn’t slam too hard on the brakes.”Read more: Hybrid funds lose sheen as equity market recovery dents investor interestData released Wednesday showed the US economy is set to finish 2026 on sturdy footing as consumers continue to power ahead, helped by a decline in gasoline prices. Inflation-adjusted personal spending increased 0.3% from a month earlier, according to data from the Bureau of Economic Analysis. The personal consumption expenditures price index, excluding food and energy, rose 0.2% from October.Treasuries were largely steady on Wednesday following the release of PCE, the Fed’s preferred inflation gauge. The yield on benchmark 10-year bonds ended at 5.01%, as traders maintained bets that the Fed will hike rates again next month, with at least one more increase to follow by mid-2027.US oil held losses near $81 a barrel in early trading in Asia after President Donald Trump told reporters there was no “immediate plan” for an attack against Iran. The dollar rose 0.1%, while Bitcoin fell 2.2% to close below $47,000.Elsewhere, shares of Japan Tobacco Inc. will be in focus after the company, along with Altria Group Inc., raised their offer for Imperial Brands Plc to about £30 billion ($38.3 billion). US-listed shares of Nissan Motor Co. jumped 15% after the Financial Times reported that the Japanese carmaker has revived talks to combine with Honda Motor Co.Despite Wednesday’s rally in tech stocks, investors remain wary of the US move to tighten curbs on chip exports to China. Trump remained noncommittal on whether he would sign legislation containing the measures that Congress approved in recent days. China is considering broad new restrictions on rare earth exports in retaliation, Reuters reported.The proposed US chip curbs are “going to be, at least for the next one to two months, probably the biggest factor that could affect this sector,” said Jacopo Ceccatelli at Banca Finanziaria Internazionale SpA. “We have a new Congress in January and we will see what happens. I think we might have some surprises.”&lt;/p&gt;</content:encoded>
+      <wire:publisher>Bloomberg</wire:publisher>
+      <wire:foundAt>economic_times</wire:foundAt>
+      <wire:platform>The Economic Times</wire:platform>
+      <wire:relation>repost</wire:relation>
+      <wire:contentLevel>full</wire:contentLevel>
+      <wire:confidence>0.99</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:bodySource>article page structured data</wire:bodySource>
+      <wire:canonicalUrl>https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-gain-on-tech-rebound-trade-truce/articleshow/137000012.cms</wire:canonicalUrl>
+      <wire:evidence>structured credit: Bloomberg</wire:evidence>
+    </item>
   </channel>
 </rss>
