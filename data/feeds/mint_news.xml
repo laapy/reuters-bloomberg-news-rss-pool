@@ -1,11 +1,30 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0">
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wire="urn:reuters-bloomberg-rss-pool:v1" version="2.0">
   <channel>
     <title>Mint — diagnostic source feed</title>
     <link>https://www.livemint.com/rss/news</link>
     <description>Diagnostic feed grouped by acquisition connector.</description>
     <language>mul</language>
-    <lastBuildDate>Sat, 26 Dec 2026 23:26:54 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 02:45:29 +0000</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Warship spotted off Cuba, tanker planes land in Florida: Is US preparing for military action against the island nation?</title>
+      <link>https://www.livemint.com/news/us-news/warship-spotted-off-cuba-tanker-planes-land-in-florida-is-us-preparing-for-military-action-against-the-island-nation-11798335016933.html</link>
+      <guid isPermaLink="false">4ff421db01bdaf97b0e0c66f</guid>
+      <pubDate>Sun, 27 Dec 2026 01:43:51 +0000</pubDate>
+      <description>Fears of a US military strike on Cuba have intensified after a US Navy warship was spotted off the island and at least 22 tanker aircraft landed in Florida, amid reports that Trump is weighing military options to force political change in Havana.</description>
+      <dc:creator>Prabhakar Jha</dc:creator>
+      <content:encoded>&lt;p&gt;Fears of a possible US military strike against Cuba have intensified after a US Navy warship was spotted off the island nation on Christmas Eve, Reuters reported.The USS Hershel &amp;quot;Woody&amp;quot; Williams was spotted around 12 kilometres from Playa Covarrubias, approximately a 10-hour drive from Havana. At least four helicopters were also seen aboard the warship, which the US Naval Institute has described as a &amp;quot;floating base&amp;quot; supporting special operations forces, among other duties.The sighting comes amid heightened US military activity in the Caribbean in recent days, with reports suggesting that Washington is considering possible military action against Cuba&amp;#x27;s political leadership.Aerial-refuelling tanker repositioned to FloridaConcerns over a possible strike have also grown after the US military repositioned at least 22 aerial-refuelling tanker aircraft from across the country to Florida on Friday and Saturday, AFP reported. Florida is around 90 miles (145 kilometre) from Cuba.The aircraft that landed at MacDill Air Force Base in Tampa and the civil-military Cecil Airport in Jacksonville included KC-135 Stratotankers and KC-46A Pegasus tankers.According to AFP flight-tracking data, the aircraft arrived from locations including Washington state on the West Coast, Ohio, Kansas, California and New Jersey.Is Trump weighing an attack on Cuba?US pressure on Cuba intensified after Havana&amp;#x27;s close ally, Venezuelan President Nicolás Maduro, was ousted and taken to the US in early 2026, where he is facing various charges.The US has described Cuba as a national security threat, with President Donald Trump predicting &amp;quot;something very dramatic and positive&amp;quot; in the island nation.The Trump administration has also imposed a fuel embargo on Cuba. This came after Washington&amp;#x27;s sanctions had already severely restricted the country&amp;#x27;s revenue.On Saturday, authorities in the Dominican Republic seized vessels carrying fuel to Cuba. Around 70,200 gallons (265,000 litre) of diesel were seized.According to a report by The Wall Street Journal, the Trump administration is weighing options to force political change in communist-run Cuba. These include proposals involving the killing or capture of senior political leaders or an assault on some of the country&amp;#x27;s military defences.Speaking to reporters on Saturday, Trump said US Secretary of State Marco Rubio had been in touch with the Cuban government. He warned that Havana should not possess any weapons capable of threatening Washington.US sanctions, oil embargo on CubaIn November 2025, Washington imposed fresh sanctions on Cuban state entities and an oil-shipping network. In January 2026, it stopped Venezuelan oil shipments to Cuba following the capture of Maduro by US forces.Trump has accused Havana of supporting governments hostile to Washington, including Russia and Iran, and of sharing defence and intelligence capabilities with China.Despite Trump&amp;#x27;s calls for action against Cuba, several US lawmakers have raised concerns about the possibility of a military attack on the island nation.Meanwhile, Havana has vowed to resist any attempt to overturn its socialist system. President Miguel Díaz-Canel has promised fierce resistance to any potential attack, warning that an invader would face &amp;quot;hell on earth&amp;quot;.&lt;/p&gt;</content:encoded>
+      <wire:publisher>Reuters</wire:publisher>
+      <wire:foundAt>mint_news</wire:foundAt>
+      <wire:platform>Mint</wire:platform>
+      <wire:relation>mention</wire:relation>
+      <wire:contentLevel>full</wire:contentLevel>
+      <wire:confidence>0.86</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:bodySource>article page structured data</wire:bodySource>
+      <wire:canonicalUrl>https://www.livemint.com/news/us-news/warship-spotted-off-cuba-tanker-planes-land-in-florida-is-us-preparing-for-military-action-against-the-island-nation-11798335016933.html</wire:canonicalUrl>
+      <wire:evidence>reporting reference, not an exact wire credit: Reuters reported</wire:evidence>
+    </item>
   </channel>
 </rss>
