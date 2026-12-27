@@ -1,33 +1,33 @@
 {
   "summary": {
-    "generated_at": "2026-12-27T02:45:29Z",
+    "generated_at": "2026-12-27T09:55:00Z",
     "sources_total": 41,
     "sources_ok": 38,
     "sources_error": 3,
-    "items_total": 604,
-    "items_deduplicated": 587,
+    "items_total": 593,
+    "items_deduplicated": 572,
     "publishers": {
-      "Reuters": 223,
+      "Reuters": 214,
       "Bloomberg": 158
     },
     "relations": {
-      "original": 39,
-      "repost": 138,
-      "mention": 8,
-      "unknown": 419
+      "original": 41,
+      "repost": 126,
+      "mention": 10,
+      "unknown": 416
     },
     "content_levels": {
-      "full": 104,
-      "summary": 494,
-      "link_only": 6
+      "full": 99,
+      "summary": 490,
+      "link_only": 4
     },
     "primary_feeds": {
-      "deduplicated.xml": 587,
-      "reuters.xml": 108,
-      "bloomberg.xml": 57,
-      "fulltext.xml": 80
+      "deduplicated.xml": 572,
+      "reuters.xml": 105,
+      "bloomberg.xml": 56,
+      "fulltext.xml": 75
     },
-    "elapsed_seconds": 48.44
+    "elapsed_seconds": 29.53
   },
   "sources": [
     {
@@ -38,8 +38,8 @@
       "status": "error",
       "fetched": 0,
       "accepted": 0,
-      "elapsed_seconds": 2.409,
-      "checked_at": "2026-12-27T02:44:41Z",
+      "elapsed_seconds": 2.551,
+      "checked_at": "2026-12-27T09:54:30Z",
       "error": "RuntimeError: fetch failed: https://www.reuters.com/arc/outboundfeeds/msn/?outputType=xml: <HTTPError 404: 'Not Found'>",
       "relation_counts": {
         "original": 0,
@@ -61,8 +61,8 @@
       "status": "ok",
       "fetched": 13,
       "accepted": 13,
-      "elapsed_seconds": 0.662,
-      "checked_at": "2026-12-27T02:44:41Z",
+      "elapsed_seconds": 0.544,
+      "checked_at": "2026-12-27T09:54:30Z",
       "error": "",
       "final_url": "https://www.bloomberg.com/feeds/business/news.rss",
       "content_type": "text/xml; charset=utf-8",
@@ -86,8 +86,8 @@
       "status": "ok",
       "fetched": 8,
       "accepted": 8,
-      "elapsed_seconds": 0.664,
-      "checked_at": "2026-12-27T02:44:41Z",
+      "elapsed_seconds": 0.495,
+      "checked_at": "2026-12-27T09:54:30Z",
       "error": "",
       "final_url": "https://www.bloomberg.com/feeds/markets/news.rss",
       "content_type": "text/xml; charset=utf-8",
@@ -109,62 +109,12 @@
       "kind": "rss",
       "url": "https://feeds.bloomberg.com/economics/news.rss",
       "status": "ok",
-      "fetched": 2,
-      "accepted": 2,
-      "elapsed_seconds": 0.639,
-      "checked_at": "2026-12-27T02:44:41Z",
-      "error": "",
-      "final_url": "https://www.bloomberg.com/feeds/economics/news.rss",
-      "content_type": "text/xml; charset=utf-8",
-      "relation_counts": {
-        "original": 2,
-        "repost": 0,
-        "mention": 0,
-        "unknown": 0
-      },
-      "content_level_counts": {
-        "full": 0,
-        "summary": 2,
-        "link_only": 0
-      }
-    },
-    {
-      "source_id": "bloomberg_industries",
-      "platform": "Bloomberg",
-      "kind": "rss",
-      "url": "https://feeds.bloomberg.com/industries/news.rss",
-      "status": "ok",
-      "fetched": 1,
-      "accepted": 1,
-      "elapsed_seconds": 0.674,
-      "checked_at": "2026-12-27T02:44:41Z",
-      "error": "",
-      "final_url": "https://www.bloomberg.com/feeds/industries/news.rss",
-      "content_type": "text/xml; charset=utf-8",
-      "relation_counts": {
-        "original": 1,
-        "repost": 0,
-        "mention": 0,
-        "unknown": 0
-      },
-      "content_level_counts": {
-        "full": 0,
-        "summary": 1,
-        "link_only": 0
-      }
-    },
-    {
-      "source_id": "bloomberg_technology",
-      "platform": "Bloomberg",
-      "kind": "rss",
-      "url": "https://feeds.bloomberg.com/technology/news.rss",
-      "status": "ok",
       "fetched": 5,
       "accepted": 5,
-      "elapsed_seconds": 0.685,
-      "checked_at": "2026-12-27T02:44:41Z",
+      "elapsed_seconds": 0.544,
+      "checked_at": "2026-12-27T09:54:30Z",
       "error": "",
-      "final_url": "https://www.bloomberg.com/feeds/technology/news.rss",
+      "final_url": "https://www.bloomberg.com/feeds/economics/news.rss",
       "content_type": "text/xml; charset=utf-8",
       "relation_counts": {
         "original": 5,
@@ -179,27 +129,77 @@
       }
     },
     {
-      "source_id": "bloomberg_politics",
+      "source_id": "bloomberg_industries",
       "platform": "Bloomberg",
       "kind": "rss",
-      "url": "https://feeds.bloomberg.com/politics/news.rss",
+      "url": "https://feeds.bloomberg.com/industries/news.rss",
       "status": "ok",
-      "fetched": 6,
-      "accepted": 6,
-      "elapsed_seconds": 0.788,
-      "checked_at": "2026-12-27T02:44:41Z",
+      "fetched": 0,
+      "accepted": 0,
+      "elapsed_seconds": 0.576,
+      "checked_at": "2026-12-27T09:54:30Z",
       "error": "",
-      "final_url": "https://www.bloomberg.com/feeds/politics/news.rss",
+      "final_url": "https://www.bloomberg.com/feeds/industries/news.rss",
       "content_type": "text/xml; charset=utf-8",
       "relation_counts": {
-        "original": 6,
+        "original": 0,
         "repost": 0,
         "mention": 0,
         "unknown": 0
       },
       "content_level_counts": {
         "full": 0,
-        "summary": 6,
+        "summary": 0,
+        "link_only": 0
+      }
+    },
+    {
+      "source_id": "bloomberg_technology",
+      "platform": "Bloomberg",
+      "kind": "rss",
+      "url": "https://feeds.bloomberg.com/technology/news.rss",
+      "status": "ok",
+      "fetched": 4,
+      "accepted": 4,
+      "elapsed_seconds": 0.548,
+      "checked_at": "2026-12-27T09:54:30Z",
+      "error": "",
+      "final_url": "https://www.bloomberg.com/feeds/technology/news.rss",
+      "content_type": "text/xml; charset=utf-8",
+      "relation_counts": {
+        "original": 4,
+        "repost": 0,
+        "mention": 0,
+        "unknown": 0
+      },
+      "content_level_counts": {
+        "full": 0,
+        "summary": 4,
+        "link_only": 0
+      }
+    },
+    {
+      "source_id": "bloomberg_politics",
+      "platform": "Bloomberg",
+      "kind": "rss",
+      "url": "https://feeds.bloomberg.com/politics/news.rss",
+      "status": "ok",
+      "fetched": 8,
+      "accepted": 8,
+      "elapsed_seconds": 0.496,
+      "checked_at": "2026-12-27T09:54:30Z",
+      "error": "",
+      "final_url": "https://www.bloomberg.com/feeds/politics/news.rss",
+      "content_type": "text/xml; charset=utf-8",
+      "relation_counts": {
+        "original": 8,
+        "repost": 0,
+        "mention": 0,
+        "unknown": 0
+      },
+      "content_level_counts": {
+        "full": 0,
+        "summary": 8,
         "link_only": 0
       }
     },
@@ -211,8 +211,8 @@
       "status": "ok",
       "fetched": 0,
       "accepted": 0,
-      "elapsed_seconds": 0.82,
-      "checked_at": "2026-12-27T02:44:41Z",
+      "elapsed_seconds": 0.568,
+      "checked_at": "2026-12-27T09:54:30Z",
       "error": "",
       "final_url": "https://www.bloomberg.com/feeds/wealth/news.rss",
       "content_type": "text/xml; charset=utf-8",
@@ -236,8 +236,8 @@
       "status": "ok",
       "fetched": 2,
       "accepted": 2,
-      "elapsed_seconds": 0.635,
-      "checked_at": "2026-12-27T02:44:41Z",
+      "elapsed_seconds": 0.582,
+      "checked_at": "2026-12-27T09:54:30Z",
       "error": "",
       "final_url": "https://www.bloomberg.com/feeds/bview/news.rss",
       "content_type": "text/xml; charset=utf-8",
@@ -261,8 +261,8 @@
       "status": "ok",
       "fetched": 1,
       "accepted": 1,
-      "elapsed_seconds": 0.642,
-      "checked_at": "2026-12-27T02:44:41Z",
+      "elapsed_seconds": 0.544,
+      "checked_at": "2026-12-27T09:54:30Z",
       "error": "",
       "final_url": "https://www.bloomberg.com/feeds/crypto/news.rss",
       "content_type": "text/xml; charset=utf-8",
@@ -284,22 +284,22 @@
       "kind": "rss",
       "url": "https://feeds.bloomberg.com/businessweek/news.rss",
       "status": "ok",
-      "fetched": 1,
-      "accepted": 1,
-      "elapsed_seconds": 0.656,
-      "checked_at": "2026-12-27T02:44:41Z",
+      "fetched": 0,
+      "accepted": 0,
+      "elapsed_seconds": 0.623,
+      "checked_at": "2026-12-27T09:54:30Z",
       "error": "",
       "final_url": "https://www.bloomberg.com/feeds/businessweek/news.rss",
       "content_type": "text/xml; charset=utf-8",
       "relation_counts": {
-        "original": 1,
+        "original": 0,
         "repost": 0,
         "mention": 0,
         "unknown": 0
       },
       "content_level_counts": {
         "full": 0,
-        "summary": 1,
+        "summary": 0,
         "link_only": 0
       }
     },
@@ -311,8 +311,8 @@
       "status": "ok",
       "fetched": 50,
       "accepted": 50,
-      "elapsed_seconds": 1.741,
-      "checked_at": "2026-12-27T02:44:41Z",
+      "elapsed_seconds": 1.888,
+      "checked_at": "2026-12-27T09:54:30Z",
       "error": "",
       "relation_counts": {
         "original": 0,
@@ -334,8 +334,8 @@
       "status": "ok",
       "fetched": 0,
       "accepted": 0,
-      "elapsed_seconds": 0.608,
-      "checked_at": "2026-12-27T02:44:41Z",
+      "elapsed_seconds": 0.666,
+      "checked_at": "2026-12-27T09:54:31Z",
       "error": "",
       "relation_counts": {
         "original": 0,
@@ -357,8 +357,8 @@
       "status": "error",
       "fetched": 0,
       "accepted": 0,
-      "elapsed_seconds": 1.176,
-      "checked_at": "2026-12-27T02:44:41Z",
+      "elapsed_seconds": 1.034,
+      "checked_at": "2026-12-27T09:54:31Z",
       "error": "ValueError: marker missing: window.__PRELOADED_STATE__",
       "relation_counts": {
         "original": 0,
@@ -380,8 +380,8 @@
       "status": "error",
       "fetched": 0,
       "accepted": 0,
-      "elapsed_seconds": 1.803,
-      "checked_at": "2026-12-27T02:44:41Z",
+      "elapsed_seconds": 2.085,
+      "checked_at": "2026-12-27T09:54:31Z",
       "error": "RuntimeError: fetch failed: https://finance.yahoo.com/news/rssindex: <HTTPError 404: 'Not Found'>",
       "relation_counts": {
         "original": 0,
@@ -403,8 +403,8 @@
       "status": "ok",
       "fetched": 8,
       "accepted": 0,
-      "elapsed_seconds": 0.331,
-      "checked_at": "2026-12-27T02:44:41Z",
+      "elapsed_seconds": 0.458,
+      "checked_at": "2026-12-27T09:54:31Z",
       "error": "",
       "final_url": "https://news.yahoo.co.jp/rss/topics/business.xml",
       "content_type": "application/xml; charset=utf-8",
@@ -428,8 +428,8 @@
       "status": "ok",
       "fetched": 50,
       "accepted": 0,
-      "elapsed_seconds": 0.106,
-      "checked_at": "2026-12-27T02:44:41Z",
+      "elapsed_seconds": 0.242,
+      "checked_at": "2026-12-27T09:54:31Z",
       "error": "",
       "final_url": "https://tw.stock.yahoo.com/rss?category=news",
       "content_type": "text/xml; charset=utf-8",
@@ -452,11 +452,61 @@
       "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml",
       "status": "ok",
       "fetched": 20,
-      "accepted": 11,
+      "accepted": 6,
       "elapsed_seconds": 0.228,
-      "checked_at": "2026-12-27T02:44:41Z",
+      "checked_at": "2026-12-27T09:54:31Z",
       "error": "",
       "final_url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml",
+      "content_type": "application/rss+xml; charset=utf-8",
+      "relation_counts": {
+        "original": 0,
+        "repost": 6,
+        "mention": 0,
+        "unknown": 0
+      },
+      "content_level_counts": {
+        "full": 6,
+        "summary": 0,
+        "link_only": 0
+      }
+    },
+    {
+      "source_id": "cna_business",
+      "platform": "CNA Business",
+      "kind": "rss_filter",
+      "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
+      "status": "ok",
+      "fetched": 9,
+      "accepted": 8,
+      "elapsed_seconds": 0.193,
+      "checked_at": "2026-12-27T09:54:31Z",
+      "error": "",
+      "final_url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
+      "content_type": "application/rss+xml; charset=utf-8",
+      "relation_counts": {
+        "original": 0,
+        "repost": 8,
+        "mention": 0,
+        "unknown": 0
+      },
+      "content_level_counts": {
+        "full": 8,
+        "summary": 0,
+        "link_only": 0
+      }
+    },
+    {
+      "source_id": "cna_world",
+      "platform": "CNA World",
+      "kind": "rss_filter",
+      "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6311",
+      "status": "ok",
+      "fetched": 17,
+      "accepted": 11,
+      "elapsed_seconds": 0.199,
+      "checked_at": "2026-12-27T09:54:31Z",
+      "error": "",
+      "final_url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6311",
       "content_type": "application/rss+xml; charset=utf-8",
       "relation_counts": {
         "original": 0,
@@ -471,78 +521,28 @@
       }
     },
     {
-      "source_id": "cna_business",
-      "platform": "CNA Business",
-      "kind": "rss_filter",
-      "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
-      "status": "ok",
-      "fetched": 9,
-      "accepted": 7,
-      "elapsed_seconds": 0.261,
-      "checked_at": "2026-12-27T02:44:41Z",
-      "error": "",
-      "final_url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
-      "content_type": "application/rss+xml; charset=utf-8",
-      "relation_counts": {
-        "original": 0,
-        "repost": 7,
-        "mention": 0,
-        "unknown": 0
-      },
-      "content_level_counts": {
-        "full": 7,
-        "summary": 0,
-        "link_only": 0
-      }
-    },
-    {
-      "source_id": "cna_world",
-      "platform": "CNA World",
-      "kind": "rss_filter",
-      "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6311",
-      "status": "ok",
-      "fetched": 18,
-      "accepted": 12,
-      "elapsed_seconds": 0.278,
-      "checked_at": "2026-12-27T02:44:41Z",
-      "error": "",
-      "final_url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6311",
-      "content_type": "application/rss+xml; charset=utf-8",
-      "relation_counts": {
-        "original": 0,
-        "repost": 12,
-        "mention": 0,
-        "unknown": 0
-      },
-      "content_level_counts": {
-        "full": 12,
-        "summary": 0,
-        "link_only": 0
-      }
-    },
-    {
       "source_id": "investing_news",
       "platform": "Investing.com",
       "kind": "rss_filter",
       "url": "https://www.investing.com/rss/news.rss",
       "status": "ok",
       "fetched": 10,
-      "accepted": 6,
-      "elapsed_seconds": 0.136,
-      "checked_at": "2026-12-27T02:44:41Z",
+      "accepted": 4,
+      "elapsed_seconds": 0.198,
+      "checked_at": "2026-12-27T09:54:31Z",
       "error": "",
       "final_url": "https://www.investing.com/rss/news.rss",
       "content_type": "application/rss+xml",
       "relation_counts": {
         "original": 0,
-        "repost": 6,
+        "repost": 4,
         "mention": 0,
         "unknown": 0
       },
       "content_level_counts": {
         "full": 0,
         "summary": 0,
-        "link_only": 6
+        "link_only": 4
       }
     },
     {
@@ -553,8 +553,8 @@
       "status": "ok",
       "fetched": 36,
       "accepted": 2,
-      "elapsed_seconds": 0.386,
-      "checked_at": "2026-12-27T02:44:41Z",
+      "elapsed_seconds": 0.334,
+      "checked_at": "2026-12-27T09:54:31Z",
       "error": "",
       "final_url": "https://www.mining.com/feed/",
       "content_type": "application/rss+xml; charset=UTF-8",
@@ -577,20 +577,20 @@
       "url": "https://www.livemint.com/rss/news",
       "status": "ok",
       "fetched": 35,
-      "accepted": 1,
-      "elapsed_seconds": 0.246,
-      "checked_at": "2026-12-27T02:44:42Z",
+      "accepted": 2,
+      "elapsed_seconds": 0.099,
+      "checked_at": "2026-12-27T09:54:31Z",
       "error": "",
       "final_url": "https://www.livemint.com/rss/news",
       "content_type": "application/xml;charset=UTF-8",
       "relation_counts": {
         "original": 0,
-        "repost": 0,
+        "repost": 1,
         "mention": 1,
         "unknown": 0
       },
       "content_level_counts": {
-        "full": 1,
+        "full": 2,
         "summary": 0,
         "link_only": 0
       }
@@ -602,21 +602,21 @@
       "url": "https://economictimes.indiatimes.com/rssfeedsdefault.cms",
       "status": "ok",
       "fetched": 50,
-      "accepted": 0,
-      "elapsed_seconds": 0.227,
-      "checked_at": "2026-12-27T02:44:42Z",
+      "accepted": 1,
+      "elapsed_seconds": 0.166,
+      "checked_at": "2026-12-27T09:54:31Z",
       "error": "",
       "final_url": "https://economictimes.indiatimes.com/rssfeedsdefault.cms",
       "content_type": "text/xml;charset=UTF-8",
       "relation_counts": {
         "original": 0,
-        "repost": 0,
+        "repost": 1,
         "mention": 0,
         "unknown": 0
       },
       "content_level_counts": {
         "full": 0,
-        "summary": 0,
+        "summary": 1,
         "link_only": 0
       }
     },
@@ -628,8 +628,8 @@
       "status": "ok",
       "fetched": 50,
       "accepted": 0,
-      "elapsed_seconds": 0.21,
-      "checked_at": "2026-12-27T02:44:42Z",
+      "elapsed_seconds": 0.355,
+      "checked_at": "2026-12-27T09:54:31Z",
       "error": "",
       "final_url": "https://www.straitstimes.com/news/world/rss.xml",
       "content_type": "application/rss+xml; charset=utf-8",
@@ -653,8 +653,8 @@
       "status": "ok",
       "fetched": 50,
       "accepted": 30,
-      "elapsed_seconds": 22.208,
-      "checked_at": "2026-12-27T02:44:42Z",
+      "elapsed_seconds": 0.338,
+      "checked_at": "2026-12-27T09:54:31Z",
       "error": "",
       "relation_counts": {
         "original": 0,
@@ -676,8 +676,8 @@
       "status": "ok",
       "fetched": 40,
       "accepted": 0,
-      "elapsed_seconds": 4.656,
-      "checked_at": "2026-12-27T02:44:42Z",
+      "elapsed_seconds": 4.714,
+      "checked_at": "2026-12-27T09:54:31Z",
       "error": "",
       "relation_counts": {
         "original": 0,
@@ -699,16 +699,16 @@
       "status": "ok",
       "fetched": 12,
       "accepted": 12,
-      "elapsed_seconds": 0.208,
-      "checked_at": "2026-12-27T02:44:42Z",
+      "elapsed_seconds": 0.261,
+      "checked_at": "2026-12-27T09:54:31Z",
       "error": "",
       "final_url": "https://www.bing.com/news/search?q=site%3Atradingview.com+%28%22Reuters%22+OR+%22Bloomberg%22%29&format=rss&mkt=en-US",
       "content_type": "application/xml; charset=utf-8",
       "relation_counts": {
         "original": 0,
         "repost": 0,
-        "mention": 0,
-        "unknown": 12
+        "mention": 1,
+        "unknown": 11
       },
       "content_level_counts": {
         "full": 5,
@@ -724,16 +724,16 @@
       "status": "ok",
       "fetched": 12,
       "accepted": 12,
-      "elapsed_seconds": 0.207,
-      "checked_at": "2026-12-27T02:44:42Z",
+      "elapsed_seconds": 0.241,
+      "checked_at": "2026-12-27T09:54:31Z",
       "error": "",
       "final_url": "https://www.bing.com/news/search?q=site%3Anewsdig.tbs.co.jp+%28Reuters+OR+Bloomberg+OR+%E3%83%AD%E3%82%A4%E3%82%BF%E3%83%BC+OR+%E3%83%96%E3%83%AB%E3%83%BC%E3%83%A0%E3%83%90%E3%83%BC%E3%82%B0%29&format=rss&mkt=en-US",
       "content_type": "application/xml; charset=utf-8",
       "relation_counts": {
         "original": 0,
-        "repost": 10,
+        "repost": 9,
         "mention": 0,
-        "unknown": 2
+        "unknown": 3
       },
       "content_level_counts": {
         "full": 0,
@@ -749,16 +749,16 @@
       "status": "ok",
       "fetched": 12,
       "accepted": 12,
-      "elapsed_seconds": 0.212,
-      "checked_at": "2026-12-27T02:44:42Z",
+      "elapsed_seconds": 0.275,
+      "checked_at": "2026-12-27T09:54:31Z",
       "error": "",
       "final_url": "https://www.bing.com/news/search?q=site%3Abloomberglinea.com+%28%22Reuters%22+OR+%22Bloomberg%22%29&format=rss&mkt=en-US",
       "content_type": "application/xml; charset=utf-8",
       "relation_counts": {
         "original": 0,
-        "repost": 5,
+        "repost": 3,
         "mention": 0,
-        "unknown": 7
+        "unknown": 9
       },
       "content_level_counts": {
         "full": 5,
@@ -774,8 +774,8 @@
       "status": "ok",
       "fetched": 20,
       "accepted": 20,
-      "elapsed_seconds": 0.579,
-      "checked_at": "2026-12-27T02:44:42Z",
+      "elapsed_seconds": 0.66,
+      "checked_at": "2026-12-27T09:54:31Z",
       "error": "",
       "final_url": "https://www.bing.com/news/search?q=site%3Amsn.com+%28%22Reuters%22+OR+%22Bloomberg%22%29&format=rss&mkt=en-US",
       "content_type": "application/xml; charset=utf-8",
@@ -800,25 +800,22 @@
       "kind": "bing_discovery",
       "url": "https://www.bing.com/news/search?q=site%3Abusiness-standard.com+%28%22Reuters%22+OR+%22Bloomberg%22%29&format=rss&mkt=en-US",
       "status": "ok",
-      "fetched": 20,
-      "accepted": 20,
-      "elapsed_seconds": 0.675,
-      "checked_at": "2026-12-27T02:44:42Z",
+      "fetched": 12,
+      "accepted": 12,
+      "elapsed_seconds": 0.273,
+      "checked_at": "2026-12-27T09:54:31Z",
       "error": "",
       "final_url": "https://www.bing.com/news/search?q=site%3Abusiness-standard.com+%28%22Reuters%22+OR+%22Bloomberg%22%29&format=rss&mkt=en-US",
       "content_type": "application/xml; charset=utf-8",
-      "fallback_url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=site%3Abusiness-standard.com+%28Reuters+OR+Bloomberg%29+when%3A30d",
-      "fallback_final_url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=site%3Abusiness-standard.com+%28Reuters+OR+Bloomberg%29+when%3A30d",
-      "fallback_content_type": "application/xml; charset=utf-8",
       "relation_counts": {
         "original": 0,
         "repost": 0,
         "mention": 0,
-        "unknown": 20
+        "unknown": 12
       },
       "content_level_counts": {
-        "full": 0,
-        "summary": 20,
+        "full": 4,
+        "summary": 8,
         "link_only": 0
       }
     },
@@ -830,20 +827,20 @@
       "status": "ok",
       "fetched": 11,
       "accepted": 11,
-      "elapsed_seconds": 0.237,
-      "checked_at": "2026-12-27T02:44:42Z",
+      "elapsed_seconds": 0.242,
+      "checked_at": "2026-12-27T09:54:31Z",
       "error": "",
       "final_url": "https://www.bing.com/news/search?q=site%3Atheprint.in+%28%22Reuters%22+OR+%22Bloomberg%22%29&format=rss&mkt=en-US",
       "content_type": "application/xml; charset=utf-8",
       "relation_counts": {
         "original": 0,
-        "repost": 4,
+        "repost": 0,
         "mention": 0,
-        "unknown": 7
+        "unknown": 11
       },
       "content_level_counts": {
-        "full": 4,
-        "summary": 7,
+        "full": 0,
+        "summary": 11,
         "link_only": 0
       }
     },
@@ -855,8 +852,8 @@
       "status": "ok",
       "fetched": 11,
       "accepted": 11,
-      "elapsed_seconds": 0.199,
-      "checked_at": "2026-12-27T02:44:42Z",
+      "elapsed_seconds": 0.219,
+      "checked_at": "2026-12-27T09:54:31Z",
       "error": "",
       "final_url": "https://www.bing.com/news/search?q=site%3Aswissinfo.ch+%28%22Reuters%22+OR+%22Bloomberg%22%29&format=rss&mkt=en-US",
       "content_type": "application/xml; charset=utf-8",
@@ -880,8 +877,8 @@
       "status": "ok",
       "fetched": 12,
       "accepted": 12,
-      "elapsed_seconds": 0.208,
-      "checked_at": "2026-12-27T02:44:42Z",
+      "elapsed_seconds": 0.188,
+      "checked_at": "2026-12-27T09:54:31Z",
       "error": "",
       "final_url": "https://www.bing.com/news/search?q=site%3Adevdiscourse.com+%28%22Reuters%22+OR+%22Bloomberg%22%29&format=rss&mkt=en-US",
       "content_type": "application/xml; charset=utf-8",
@@ -905,8 +902,8 @@
       "status": "ok",
       "fetched": 12,
       "accepted": 12,
-      "elapsed_seconds": 0.196,
-      "checked_at": "2026-12-27T02:44:42Z",
+      "elapsed_seconds": 0.285,
+      "checked_at": "2026-12-27T09:54:31Z",
       "error": "",
       "final_url": "https://www.bing.com/news/search?q=site%3Azawya.com+%28%22Reuters%22+OR+%22Bloomberg%22%29&format=rss&mkt=en-US",
       "content_type": "application/xml; charset=utf-8",
@@ -930,8 +927,8 @@
       "status": "ok",
       "fetched": 12,
       "accepted": 12,
-      "elapsed_seconds": 0.217,
-      "checked_at": "2026-12-27T02:44:42Z",
+      "elapsed_seconds": 0.254,
+      "checked_at": "2026-12-27T09:54:31Z",
       "error": "",
       "final_url": "https://www.bing.com/news/search?q=site%3Abnnbloomberg.ca+%28%22Reuters%22+OR+%22Bloomberg%22%29&format=rss&mkt=en-US",
       "content_type": "application/xml; charset=utf-8",
@@ -942,8 +939,8 @@
         "unknown": 12
       },
       "content_level_counts": {
-        "full": 2,
-        "summary": 10,
+        "full": 1,
+        "summary": 11,
         "link_only": 0
       }
     },
@@ -955,8 +952,8 @@
       "status": "ok",
       "fetched": 12,
       "accepted": 12,
-      "elapsed_seconds": 0.193,
-      "checked_at": "2026-12-27T02:44:42Z",
+      "elapsed_seconds": 0.199,
+      "checked_at": "2026-12-27T09:54:31Z",
       "error": "",
       "final_url": "https://www.bing.com/news/search?q=site%3Amarketscreener.com+%28%22Reuters%22+OR+%22Bloomberg%22%29&format=rss&mkt=en-US",
       "content_type": "application/xml; charset=utf-8",
@@ -980,8 +977,8 @@
       "status": "ok",
       "fetched": 100,
       "accepted": 100,
-      "elapsed_seconds": 0.433,
-      "checked_at": "2026-12-27T02:44:42Z",
+      "elapsed_seconds": 0.62,
+      "checked_at": "2026-12-27T09:54:31Z",
       "error": "",
       "final_url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=Reuters+when%3A2d",
       "content_type": "application/xml; charset=utf-8",
@@ -1005,16 +1002,16 @@
       "status": "ok",
       "fetched": 100,
       "accepted": 100,
-      "elapsed_seconds": 0.522,
-      "checked_at": "2026-12-27T02:44:42Z",
+      "elapsed_seconds": 0.423,
+      "checked_at": "2026-12-27T09:54:31Z",
       "error": "",
       "final_url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US%3Aen&q=Bloomberg+when%3A2d",
       "content_type": "application/xml; charset=utf-8",
       "relation_counts": {
         "original": 0,
         "repost": 0,
-        "mention": 4,
-        "unknown": 96
+        "mention": 5,
+        "unknown": 95
       },
       "content_level_counts": {
         "full": 0,
@@ -1030,8 +1027,8 @@
       "status": "ok",
       "fetched": 100,
       "accepted": 100,
-      "elapsed_seconds": 0.384,
-      "checked_at": "2026-12-27T02:44:42Z",
+      "elapsed_seconds": 0.408,
+      "checked_at": "2026-12-27T09:54:31Z",
       "error": "",
       "final_url": "https://news.google.com/rss/search?hl=ja&gl=JP&ceid=JP%3Aja&q=%28%E3%83%AD%E3%82%A4%E3%82%BF%E3%83%BC+OR+%E3%83%96%E3%83%AB%E3%83%BC%E3%83%A0%E3%83%90%E3%83%BC%E3%82%B0%29+when%3A2d",
       "content_type": "application/xml; charset=utf-8",
