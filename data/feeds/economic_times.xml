@@ -1,28 +1,11 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wire="urn:reuters-bloomberg-rss-pool:v1" version="2.0">
+<rss version="2.0">
   <channel>
     <title>The Economic Times — diagnostic source feed</title>
     <link>https://economictimes.indiatimes.com/rssfeedsdefault.cms</link>
     <description>Diagnostic feed grouped by acquisition connector.</description>
     <language>mul</language>
-    <lastBuildDate>Sun, 27 Dec 2026 21:16:52 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 01:30:33 +0000</lastBuildDate>
     <ttl>30</ttl>
-    <item>
-      <title>These 10 equity mutual funds lose in double digits in 2026. Part of your portfolio?</title>
-      <link>https://economictimes.indiatimes.com/mf/analysis/these-10-equity-mutual-funds-lose-in-double-digits-in-2026-part-of-your-portfolio/slideshow/137075525.cms</link>
-      <guid isPermaLink="false">3c90b31ef6e63b3fa3b7ce9b</guid>
-      <pubDate>Sun, 27 Dec 2026 21:16:52 +0000</pubDate>
-      <description>Ten equity mutual funds have delivered double-digit losses in 2026 so far, led by Mirae Asset Hang Seng TECH ETF FoF, which fell 24.60% as of December 22. Technology, infrastructure, consumption and thematic schemes feature among the worst performers, according to ACE MF data.</description>
-      <dc:creator>Reuters</dc:creator>
-      <wire:publisher>Reuters</wire:publisher>
-      <wire:foundAt>economic_times</wire:foundAt>
-      <wire:platform>The Economic Times</wire:platform>
-      <wire:relation>repost</wire:relation>
-      <wire:contentLevel>summary</wire:contentLevel>
-      <wire:confidence>0.99</wire:confidence>
-      <wire:summarySource>RSS description</wire:summarySource>
-      <wire:canonicalUrl>https://economictimes.indiatimes.com/mf/analysis/these-10-equity-mutual-funds-lose-in-double-digits-in-2026-part-of-your-portfolio/slideshow/137075525.cms</wire:canonicalUrl>
-      <wire:evidence>structured credit: Reuters</wire:evidence>
-    </item>
   </channel>
 </rss>
