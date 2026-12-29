@@ -1,11 +1,191 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0">
+<rss xmlns:wire="urn:reuters-bloomberg-rss-pool:v1" version="2.0">
   <channel>
     <title>MarketScreener — diagnostic source feed</title>
     <link>https://www.bing.com/news/search?q=site%3Amarketscreener.com+%28%22Reuters%22+OR+%22Bloomberg%22%29&amp;format=rss&amp;mkt=en-US</link>
     <description>Diagnostic feed grouped by acquisition connector.</description>
     <language>mul</language>
-    <lastBuildDate>Tue, 29 Dec 2026 02:50:02 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 10:33:12 +0000</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>News Rolls-Royce Holdings plc</title>
+      <link>https://www.marketscreener.com/quote/stock/ROLLS-ROYCE-HOLDINGS-PLC-4004084/news/</link>
+      <guid isPermaLink="false">dc2519289e93239ab173f996</guid>
+      <pubDate>Tue, 29 Dec 2026 00:58:00 +0000</pubDate>
+      <description>Dec. 15 Rolls-Royce supplies seven mtu Series 4000 engines to repower haul trucks at US gold mine ZA Dec. 15 Rolls-Royce Unit Wins GBP600 Million UK Contract to Boost Submarine Nuclear Reactor ...</description>
+      <wire:foundAt>marketscreener_discovery</wire:foundAt>
+      <wire:platform>MarketScreener</wire:platform>
+      <wire:relation>unknown</wire:relation>
+      <wire:contentLevel>summary</wire:contentLevel>
+      <wire:confidence>0.35</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:canonicalUrl>https://www.marketscreener.com/quote/stock/ROLLS-ROYCE-HOLDINGS-PLC-4004084/news/</wire:canonicalUrl>
+      <wire:evidence>bing discovery query match only</wire:evidence>
+    </item>
+    <item>
+      <title>Gold extends losses as dollar firms ahead of US inflation data</title>
+      <link>https://www.marketscreener.com/news/gold-extends-losses-on-rate-hike-bets-key-us-inflation-in-focus-ce7850d3de88fe27</link>
+      <guid isPermaLink="false">6af6af4af44c5d1e7a40dae2</guid>
+      <pubDate>Tue, 22 Dec 2026 01:08:00 +0000</pubDate>
+      <description>"The US dollar's resilience prompted gold to test the $3,600 psychological support level yet again. Bullion has been weighed down by persistent inflation risks, which in turn preserves market wagers ...</description>
+      <wire:foundAt>marketscreener_discovery</wire:foundAt>
+      <wire:platform>MarketScreener</wire:platform>
+      <wire:relation>unknown</wire:relation>
+      <wire:contentLevel>summary</wire:contentLevel>
+      <wire:confidence>0.35</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:canonicalUrl>https://www.marketscreener.com/news/gold-extends-losses-on-rate-hike-bets-key-us-inflation-in-focus-ce7850d3de88fe27</wire:canonicalUrl>
+      <wire:evidence>bing discovery query match only</wire:evidence>
+    </item>
+    <item>
+      <title>Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks</title>
+      <link>https://www.marketscreener.com/news/nvidia-ceo-huang-details-compliance-overhaul-to-rebuild-trust-curb-export-leaks-ce7850d3d080fe26</link>
+      <guid isPermaLink="false">f34fc4e1e0ece207d07edafc</guid>
+      <pubDate>Tue, 22 Dec 2026 01:00:00 +0000</pubDate>
+      <description>NVIDIA Corporation is the world leader in the design, development, and marketing of programmable graphics processors. The group also develops associated software. Net sales break ...</description>
+      <wire:foundAt>marketscreener_discovery</wire:foundAt>
+      <wire:platform>MarketScreener</wire:platform>
+      <wire:relation>unknown</wire:relation>
+      <wire:contentLevel>summary</wire:contentLevel>
+      <wire:confidence>0.35</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:canonicalUrl>https://www.marketscreener.com/news/nvidia-ceo-huang-details-compliance-overhaul-to-rebuild-trust-curb-export-leaks-ce7850d3d080fe26</wire:canonicalUrl>
+      <wire:evidence>bing discovery query match only</wire:evidence>
+    </item>
+    <item>
+      <title>Wall St opens higher as megacaps boost year-end rally hopes</title>
+      <link>https://www.marketscreener.com/news/wall-st-opens-higher-as-megacaps-boost-year-end-rally-hopes-ce7850d3db8bf722</link>
+      <guid isPermaLink="false">9a945acba9bce99f35e1d199</guid>
+      <pubDate>Mon, 21 Dec 2026 06:34:00 +0000</pubDate>
+      <description>Exchange-Traded Funds, Equity Futures Higher Pre-Bell Monday as Investors Await Key Inflation Data MT 08:57am US Equity Futures Rise Pre-Bell as Traders Assess Holiday-Shortened Week, Santa Claus ...</description>
+      <wire:foundAt>marketscreener_discovery</wire:foundAt>
+      <wire:platform>MarketScreener</wire:platform>
+      <wire:relation>unknown</wire:relation>
+      <wire:contentLevel>summary</wire:contentLevel>
+      <wire:confidence>0.35</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:canonicalUrl>https://www.marketscreener.com/news/wall-st-opens-higher-as-megacaps-boost-year-end-rally-hopes-ce7850d3db8bf722</wire:canonicalUrl>
+      <wire:evidence>bing discovery query match only</wire:evidence>
+    </item>
+    <item>
+      <title>FAA imposes ground stop at Los Angeles airport over radar outage</title>
+      <link>https://www.marketscreener.com/news/faa-imposes-ground-stop-at-los-angeles-airport-over-radar-outage-ce7850d2dc89f627</link>
+      <guid isPermaLink="false">41b32c292c5545e203c294aa</guid>
+      <pubDate>Fri, 18 Dec 2026 18:35:00 +0000</pubDate>
+      <description>WASHINGTON, Dec 18 (Reuters) - The US Federal Aviation Administration said on Friday a ground stop was in effect at California's Los Angeles International Airport due to a partial radar outage.</description>
+      <wire:foundAt>marketscreener_discovery</wire:foundAt>
+      <wire:platform>MarketScreener</wire:platform>
+      <wire:relation>unknown</wire:relation>
+      <wire:contentLevel>summary</wire:contentLevel>
+      <wire:confidence>0.35</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:canonicalUrl>https://www.marketscreener.com/news/faa-imposes-ground-stop-at-los-angeles-airport-over-radar-outage-ce7850d2dc89f627</wire:canonicalUrl>
+      <wire:evidence>bing discovery query match only</wire:evidence>
+    </item>
+    <item>
+      <title>Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats</title>
+      <link>https://www.marketscreener.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-after-nsa-warning-on-ai-threats-ce7850d2da89f222</link>
+      <guid isPermaLink="false">aac0aab92e7ffcaed5ba685a</guid>
+      <pubDate>Fri, 18 Dec 2026 09:03:00 +0000</pubDate>
+      <description>Microsoft on Friday said it was accelerating plans to adopt stronger, post-quantum encryption across its critical products and services, following a US National Security Agency warning that AI ...</description>
+      <wire:foundAt>marketscreener_discovery</wire:foundAt>
+      <wire:platform>MarketScreener</wire:platform>
+      <wire:relation>unknown</wire:relation>
+      <wire:contentLevel>summary</wire:contentLevel>
+      <wire:confidence>0.35</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:canonicalUrl>https://www.marketscreener.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-after-nsa-warning-on-ai-threats-ce7850d2da89f222</wire:canonicalUrl>
+      <wire:evidence>bing discovery query match only</wire:evidence>
+    </item>
+    <item>
+      <title>Czech weapons maker CSG cuts 2026 revenue outlook after Turkey quake</title>
+      <link>https://www.marketscreener.com/news/czech-weapons-maker-csg-cuts-2026-revenue-outlook-after-turkey-quake-ce7850d2d98cf424</link>
+      <guid isPermaLink="false">feeb67a8075c2573720fef9e</guid>
+      <pubDate>Fri, 18 Dec 2026 04:13:00 +0000</pubDate>
+      <description>CSG N.V. is a leading defence group based in Prague, Czech Republic, operating in two segments in Europe, the United States and in other regions including Asia/Pacific. The Group ...</description>
+      <wire:foundAt>marketscreener_discovery</wire:foundAt>
+      <wire:platform>MarketScreener</wire:platform>
+      <wire:relation>unknown</wire:relation>
+      <wire:contentLevel>summary</wire:contentLevel>
+      <wire:confidence>0.35</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:canonicalUrl>https://www.marketscreener.com/news/czech-weapons-maker-csg-cuts-2026-revenue-outlook-after-turkey-quake-ce7850d2d98cf424</wire:canonicalUrl>
+      <wire:evidence>bing discovery query match only</wire:evidence>
+    </item>
+    <item>
+      <title>OpenAI says its researchers often can't tell what their AI tools decided, even on key choices</title>
+      <link>https://www.marketscreener.com/news/openai-says-its-researchers-often-can-t-tell-what-their-ai-tools-decided-even-on-key-choices-ce7850d2da81f220</link>
+      <guid isPermaLink="false">686b25c41f65752545b4d14b</guid>
+      <pubDate>Fri, 18 Dec 2026 01:00:00 +0000</pubDate>
+      <description>OpenAI on Friday said its researchers often could not tell what their own AI tools had decided while running experiments on their behalf, even on choices the researchers rated most important. The ...</description>
+      <wire:foundAt>marketscreener_discovery</wire:foundAt>
+      <wire:platform>MarketScreener</wire:platform>
+      <wire:relation>unknown</wire:relation>
+      <wire:contentLevel>summary</wire:contentLevel>
+      <wire:confidence>0.35</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:canonicalUrl>https://www.marketscreener.com/news/openai-says-its-researchers-often-can-t-tell-what-their-ai-tools-decided-even-on-key-choices-ce7850d2da81f220</wire:canonicalUrl>
+      <wire:evidence>bing discovery query match only</wire:evidence>
+    </item>
+    <item>
+      <title>North America Q3 cocoa grind down 2.49%, confectioners association says</title>
+      <link>https://www.marketscreener.com/news/north-america-q3-cocoa-grind-down-2-49-confectioners-association-says-ce785dd3d18dfe23</link>
+      <guid isPermaLink="false">1a5c8d7a8f912938b99c6689</guid>
+      <pubDate>Thu, 15 Oct 2026 13:12:00 +0000</pubDate>
+      <description>North America Q3 cocoa grind down 2.49%, confectioners association says Published on 10/15/2026 at 04:12 pm EDT Reuters ...</description>
+      <wire:foundAt>marketscreener_discovery</wire:foundAt>
+      <wire:platform>MarketScreener</wire:platform>
+      <wire:relation>unknown</wire:relation>
+      <wire:contentLevel>summary</wire:contentLevel>
+      <wire:confidence>0.35</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:canonicalUrl>https://www.marketscreener.com/news/north-america-q3-cocoa-grind-down-2-49-confectioners-association-says-ce785dd3d18dfe23</wire:canonicalUrl>
+      <wire:evidence>bing discovery query match only</wire:evidence>
+    </item>
+    <item>
+      <title>Venezuela looking to sign 105 oil contracts by end of year-head of PDVSA</title>
+      <link>https://www.marketscreener.com/news/venezuela-looking-to-sign-105-oil-contracts-by-end-of-year-head-of-pdvsa-ce785ddcd88ff02d</link>
+      <guid isPermaLink="false">e45890b483b721581168ce23</guid>
+      <pubDate>Fri, 09 Oct 2026 08:31:00 +0000</pubDate>
+      <description>CARACAS, Oct 9 - Venezuela is looking to sign 105 oil contracts by the end of the year, Hector Obregon, the head of state-run oil company PDVSA, said on Friday, and some 70% of contracts are for green ...</description>
+      <wire:foundAt>marketscreener_discovery</wire:foundAt>
+      <wire:platform>MarketScreener</wire:platform>
+      <wire:relation>unknown</wire:relation>
+      <wire:contentLevel>summary</wire:contentLevel>
+      <wire:confidence>0.35</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:canonicalUrl>https://www.marketscreener.com/news/venezuela-looking-to-sign-105-oil-contracts-by-end-of-year-head-of-pdvsa-ce785ddcd88ff02d</wire:canonicalUrl>
+      <wire:evidence>bing discovery query match only</wire:evidence>
+    </item>
+    <item>
+      <title>Mitsui subsidiary hires former DRW Investments executive to lead precious metals push</title>
+      <link>https://www.marketscreener.com/quote/index/S-P-GSCI-PRECIOUS-METALS--46869253/news/Mitsui-subsidiary-hires-former-DRW-Investments-executive-to-lead-precious-metals-push-49117151/</link>
+      <guid isPermaLink="false">6f23c74c73302e90cff16192</guid>
+      <pubDate>Thu, 20 Feb 2025 09:12:00 +0000</pubDate>
+      <description>LONDON, Feb 20 - Mitsui Bussan Commodities Ltd , which trades energy and base metals derivatives, has hired Darren Botha, former head of precious metals at DRW Investments, to lead its expansion into ...</description>
+      <wire:foundAt>marketscreener_discovery</wire:foundAt>
+      <wire:platform>MarketScreener</wire:platform>
+      <wire:relation>unknown</wire:relation>
+      <wire:contentLevel>summary</wire:contentLevel>
+      <wire:confidence>0.35</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:canonicalUrl>https://www.marketscreener.com/quote/index/S-P-GSCI-PRECIOUS-METALS--46869253/news/Mitsui-subsidiary-hires-former-DRW-Investments-executive-to-lead-precious-metals-push-49117151/</wire:canonicalUrl>
+      <wire:evidence>bing discovery query match only</wire:evidence>
+    </item>
+    <item>
+      <title>Power Finance Corporation Limited Stock</title>
+      <link>https://www.marketscreener.com/quote/stock/POWER-FINANCE-CORPORATION-9059675/</link>
+      <guid isPermaLink="false">7e882bd47f179bfeb57aeead</guid>
+      <pubDate>Sat, 29 Apr 2023 17:00:00 +0000</pubDate>
+      <description>Dec. 24 India new issue - PFC accepts bids for 20-year bonds, bankers say RE Dec. 22 India new issue-PFC to issue 20-year bonds, bankers say RE ...</description>
+      <wire:foundAt>marketscreener_discovery</wire:foundAt>
+      <wire:platform>MarketScreener</wire:platform>
+      <wire:relation>unknown</wire:relation>
+      <wire:contentLevel>summary</wire:contentLevel>
+      <wire:confidence>0.35</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:canonicalUrl>https://www.marketscreener.com/quote/stock/POWER-FINANCE-CORPORATION-9059675/</wire:canonicalUrl>
+      <wire:evidence>bing discovery query match only</wire:evidence>
+    </item>
   </channel>
 </rss>
