@@ -1,11 +1,30 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0">
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wire="urn:reuters-bloomberg-rss-pool:v1" version="2.0">
   <channel>
     <title>Mint — diagnostic source feed</title>
     <link>https://www.livemint.com/rss/news</link>
     <description>Diagnostic feed grouped by acquisition connector.</description>
     <language>mul</language>
-    <lastBuildDate>Thu, 31 Dec 2026 09:44:37 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 17:44:51 +0000</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Trump signs new US export bank law blocking his own family from profiting off its deals</title>
+      <link>https://www.livemint.com/news/us-news/trump-signs-new-us-export-bank-law-blocking-his-own-family-from-profiting-off-its-deals-11798734435558.html</link>
+      <guid isPermaLink="false">a3a8a6e6e21fcaebf8d73c55</guid>
+      <pubDate>Thu, 31 Dec 2026 16:48:18 +0000</pubDate>
+      <description>The provision was tucked into a five-year renewal of the federal export credit agency’s charter, one of 103 bills Trump signed into law on Wednesday.</description>
+      <dc:creator>Livemint</dc:creator>
+      <content:encoded>&lt;p&gt;US President Donald Trump has signed off on new conflict-of-interest curbs that prevent him and his relatives from benefiting financially from loans backed by the Export-Import Bank of the United States (EXIM), according to a report by The Hill.The provision was tucked into a five-year renewal of the federal export credit agency’s charter, one of 103 bills Trump signed into law on Wednesday.The crackdown stemmed from Democratic pushback earlier this year over a proposed $1 billion-plus federal financing package for a tungsten mining venture in Kazakhstan, a project that reportedly involved Trump’s sons and Commerce Secretary Howard Lutnick, The Hill reported.Who is barred from EXIM financing under the new law?The legislation prohibits EXIM from backing any deal that could financially benefit the president, the vice president, members of the bank’s board, or their immediate family members, including spouses, children, and children-in-law.Specifically, the agency is blocked from lending to companies or ventures in which any of those officials or their relatives hold at least $350,000 in investments or own a 20% equity stake.According to Senator Elizabeth Warren’s office, passive holdings such as mutual funds, retirement plans, and stakes in publicly traded companies are carved out from the ban.Warren, the top Democrat on the Senate Banking Committee who is slated to take over as chair in the next Congress, teamed up with current committee Chair Tim Scott, a South Carolina Republican, to get the bipartisan measure through.Warren’s office said the Massachusetts Democrat “secured” the ethics language as part of the broader five-year reauthorisation of EXIM, which received $154 million in federal funding for fiscal 2026.What triggered the conflict-of-interest curbs?Lawmakers moved to tighten the rules after Warren flagged concerns earlier this year about EXIM and another federal lender weighing over $1 billion in financing for a Kazakhstan tungsten mine linked to Trump’s sons and Lutnick.EXIM leadership eventually backed away from the proposed deal involving Kaz Resources, Bloomberg reported last month.Addressing Warren’s earlier inquiry on the matter, EXIM President John Jovanovic defended the agency’s vetting process, writing that the bank “evaluates eligible applications under the same statutory standards, policies, and review processes, regardless of the applicant.”&lt;/p&gt;</content:encoded>
+      <wire:publisher>Bloomberg</wire:publisher>
+      <wire:foundAt>mint_news</wire:foundAt>
+      <wire:platform>Mint</wire:platform>
+      <wire:relation>mention</wire:relation>
+      <wire:contentLevel>full</wire:contentLevel>
+      <wire:confidence>0.86</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:bodySource>article page structured data</wire:bodySource>
+      <wire:canonicalUrl>https://www.livemint.com/news/us-news/trump-signs-new-us-export-bank-law-blocking-his-own-family-from-profiting-off-its-deals-11798734435558.html</wire:canonicalUrl>
+      <wire:evidence>reporting reference, not an exact wire credit: Bloomberg reported</wire:evidence>
+    </item>
   </channel>
 </rss>
