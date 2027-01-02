@@ -1,11 +1,27 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0">
+<rss xmlns:wire="urn:reuters-bloomberg-rss-pool:v1" version="2.0">
   <channel>
     <title>The Straits Times — diagnostic source feed</title>
     <link>https://www.straitstimes.com/news/world/rss.xml</link>
     <description>Diagnostic feed grouped by acquisition connector.</description>
     <language>mul</language>
-    <lastBuildDate>Fri, 01 Jan 2027 20:17:31 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 01:28:02 +0000</lastBuildDate>
     <ttl>30</ttl>
+    <item>
+      <title>Burnham holds Iran meeting as UK government evacuates diplomats, Bloomberg News reports</title>
+      <link>https://www.straitstimes.com/world/europe/burnham-holds-iran-meeting-as-uk-government-evacuates-diplomats-bloomberg-news-reports</link>
+      <guid isPermaLink="false">61d3efc3e4bd04f612943a18</guid>
+      <pubDate>Fri, 01 Jan 2027 22:20:05 +0000</pubDate>
+      <description>Jan 1 - British Prime Minister Andy Burnham held an unscheduled meeting with senior ministers and officials to discuss developments in Iran after the UK temporarily withdrew its staff from the country over security concerns, Bloomberg News reported on Friday, citing people familiar with the matter.</description>
+      <wire:publisher>Bloomberg</wire:publisher>
+      <wire:foundAt>straits_times_world</wire:foundAt>
+      <wire:platform>The Straits Times</wire:platform>
+      <wire:relation>mention</wire:relation>
+      <wire:contentLevel>summary</wire:contentLevel>
+      <wire:confidence>0.86</wire:confidence>
+      <wire:summarySource>RSS description</wire:summarySource>
+      <wire:canonicalUrl>https://www.straitstimes.com/world/europe/burnham-holds-iran-meeting-as-uk-government-evacuates-diplomats-bloomberg-news-reports</wire:canonicalUrl>
+      <wire:evidence>reporting reference, not an exact wire credit: Bloomberg News reports</wire:evidence>
+    </item>
   </channel>
 </rss>
